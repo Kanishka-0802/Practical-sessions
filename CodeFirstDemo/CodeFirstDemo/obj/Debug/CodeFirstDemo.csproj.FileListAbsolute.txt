@@ -1,0 +1,13 @@
+C:\Users\kanishkac\Desktop\Practice_Session\CodeFirstDemo\CodeFirstDemo\bin\Debug\CodeFirstDemo.exe.config
+C:\Users\kanishkac\Desktop\Practice_Session\CodeFirstDemo\CodeFirstDemo\bin\Debug\CodeFirstDemo.exe
+C:\Users\kanishkac\Desktop\Practice_Session\CodeFirstDemo\CodeFirstDemo\bin\Debug\CodeFirstDemo.pdb
+C:\Users\kanishkac\Desktop\Practice_Session\CodeFirstDemo\CodeFirstDemo\bin\Debug\EntityFramework.dll
+C:\Users\kanishkac\Desktop\Practice_Session\CodeFirstDemo\CodeFirstDemo\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\kanishkac\Desktop\Practice_Session\CodeFirstDemo\CodeFirstDemo\bin\Debug\EntityFramework.xml
+C:\Users\kanishkac\Desktop\Practice_Session\CodeFirstDemo\CodeFirstDemo\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\kanishkac\Desktop\Practice_Session\CodeFirstDemo\CodeFirstDemo\obj\Debug\CodeFirstDemo.csproj.AssemblyReference.cache
+C:\Users\kanishkac\Desktop\Practice_Session\CodeFirstDemo\CodeFirstDemo\obj\Debug\CodeFirstDemo.csproj.CoreCompileInputs.cache
+C:\Users\kanishkac\Desktop\Practice_Session\CodeFirstDemo\CodeFirstDemo\obj\Debug\CodeFirs.5DDB1A93.Up2Date
+C:\Users\kanishkac\Desktop\Practice_Session\CodeFirstDemo\CodeFirstDemo\obj\Debug\CodeFirstDemo.exe
+C:\Users\kanishkac\Desktop\Practice_Session\CodeFirstDemo\CodeFirstDemo\obj\Debug\CodeFirstDemo.pdb
+C:\Users\kanishkac\Desktop\Practice_Session\CodeFirstDemo\CodeFirstDemo\obj\Debug\CodeFirstDemo.exe.config

@@ -1,0 +1,4 @@
+Custid,CustName,Shortname
+6,Murtasimkhan,khan
+7,Meerab,meera
+8,Marium,mariya

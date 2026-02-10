@@ -1,0 +1,231 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CustomValidation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C559F8-B982-4310-A7BE-8E6D835969B1}|CustomValidation\\CustomValidation.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\customvalidation\\customvalidation\\customs\\birthdatevalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C559F8-B982-4310-A7BE-8E6D835969B1}|CustomValidation\\CustomValidation.csproj|solutionrelative:customvalidation\\customs\\birthdatevalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C559F8-B982-4310-A7BE-8E6D835969B1}|CustomValidation\\CustomValidation.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\customvalidation\\customvalidation\\customs\\validatepassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C559F8-B982-4310-A7BE-8E6D835969B1}|CustomValidation\\CustomValidation.csproj|solutionrelative:customvalidation\\customs\\validatepassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C559F8-B982-4310-A7BE-8E6D835969B1}|CustomValidation\\CustomValidation.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CustomValidation\\customvalidation\\customs\\validbirthdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C559F8-B982-4310-A7BE-8E6D835969B1}|CustomValidation\\CustomValidation.csproj|solutionrelative:customvalidation\\customs\\validbirthdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C559F8-B982-4310-A7BE-8E6D835969B1}|CustomValidation\\CustomValidation.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\customvalidation\\customvalidation\\customs\\validatedob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C559F8-B982-4310-A7BE-8E6D835969B1}|CustomValidation\\CustomValidation.csproj|solutionrelative:customvalidation\\customs\\validatedob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C559F8-B982-4310-A7BE-8E6D835969B1}|CustomValidation\\CustomValidation.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\customvalidation\\customvalidation\\customs\\skillvalidations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C559F8-B982-4310-A7BE-8E6D835969B1}|CustomValidation\\CustomValidation.csproj|solutionrelative:customvalidation\\customs\\skillvalidations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C559F8-B982-4310-A7BE-8E6D835969B1}|CustomValidation\\CustomValidation.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\customvalidation\\customvalidation\\customs\\validatedateofjoin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C559F8-B982-4310-A7BE-8E6D835969B1}|CustomValidation\\CustomValidation.csproj|solutionrelative:customvalidation\\customs\\validatedateofjoin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C559F8-B982-4310-A7BE-8E6D835969B1}|CustomValidation\\CustomValidation.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CustomValidation\\customvalidation\\models\\jobapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C559F8-B982-4310-A7BE-8E6D835969B1}|CustomValidation\\CustomValidation.csproj|solutionrelative:customvalidation\\models\\jobapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C559F8-B982-4310-A7BE-8E6D835969B1}|CustomValidation\\CustomValidation.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CustomValidation\\customvalidation\\controllers\\jobapplicationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C559F8-B982-4310-A7BE-8E6D835969B1}|CustomValidation\\CustomValidation.csproj|solutionrelative:customvalidation\\controllers\\jobapplicationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C559F8-B982-4310-A7BE-8E6D835969B1}|CustomValidation\\CustomValidation.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\customvalidation\\customvalidation\\customs\\gendervalidate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C559F8-B982-4310-A7BE-8E6D835969B1}|CustomValidation\\CustomValidation.csproj|solutionrelative:customvalidation\\customs\\gendervalidate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C559F8-B982-4310-A7BE-8E6D835969B1}|CustomValidation\\CustomValidation.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CustomValidation\\customvalidation\\views\\jobapplication\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4C559F8-B982-4310-A7BE-8E6D835969B1}|CustomValidation\\CustomValidation.csproj|solutionrelative:customvalidation\\views\\jobapplication\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C559F8-B982-4310-A7BE-8E6D835969B1}|CustomValidation\\CustomValidation.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CustomValidation\\customvalidation\\models\\checkbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C559F8-B982-4310-A7BE-8E6D835969B1}|CustomValidation\\CustomValidation.csproj|solutionrelative:customvalidation\\models\\checkbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kanishkac\\Desktop\\ASP\\Assignment\\Validation_Assignment\\Validation_Assignment\\Validator.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BirthDateValidation.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CustomValidation\\CustomValidation\\Customs\\BirthDateValidation.cs",
+              "RelativeDocumentMoniker": "CustomValidation\\Customs\\BirthDateValidation.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CustomValidation\\CustomValidation\\Customs\\BirthDateValidation.cs",
+              "RelativeToolTip": "CustomValidation\\Customs\\BirthDateValidation.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAcwA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T10:52:01.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SkillValidations.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CustomValidation\\CustomValidation\\Customs\\SkillValidations.cs",
+              "RelativeDocumentMoniker": "CustomValidation\\Customs\\SkillValidations.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CustomValidation\\CustomValidation\\Customs\\SkillValidations.cs",
+              "RelativeToolTip": "CustomValidation\\Customs\\SkillValidations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T10:30:04.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GenderValidate.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CustomValidation\\CustomValidation\\Customs\\GenderValidate.cs",
+              "RelativeDocumentMoniker": "CustomValidation\\Customs\\GenderValidate.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CustomValidation\\CustomValidation\\Customs\\GenderValidate.cs",
+              "RelativeToolTip": "CustomValidation\\Customs\\GenderValidate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T10:11:59.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ValidateDOB.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CustomValidation\\CustomValidation\\Customs\\ValidateDOB.cs",
+              "RelativeDocumentMoniker": "CustomValidation\\Customs\\ValidateDOB.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CustomValidation\\CustomValidation\\Customs\\ValidateDOB.cs",
+              "RelativeToolTip": "CustomValidation\\Customs\\ValidateDOB.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwBwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T09:38:54.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ValidateDateofJoin.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CustomValidation\\CustomValidation\\Customs\\ValidateDateofJoin.cs",
+              "RelativeDocumentMoniker": "CustomValidation\\Customs\\ValidateDateofJoin.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CustomValidation\\CustomValidation\\Customs\\ValidateDateofJoin.cs",
+              "RelativeToolTip": "CustomValidation\\Customs\\ValidateDateofJoin.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAcwBIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T09:34:15.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Validator.aspx",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\ASP\\Assignment\\Validation_Assignment\\Validation_Assignment\\Validator.aspx",
+              "RelativeDocumentMoniker": "..\\..\\ASP\\Assignment\\Validation_Assignment\\Validation_Assignment\\Validator.aspx",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\ASP\\Assignment\\Validation_Assignment\\Validation_Assignment\\Validator.aspx",
+              "RelativeToolTip": "..\\..\\ASP\\Assignment\\Validation_Assignment\\Validation_Assignment\\Validator.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-07T08:16:22.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ValidBirthDate.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CustomValidation\\CustomValidation\\Customs\\ValidBirthDate.cs",
+              "RelativeDocumentMoniker": "CustomValidation\\Customs\\ValidBirthDate.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CustomValidation\\CustomValidation\\Customs\\ValidBirthDate.cs",
+              "RelativeToolTip": "CustomValidation\\Customs\\ValidBirthDate.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T07:30:41.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CustomValidation\\CustomValidation\\Views\\JobApplication\\Index.cshtml",
+              "RelativeDocumentMoniker": "CustomValidation\\Views\\JobApplication\\Index.cshtml",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CustomValidation\\CustomValidation\\Views\\JobApplication\\Index.cshtml",
+              "RelativeToolTip": "CustomValidation\\Views\\JobApplication\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T06:01:36.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "JobApplicationController.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CustomValidation\\CustomValidation\\Controllers\\JobApplicationController.cs",
+              "RelativeDocumentMoniker": "CustomValidation\\Controllers\\JobApplicationController.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CustomValidation\\CustomValidation\\Controllers\\JobApplicationController.cs",
+              "RelativeToolTip": "CustomValidation\\Controllers\\JobApplicationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T05:56:06.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CheckBox.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CustomValidation\\CustomValidation\\Models\\CheckBox.cs",
+              "RelativeDocumentMoniker": "CustomValidation\\Models\\CheckBox.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CustomValidation\\CustomValidation\\Models\\CheckBox.cs",
+              "RelativeToolTip": "CustomValidation\\Models\\CheckBox.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T05:32:04.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "JobApplication.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CustomValidation\\CustomValidation\\Models\\JobApplication.cs",
+              "RelativeDocumentMoniker": "CustomValidation\\Models\\JobApplication.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CustomValidation\\CustomValidation\\Models\\JobApplication.cs",
+              "RelativeToolTip": "CustomValidation\\Models\\JobApplication.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAA7wCsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T05:28:21.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ValidatePassword.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CustomValidation\\CustomValidation\\Customs\\ValidatePassword.cs",
+              "RelativeDocumentMoniker": "CustomValidation\\Customs\\ValidatePassword.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CustomValidation\\CustomValidation\\Customs\\ValidatePassword.cs",
+              "RelativeToolTip": "CustomValidation\\Customs\\ValidatePassword.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAkwBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T09:35:59.565Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

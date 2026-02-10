@@ -1,0 +1,7 @@
+C:\Users\kanishkac\Desktop\Practice_Session\Linq_ImmediateandDeferred\Linq_ImmediateandDeferred\bin\Debug\Linq_ImmediateandDeferred.exe.config
+C:\Users\kanishkac\Desktop\Practice_Session\Linq_ImmediateandDeferred\Linq_ImmediateandDeferred\bin\Debug\Linq_ImmediateandDeferred.exe
+C:\Users\kanishkac\Desktop\Practice_Session\Linq_ImmediateandDeferred\Linq_ImmediateandDeferred\bin\Debug\Linq_ImmediateandDeferred.pdb
+C:\Users\kanishkac\Desktop\Practice_Session\Linq_ImmediateandDeferred\Linq_ImmediateandDeferred\obj\Debug\Linq_ImmediateandDeferred.csproj.AssemblyReference.cache
+C:\Users\kanishkac\Desktop\Practice_Session\Linq_ImmediateandDeferred\Linq_ImmediateandDeferred\obj\Debug\Linq_ImmediateandDeferred.csproj.CoreCompileInputs.cache
+C:\Users\kanishkac\Desktop\Practice_Session\Linq_ImmediateandDeferred\Linq_ImmediateandDeferred\obj\Debug\Linq_ImmediateandDeferred.exe
+C:\Users\kanishkac\Desktop\Practice_Session\Linq_ImmediateandDeferred\Linq_ImmediateandDeferred\obj\Debug\Linq_ImmediateandDeferred.pdb

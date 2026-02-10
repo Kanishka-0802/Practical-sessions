@@ -1,0 +1,8 @@
+C:\Users\kanishkac\Desktop\Practice_Session\DemoConsoleApp1\DemoConsoleApp1\bin\Debug\DemoConsoleApp1.exe.config
+C:\Users\kanishkac\Desktop\Practice_Session\DemoConsoleApp1\DemoConsoleApp1\bin\Debug\DemoConsoleApp1.exe
+C:\Users\kanishkac\Desktop\Practice_Session\DemoConsoleApp1\DemoConsoleApp1\bin\Debug\DemoConsoleApp1.pdb
+C:\Users\kanishkac\Desktop\Practice_Session\DemoConsoleApp1\DemoConsoleApp1\obj\Debug\DemoConsoleApp1.csproj.AssemblyReference.cache
+C:\Users\kanishkac\Desktop\Practice_Session\DemoConsoleApp1\DemoConsoleApp1\obj\Debug\DemoConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\kanishkac\Desktop\Practice_Session\DemoConsoleApp1\DemoConsoleApp1\obj\Debug\DemoConsoleApp1.exe
+C:\Users\kanishkac\Desktop\Practice_Session\DemoConsoleApp1\DemoConsoleApp1\obj\Debug\DemoConsoleApp1.pdb
+C:\Users\kanishkac\Desktop\Practice_Session\DemoConsoleApp1\DemoConsoleApp1\obj\Debug\DemoConsoleApp1.exe.config

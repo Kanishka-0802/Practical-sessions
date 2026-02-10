@@ -1,0 +1,101 @@
+<html>
+<head>
+    <title>Register Page</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<style>
+    h1 {
+        text-align: center;
+    }
+    .ka-form {
+        width: 60%;
+        margin: 30px auto;
+        padding: 20px;
+        background:burlywood;
+        border-radius: 20px;
+        color: black;
+        box-shadow: 0 0 10px black;
+    }
+    form label {
+        display: block;
+        margin-top: 10px;
+        font-weight: bold;
+    }
+    form input, form textarea {
+        width: 95%;
+        padding: 8px;
+        margin-top: 5px;
+        border-radius: 5px;
+        border: none;
+    }
+    form button {
+        margin: 15px 10px 0 0;
+        padding: 8px 16px;
+        border: none;
+        border-radius: 8px;
+        background-color: green;
+        color: white;
+        font-weight: bold;
+        cursor: pointer;
+    }
+    form button:hover {
+        background-color: darkgreen;
+    }
+</style>
+
+<body>
+<header>
+    <h1>Register</h1>
+</header>
+<nav>
+    <a href="Home.html">Home</a>
+    <a href="Article.html">Article</a>
+    <a href="Register.html">Register</a>
+    <a href="Gallery.html">Gallery</a>
+    <a href="Contact.html">Contact</a>
+    <a href="videos.html">Videos</a>
+</nav>
+
+<article class="ka-form">
+    <form>
+        <label>Employee ID:</label>
+        <input type="text" placeholder="Enter employee ID">
+
+        <label>Employee Name:</label>
+        <input type="text" placeholder="Enter employee name">
+
+        <label>DOB:</label>
+        <input type="date">
+
+        <label>Email:</label>
+        <input type="email">
+
+        <label>Personal Site:</label>
+        <input type="url">
+
+        <label>Project ID:</label>
+        <input type="number" value="10">
+
+        <label>Project Month:</label>
+        <input type="text">
+
+        <label>Project Week:</label>
+        <input type="text">
+
+        <label>Meeting Time:</label>
+        <input type="time">
+
+        <label>Project Status:</label>
+        <input type="range" min="0" max="100">
+
+        <label>Code:</label>
+        <textarea rows="4"></textarea>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+</article>
+
+<footer></footer>
+</body>
+</html>

@@ -1,0 +1,2 @@
+C:\Users\kanishkac\Desktop\Practice_Session\FeaturesDay13\FeaturesDay13\obj\Debug\FeaturesDay13.csproj.AssemblyReference.cache
+C:\Users\kanishkac\Desktop\Practice_Session\FeaturesDay13\FeaturesDay13\obj\Debug\FeaturesDay13.csproj.CoreCompileInputs.cache

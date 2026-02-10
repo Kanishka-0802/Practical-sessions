@@ -1,0 +1,8 @@
+C:\Users\kanishkac\Desktop\Practice_Session\ExceptionHandling\ExceptionHandling\bin\Debug\ExceptionHandling.exe.config
+C:\Users\kanishkac\Desktop\Practice_Session\ExceptionHandling\ExceptionHandling\bin\Debug\ExceptionHandling.exe
+C:\Users\kanishkac\Desktop\Practice_Session\ExceptionHandling\ExceptionHandling\bin\Debug\ExceptionHandling.pdb
+C:\Users\kanishkac\Desktop\Practice_Session\ExceptionHandling\ExceptionHandling\obj\Debug\ExceptionHandling.csproj.AssemblyReference.cache
+C:\Users\kanishkac\Desktop\Practice_Session\ExceptionHandling\ExceptionHandling\obj\Debug\ExceptionHandling.csproj.CoreCompileInputs.cache
+C:\Users\kanishkac\Desktop\Practice_Session\ExceptionHandling\ExceptionHandling\obj\Debug\ExceptionHandling.exe
+C:\Users\kanishkac\Desktop\Practice_Session\ExceptionHandling\ExceptionHandling\obj\Debug\ExceptionHandling.pdb
+C:\Users\kanishkac\Desktop\Practice_Session\ExceptionHandling\ExceptionHandling\obj\Debug\ExceptionHandling.exe.config

@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\PartialView\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C7CC3FBC-0E8C-4537-B208-0B37B248412E}|PartialView\\PartialView.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\partialview\\partialview\\views\\shared\\_customlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C7CC3FBC-0E8C-4537-B208-0B37B248412E}|PartialView\\PartialView.csproj|solutionrelative:partialview\\views\\shared\\_customlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7CC3FBC-0E8C-4537-B208-0B37B248412E}|PartialView\\PartialView.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\partialview\\partialview\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C7CC3FBC-0E8C-4537-B208-0B37B248412E}|PartialView\\PartialView.csproj|solutionrelative:partialview\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7CC3FBC-0E8C-4537-B208-0B37B248412E}|PartialView\\PartialView.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\partialview\\partialview\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7CC3FBC-0E8C-4537-B208-0B37B248412E}|PartialView\\PartialView.csproj|solutionrelative:partialview\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7CC3FBC-0E8C-4537-B208-0B37B248412E}|PartialView\\PartialView.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\partialview\\partialview\\views\\shared\\productdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C7CC3FBC-0E8C-4537-B208-0B37B248412E}|PartialView\\PartialView.csproj|solutionrelative:partialview\\views\\shared\\productdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7CC3FBC-0E8C-4537-B208-0B37B248412E}|PartialView\\PartialView.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\partialview\\partialview\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7CC3FBC-0E8C-4537-B208-0B37B248412E}|PartialView\\PartialView.csproj|solutionrelative:partialview\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_CustomLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\PartialView\\PartialView\\Views\\Shared\\_CustomLayout.cshtml",
+              "RelativeDocumentMoniker": "PartialView\\Views\\Shared\\_CustomLayout.cshtml",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\PartialView\\PartialView\\Views\\Shared\\_CustomLayout.cshtml*",
+              "RelativeToolTip": "PartialView\\Views\\Shared\\_CustomLayout.cshtml*",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T10:30:58.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\PartialView\\PartialView\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "PartialView\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\PartialView\\PartialView\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "PartialView\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T07:47:34.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\PartialView\\PartialView\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "PartialView\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\PartialView\\PartialView\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "PartialView\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T07:40:21.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\PartialView\\PartialView\\Views\\Shared\\ProductDetails.cshtml",
+              "RelativeDocumentMoniker": "PartialView\\Views\\Shared\\ProductDetails.cshtml",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\PartialView\\PartialView\\Views\\Shared\\ProductDetails.cshtml",
+              "RelativeToolTip": "PartialView\\Views\\Shared\\ProductDetails.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T07:53:12.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\PartialView\\PartialView\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "PartialView\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\PartialView\\PartialView\\Models\\Product.cs",
+              "RelativeToolTip": "PartialView\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T07:40:38.622Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

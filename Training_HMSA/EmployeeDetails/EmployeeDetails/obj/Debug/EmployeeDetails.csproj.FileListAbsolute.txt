@@ -1,0 +1,8 @@
+C:\Users\kanishkac\Desktop\Training_HMSA\EmployeeDetails\EmployeeDetails\bin\Debug\EmployeeDetails.exe.config
+C:\Users\kanishkac\Desktop\Training_HMSA\EmployeeDetails\EmployeeDetails\bin\Debug\EmployeeDetails.exe
+C:\Users\kanishkac\Desktop\Training_HMSA\EmployeeDetails\EmployeeDetails\bin\Debug\EmployeeDetails.pdb
+C:\Users\kanishkac\Desktop\Training_HMSA\EmployeeDetails\EmployeeDetails\obj\Debug\EmployeeDetails.csproj.AssemblyReference.cache
+C:\Users\kanishkac\Desktop\Training_HMSA\EmployeeDetails\EmployeeDetails\obj\Debug\EmployeeDetails.csproj.CoreCompileInputs.cache
+C:\Users\kanishkac\Desktop\Training_HMSA\EmployeeDetails\EmployeeDetails\obj\Debug\EmployeeDetails.exe
+C:\Users\kanishkac\Desktop\Training_HMSA\EmployeeDetails\EmployeeDetails\obj\Debug\EmployeeDetails.pdb
+C:\Users\kanishkac\Desktop\Training_HMSA\EmployeeDetails\EmployeeDetails\obj\Debug\EmployeeDetails.exe.config

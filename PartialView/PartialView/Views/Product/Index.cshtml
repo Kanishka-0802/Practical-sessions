@@ -1,0 +1,40 @@
+﻿@model IEnumerable<PartialView.Models.Product>
+@{
+    ViewBag.Title = "Index";
+}
+
+<h2>General View of Products</h2>
+@foreach (var p in Model)
+{
+    <ul>
+        <li>@p.ProductId</li>
+        <li>@p.ProductName</li>
+        <li>@p.Price</li>
+    </ul>
+}
+
+
+<h2>Products Partial View Renering Using multiple Options</h2>
+@*@Html.Partial("ProductDetails")*@
+
+@*@{Html.RenderPartial("ProductDetails");
+
+}*@
+
+@*@{ Html.RenderAction("GetAllProducts");}
+@Html.Action("GetAllProducts");*@
+<hr />
+
+<!--   using jquery load function-->
+
+
+<div id="partialview">
+
+</div>
+<script src="https://code.jquery.com./jquery-1.10.2.js"></script>
+
+    <script type="text/javascript">
+        $(document).ready(function(){
+        $("#partialview").load('/Product')
+        })
+</script>

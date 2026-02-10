@@ -1,0 +1,11 @@
+C:\Users\kanishkac\Desktop\Practice_Session\Entity_framework\Entity_framework\bin\Debug\Entity_framework.exe.config
+C:\Users\kanishkac\Desktop\Practice_Session\Entity_framework\Entity_framework\bin\Debug\Entity_framework.exe
+C:\Users\kanishkac\Desktop\Practice_Session\Entity_framework\Entity_framework\bin\Debug\Entity_framework.pdb
+C:\Users\kanishkac\Desktop\Practice_Session\Entity_framework\Entity_framework\bin\Debug\EntityFramework.dll
+C:\Users\kanishkac\Desktop\Practice_Session\Entity_framework\Entity_framework\bin\Debug\EntityFramework.xml
+C:\Users\kanishkac\Desktop\Practice_Session\Entity_framework\Entity_framework\obj\Debug\Entity_framework.csproj.AssemblyReference.cache
+C:\Users\kanishkac\Desktop\Practice_Session\Entity_framework\Entity_framework\obj\Debug\Entity_framework.csproj.CoreCompileInputs.cache
+C:\Users\kanishkac\Desktop\Practice_Session\Entity_framework\Entity_framework\obj\Debug\Entity_f.E6A34BCB.Up2Date
+C:\Users\kanishkac\Desktop\Practice_Session\Entity_framework\Entity_framework\obj\Debug\Entity_framework.exe
+C:\Users\kanishkac\Desktop\Practice_Session\Entity_framework\Entity_framework\obj\Debug\Entity_framework.pdb
+C:\Users\kanishkac\Desktop\Practice_Session\Entity_framework\Entity_framework\obj\Debug\Entity_framework.exe.config

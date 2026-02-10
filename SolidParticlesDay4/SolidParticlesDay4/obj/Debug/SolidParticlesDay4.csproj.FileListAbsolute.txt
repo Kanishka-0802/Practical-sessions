@@ -1,0 +1,15 @@
+C:\Users\kanishkac\Desktop\Practice_Session\SolidParticlesDay4\SolidParticlesDay4\bin\Debug\SolidParticlesDay4.exe.config
+C:\Users\kanishkac\Desktop\Practice_Session\SolidParticlesDay4\SolidParticlesDay4\bin\Debug\SolidParticlesDay4.exe
+C:\Users\kanishkac\Desktop\Practice_Session\SolidParticlesDay4\SolidParticlesDay4\bin\Debug\SolidParticlesDay4.pdb
+C:\Users\kanishkac\Desktop\Practice_Session\SolidParticlesDay4\SolidParticlesDay4\obj\Debug\SolidParticlesDay4.csproj.AssemblyReference.cache
+C:\Users\kanishkac\Desktop\Practice_Session\SolidParticlesDay4\SolidParticlesDay4\obj\Debug\SolidParticlesDay4.csproj.CoreCompileInputs.cache
+C:\Users\kanishkac\Desktop\Practice_Session\SolidParticlesDay4\SolidParticlesDay4\obj\Debug\SolidParticlesDay4.exe
+C:\Users\kanishkac\Desktop\Practice_Session\SolidParticlesDay4\SolidParticlesDay4\obj\Debug\SolidParticlesDay4.pdb
+C:\Users\kanishkac\Desktop\Practice_Session\SolidParticlesDay4\SolidParticlesDay4\obj\Debug\SolidParticlesDay4.exe.config
+C:\Users\kanishkac\Desktop\Practice_Session\SolidParticlesDay4\SolidParticlesDay4\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\kanishkac\Desktop\Practice_Session\SolidParticlesDay4\SolidParticlesDay4\bin\Debug\Unity.Abstractions.dll
+C:\Users\kanishkac\Desktop\Practice_Session\SolidParticlesDay4\SolidParticlesDay4\bin\Debug\Unity.Container.dll
+C:\Users\kanishkac\Desktop\Practice_Session\SolidParticlesDay4\SolidParticlesDay4\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\kanishkac\Desktop\Practice_Session\SolidParticlesDay4\SolidParticlesDay4\bin\Debug\Unity.Abstractions.pdb
+C:\Users\kanishkac\Desktop\Practice_Session\SolidParticlesDay4\SolidParticlesDay4\bin\Debug\Unity.Container.pdb
+C:\Users\kanishkac\Desktop\Practice_Session\SolidParticlesDay4\SolidParticlesDay4\obj\Debug\SolidPar.1B29D1B5.Up2Date

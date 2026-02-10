@@ -1,0 +1,8 @@
+C:\Users\kanishkac\Desktop\Practice_Session\ConsoleAppIndex\ConsoleAppIndex\bin\Debug\ConsoleAppIndex.exe.config
+C:\Users\kanishkac\Desktop\Practice_Session\ConsoleAppIndex\ConsoleAppIndex\bin\Debug\ConsoleAppIndex.exe
+C:\Users\kanishkac\Desktop\Practice_Session\ConsoleAppIndex\ConsoleAppIndex\bin\Debug\ConsoleAppIndex.pdb
+C:\Users\kanishkac\Desktop\Practice_Session\ConsoleAppIndex\ConsoleAppIndex\obj\Debug\ConsoleAppIndex.csproj.AssemblyReference.cache
+C:\Users\kanishkac\Desktop\Practice_Session\ConsoleAppIndex\ConsoleAppIndex\obj\Debug\ConsoleAppIndex.csproj.CoreCompileInputs.cache
+C:\Users\kanishkac\Desktop\Practice_Session\ConsoleAppIndex\ConsoleAppIndex\obj\Debug\ConsoleAppIndex.exe
+C:\Users\kanishkac\Desktop\Practice_Session\ConsoleAppIndex\ConsoleAppIndex\obj\Debug\ConsoleAppIndex.pdb
+C:\Users\kanishkac\Desktop\Practice_Session\ConsoleAppIndex\ConsoleAppIndex\obj\Debug\ConsoleAppIndex.exe.config

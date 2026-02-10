@@ -1,0 +1,8 @@
+C:\Users\kanishkac\Desktop\Practice_Session\DesignPattens\DesignPattens\bin\Debug\DesignPattens.exe.config
+C:\Users\kanishkac\Desktop\Practice_Session\DesignPattens\DesignPattens\bin\Debug\DesignPattens.exe
+C:\Users\kanishkac\Desktop\Practice_Session\DesignPattens\DesignPattens\bin\Debug\DesignPattens.pdb
+C:\Users\kanishkac\Desktop\Practice_Session\DesignPattens\DesignPattens\obj\Debug\DesignPattens.csproj.AssemblyReference.cache
+C:\Users\kanishkac\Desktop\Practice_Session\DesignPattens\DesignPattens\obj\Debug\DesignPattens.csproj.CoreCompileInputs.cache
+C:\Users\kanishkac\Desktop\Practice_Session\DesignPattens\DesignPattens\obj\Debug\DesignPattens.exe
+C:\Users\kanishkac\Desktop\Practice_Session\DesignPattens\DesignPattens\obj\Debug\DesignPattens.pdb
+C:\Users\kanishkac\Desktop\Practice_Session\DesignPattens\DesignPattens\obj\Debug\DesignPattens.exe.config

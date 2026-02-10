@@ -1,0 +1,12 @@
+C:\Users\kanishkac\Desktop\Practice_Session\WindowsFormsApp\WindowsFormsApp\bin\Debug\WindowsFormsApp.exe.config
+C:\Users\kanishkac\Desktop\Practice_Session\WindowsFormsApp\WindowsFormsApp\bin\Debug\WindowsFormsApp.exe
+C:\Users\kanishkac\Desktop\Practice_Session\WindowsFormsApp\WindowsFormsApp\bin\Debug\WindowsFormsApp.pdb
+C:\Users\kanishkac\Desktop\Practice_Session\WindowsFormsApp\WindowsFormsApp\obj\Debug\WindowsFormsApp.csproj.AssemblyReference.cache
+C:\Users\kanishkac\Desktop\Practice_Session\WindowsFormsApp\WindowsFormsApp\obj\Debug\WindowsFormsApp.Properties.Resources.resources
+C:\Users\kanishkac\Desktop\Practice_Session\WindowsFormsApp\WindowsFormsApp\obj\Debug\WindowsFormsApp.csproj.GenerateResource.cache
+C:\Users\kanishkac\Desktop\Practice_Session\WindowsFormsApp\WindowsFormsApp\obj\Debug\WindowsFormsApp.csproj.CoreCompileInputs.cache
+C:\Users\kanishkac\Desktop\Practice_Session\WindowsFormsApp\WindowsFormsApp\obj\Debug\WindowsFormsApp.exe
+C:\Users\kanishkac\Desktop\Practice_Session\WindowsFormsApp\WindowsFormsApp\obj\Debug\WindowsFormsApp.pdb
+C:\Users\kanishkac\Desktop\Practice_Session\WindowsFormsApp\WindowsFormsApp\obj\Debug\WindowsFormsApp.exe.config
+C:\Users\kanishkac\Desktop\Practice_Session\WindowsFormsApp\WindowsFormsApp\obj\Debug\WindowsFormsApp.LoginEventArgs.resources
+C:\Users\kanishkac\Desktop\Practice_Session\WindowsFormsApp\WindowsFormsApp\obj\Debug\WindowsFormsApp.MainForm.resources

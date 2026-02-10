@@ -1,0 +1,11 @@
+C:\Users\kanishkac\Desktop\NET-Remoting\Remotingtrn\ServerApp\bin\Debug\ServerApp.exe
+C:\Users\kanishkac\Desktop\NET-Remoting\Remotingtrn\ServerApp\bin\Debug\ServerApp.pdb
+C:\Users\kanishkac\Desktop\NET-Remoting\Remotingtrn\ServerApp\bin\Debug\RemotingLib.dll
+C:\Users\kanishkac\Desktop\NET-Remoting\Remotingtrn\ServerApp\bin\Debug\RemotingLib.pdb
+C:\Users\kanishkac\Desktop\NET-Remoting\Remotingtrn\ServerApp\obj\Debug\ServerApp.csproj.AssemblyReference.cache
+C:\Users\kanishkac\Desktop\NET-Remoting\Remotingtrn\ServerApp\obj\Debug\ServerApp.csproj.CoreCompileInputs.cache
+C:\Users\kanishkac\Desktop\NET-Remoting\Remotingtrn\ServerApp\obj\Debug\ServerApp.csproj.Up2Date
+C:\Users\kanishkac\Desktop\NET-Remoting\Remotingtrn\ServerApp\obj\Debug\ServerApp.exe
+C:\Users\kanishkac\Desktop\NET-Remoting\Remotingtrn\ServerApp\obj\Debug\ServerApp.pdb
+C:\Users\kanishkac\Desktop\NET-Remoting\Remotingtrn\ServerApp\bin\Debug\Remotingtrn.dll
+C:\Users\kanishkac\Desktop\NET-Remoting\Remotingtrn\ServerApp\bin\Debug\Remotingtrn.pdb

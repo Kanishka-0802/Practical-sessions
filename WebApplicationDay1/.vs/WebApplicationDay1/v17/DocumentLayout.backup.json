@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationDay1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CF867D1D-2468-4BA1-A42C-9B30267893D9}|WebApplicationDay1\\WebApplicationDay1.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\webapplicationday1\\webapplicationday1\\about.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF867D1D-2468-4BA1-A42C-9B30267893D9}|WebApplicationDay1\\WebApplicationDay1.csproj|solutionrelative:webapplicationday1\\about.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF867D1D-2468-4BA1-A42C-9B30267893D9}|WebApplicationDay1\\WebApplicationDay1.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\webapplicationday1\\webapplicationday1\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CF867D1D-2468-4BA1-A42C-9B30267893D9}|WebApplicationDay1\\WebApplicationDay1.csproj|solutionrelative:webapplicationday1\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF867D1D-2468-4BA1-A42C-9B30267893D9}|WebApplicationDay1\\WebApplicationDay1.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\webapplicationday1\\webapplicationday1\\contact.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CF867D1D-2468-4BA1-A42C-9B30267893D9}|WebApplicationDay1\\WebApplicationDay1.csproj|solutionrelative:webapplicationday1\\contact.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF867D1D-2468-4BA1-A42C-9B30267893D9}|WebApplicationDay1\\WebApplicationDay1.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\webapplicationday1\\webapplicationday1\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF867D1D-2468-4BA1-A42C-9B30267893D9}|WebApplicationDay1\\WebApplicationDay1.csproj|solutionrelative:webapplicationday1\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF867D1D-2468-4BA1-A42C-9B30267893D9}|WebApplicationDay1\\WebApplicationDay1.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\webapplicationday1\\webapplicationday1\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{CF867D1D-2468-4BA1-A42C-9B30267893D9}|WebApplicationDay1\\WebApplicationDay1.csproj|solutionrelative:webapplicationday1\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF867D1D-2468-4BA1-A42C-9B30267893D9}|WebApplicationDay1\\WebApplicationDay1.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\webapplicationday1\\webapplicationday1\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CF867D1D-2468-4BA1-A42C-9B30267893D9}|WebApplicationDay1\\WebApplicationDay1.csproj|solutionrelative:webapplicationday1\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF867D1D-2468-4BA1-A42C-9B30267893D9}|WebApplicationDay1\\WebApplicationDay1.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\webapplicationday1\\webapplicationday1\\default.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF867D1D-2468-4BA1-A42C-9B30267893D9}|WebApplicationDay1\\WebApplicationDay1.csproj|solutionrelative:webapplicationday1\\default.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF867D1D-2468-4BA1-A42C-9B30267893D9}|WebApplicationDay1\\WebApplicationDay1.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\webapplicationday1\\webapplicationday1\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{CF867D1D-2468-4BA1-A42C-9B30267893D9}|WebApplicationDay1\\WebApplicationDay1.csproj|solutionrelative:webapplicationday1\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF867D1D-2468-4BA1-A42C-9B30267893D9}|WebApplicationDay1\\WebApplicationDay1.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\webapplicationday1\\webapplicationday1\\htmlpage1.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CF867D1D-2468-4BA1-A42C-9B30267893D9}|WebApplicationDay1\\WebApplicationDay1.csproj|solutionrelative:webapplicationday1\\htmlpage1.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "About.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationDay1\\WebApplicationDay1\\About.aspx.cs",
+              "RelativeDocumentMoniker": "WebApplicationDay1\\About.aspx.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationDay1\\WebApplicationDay1\\About.aspx.cs*",
+              "RelativeToolTip": "WebApplicationDay1\\About.aspx.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T03:06:15.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "About.aspx",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationDay1\\WebApplicationDay1\\About.aspx",
+              "RelativeDocumentMoniker": "WebApplicationDay1\\About.aspx",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationDay1\\WebApplicationDay1\\About.aspx",
+              "RelativeToolTip": "WebApplicationDay1\\About.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-24T03:04:33.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Contact.aspx",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationDay1\\WebApplicationDay1\\Contact.aspx",
+              "RelativeDocumentMoniker": "WebApplicationDay1\\Contact.aspx",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationDay1\\WebApplicationDay1\\Contact.aspx",
+              "RelativeToolTip": "WebApplicationDay1\\Contact.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-24T03:02:49.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Default.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationDay1\\WebApplicationDay1\\Default.aspx.designer.cs",
+              "RelativeDocumentMoniker": "WebApplicationDay1\\Default.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationDay1\\WebApplicationDay1\\Default.aspx.designer.cs",
+              "RelativeToolTip": "WebApplicationDay1\\Default.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T02:57:06.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationDay1\\WebApplicationDay1\\Default.aspx",
+              "RelativeDocumentMoniker": "WebApplicationDay1\\Default.aspx",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationDay1\\WebApplicationDay1\\Default.aspx",
+              "RelativeToolTip": "WebApplicationDay1\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-24T02:55:59.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Default.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationDay1\\WebApplicationDay1\\Default.aspx.cs",
+              "RelativeDocumentMoniker": "WebApplicationDay1\\Default.aspx.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationDay1\\WebApplicationDay1\\Default.aspx.cs",
+              "RelativeToolTip": "WebApplicationDay1\\Default.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T02:57:02.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Site.Master",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationDay1\\WebApplicationDay1\\Site.Master",
+              "RelativeDocumentMoniker": "WebApplicationDay1\\Site.Master",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationDay1\\WebApplicationDay1\\Site.Master",
+              "RelativeToolTip": "WebApplicationDay1\\Site.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-24T02:53:44.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HtmlPage1.html",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationDay1\\WebApplicationDay1\\HtmlPage1.html",
+              "RelativeDocumentMoniker": "WebApplicationDay1\\HtmlPage1.html",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationDay1\\WebApplicationDay1\\HtmlPage1.html",
+              "RelativeToolTip": "WebApplicationDay1\\HtmlPage1.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-24T02:50:55.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationDay1\\WebApplicationDay1\\Web.config",
+              "RelativeDocumentMoniker": "WebApplicationDay1\\Web.config",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationDay1\\WebApplicationDay1\\Web.config",
+              "RelativeToolTip": "WebApplicationDay1\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-24T02:35:05.59Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

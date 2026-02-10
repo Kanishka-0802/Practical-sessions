@@ -1,0 +1,815 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="masterModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <ComplexType Name="discount_Result">
+    <Property Name="pid" Type="Int32" Nullable="false" />
+    <Property Name="pname" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="price" Type="Int32" />
+    <Property Name="Discountprice" Type="Int32" />
+  </ComplexType>
+  <ComplexType Name="discount_2_Result">
+    <Property Name="pid" Type="Int32" />
+    <Property Name="pname" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+    <Property Name="price" Type="Int32" />
+    <Property Name="discount_price" Type="Int32" />
+  </ComplexType>
+  <ComplexType Name="fn_customers_Result">
+    <Property Name="custid" Type="Int32" />
+    <Property Name="custname" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+  </ComplexType>
+  <ComplexType Name="fn_Employees_Result">
+    <Property Name="EmpId" Type="Int32" Nullable="false" />
+    <Property Name="EmpName" Type="String" MaxLength="61" FixedLength="false" Unicode="true" Nullable="false" />
+  </ComplexType>
+  <ComplexType Name="fn_getstudents_Result">
+    <Property Name="studentid" Type="Int32" />
+    <Property Name="studentname" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="age" Type="Byte" />
+    <Property Name="st_address" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+  </ComplexType>
+  <ComplexType Name="last_year_Result">
+    <Property Name="custid" Type="Byte" Nullable="false" />
+    <Property Name="orderid" Type="Byte" />
+    <Property Name="orderdate" Type="DateTime" />
+    <Property Name="products" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="price" Type="Int32" />
+    <Property Name="qty" Type="Int32" />
+    <Property Name="pid" Type="Int32" Nullable="false" />
+  </ComplexType>
+  <ComplexType Name="test_Result">
+    <Property Name="custid" Type="Byte" Nullable="false" />
+    <Property Name="custname" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+    <Property Name="caddress" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+    <Property Name="pid" Type="Int32" Nullable="false" />
+    <Property Name="orderid" Type="Byte" />
+    <Property Name="orderdate" Type="DateTime" />
+    <Property Name="qty" Type="Int32" />
+  </ComplexType>
+  <EntityType Name="a">
+    <Key>
+      <PropertyRef Name="custid" />
+    </Key>
+    <Property Name="custid" Type="Int32" Nullable="false" />
+    <Property Name="custname" Type="String" MaxLength="12" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="BankAccount">
+    <Key>
+      <PropertyRef Name="Account_id" />
+    </Key>
+    <Property Name="Account_id" Type="Int32" Nullable="false" />
+    <Property Name="Acc_Name" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="Balance" Type="Int32" />
+  </EntityType>
+  <EntityType Name="customer">
+    <Key>
+      <PropertyRef Name="custid" />
+    </Key>
+    <Property Name="custid" Type="Byte" Nullable="false" />
+    <Property Name="custname" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+    <Property Name="age" Type="Byte" />
+    <Property Name="caddress" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+    <Property Name="cphone" Type="Int64" />
+    <NavigationProperty Name="order" Relationship="Self.FK__orders__custid__20E1DCB5" FromRole="customers" ToRole="orders" />
+  </EntityType>
+  <EntityType Name="customers_1">
+    <Key>
+      <PropertyRef Name="custid" />
+    </Key>
+    <Property Name="custid" Type="Int32" Nullable="false" />
+    <Property Name="custname" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="age" Type="Int32" />
+    <Property Name="caddress" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="orders_1" Relationship="Self.FK__orders_1__custid__4AD81681" FromRole="customers_1" ToRole="orders_1" />
+  </EntityType>
+  <EntityType Name="Department">
+    <Key>
+      <PropertyRef Name="DeptID" />
+    </Key>
+    <Property Name="DeptID" Type="Int32" Nullable="false" />
+    <Property Name="DeptName" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="Emp_E" Relationship="Self.FK__Emp_E__DeptID__6BCEF5F8" FromRole="Department" ToRole="Emp_E" />
+  </EntityType>
+  <EntityType Name="Department_01">
+    <Key>
+      <PropertyRef Name="DeptID" />
+    </Key>
+    <Property Name="DeptID" Type="Int32" Nullable="false" />
+    <Property Name="DeptName" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="Employees" Relationship="Self.FK__Employee__DeptID__3E082B48" FromRole="Department_01" ToRole="Employee" />
+  </EntityType>
+  <EntityType Name="Department1">
+    <Key>
+      <PropertyRef Name="DeptId" />
+    </Key>
+    <Property Name="DeptId" Type="Int32" Nullable="false" />
+    <Property Name="DeptName" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="Dept_E">
+    <Key>
+      <PropertyRef Name="DeptID" />
+    </Key>
+    <Property Name="DeptID" Type="Int32" Nullable="false" />
+    <Property Name="DeptName" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="Emp">
+    <Key>
+      <PropertyRef Name="EmployeeID" />
+    </Key>
+    <Property Name="EmployeeID" Type="Int32" Nullable="false" />
+    <Property Name="EmployeeName" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="Department" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="Salary" Type="Int32" />
+    <Property Name="qty" Type="Int32" />
+  </EntityType>
+  <EntityType Name="Emp_E">
+    <Key>
+      <PropertyRef Name="EmpID" />
+    </Key>
+    <Property Name="EmpID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="EmpName" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="Salary" Type="Decimal" Precision="10" Scale="2" />
+    <Property Name="DateOfJoin" Type="DateTime" Precision="0" />
+    <Property Name="DeptID" Type="Int32" />
+    <NavigationProperty Name="Department" Relationship="Self.FK__Emp_E__DeptID__6BCEF5F8" FromRole="Emp_E" ToRole="Department" />
+  </EntityType>
+  <EntityType Name="Employee">
+    <Key>
+      <PropertyRef Name="EmpID" />
+    </Key>
+    <Property Name="EmpID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="EmpName" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="Salary" Type="Decimal" Precision="10" Scale="2" />
+    <Property Name="DateOfJoin" Type="DateTime" Precision="0" />
+    <Property Name="DeptID" Type="Int32" />
+    <NavigationProperty Name="Department_01" Relationship="Self.FK__Employee__DeptID__3E082B48" FromRole="Employee" ToRole="Department_01" />
+  </EntityType>
+  <EntityType Name="Employee1">
+    <Key>
+      <PropertyRef Name="EmpId" />
+    </Key>
+    <Property Name="EmpId" Type="Int32" Nullable="false" />
+    <Property Name="EmpName" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="DeptId" Type="Int32" />
+    <Property Name="JoinDate" Type="DateTime" Precision="0" />
+    <Property Name="Salary" Type="Decimal" Precision="10" Scale="2" />
+  </EntityType>
+  <EntityType Name="EmployeeSale">
+    <Key>
+      <PropertyRef Name="EmpId" />
+    </Key>
+    <Property Name="EmpId" Type="Int32" Nullable="false" />
+    <Property Name="EmpName" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="Department" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="SalesAmount" Type="Int32" />
+    <Property Name="SalesMonth" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="one">
+    <Key>
+      <PropertyRef Name="cid" />
+    </Key>
+    <Property Name="cid" Type="Int32" Nullable="false" />
+    <Property Name="cname" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="order">
+    <Key>
+      <PropertyRef Name="custid" />
+    </Key>
+    <Property Name="custid" Type="Byte" Nullable="false" />
+    <Property Name="orderid" Type="Byte" />
+    <Property Name="orderdate" Type="DateTime" Precision="0" />
+    <Property Name="products" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="price" Type="Int32" />
+    <Property Name="qty" Type="Int32" />
+    <Property Name="pid" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <NavigationProperty Name="customer" Relationship="Self.FK__orders__custid__20E1DCB5" FromRole="orders" ToRole="customers" />
+  </EntityType>
+  <EntityType Name="orders_1">
+    <Key>
+      <PropertyRef Name="orderid" />
+    </Key>
+    <Property Name="orderid" Type="Int32" Nullable="false" />
+    <Property Name="custid" Type="Int32" />
+    <Property Name="productid" Type="Int32" />
+    <Property Name="orderdate" Type="DateTime" Precision="0" />
+    <Property Name="qty" Type="Int32" />
+    <Property Name="price" Type="Int32" />
+    <NavigationProperty Name="customers_1" Relationship="Self.FK__orders_1__custid__4AD81681" FromRole="orders_1" ToRole="customers_1" />
+    <NavigationProperty Name="products_1" Relationship="Self.FK__orders_1__produc__4BCC3ABA" FromRole="orders_1" ToRole="products_1" />
+  </EntityType>
+  <EntityType Name="product">
+    <Key>
+      <PropertyRef Name="pid" />
+    </Key>
+    <Property Name="pid" Type="Int32" Nullable="false" />
+    <Property Name="pname" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="price" Type="Int32" />
+    <Property Name="totalstock" Type="Int32" />
+  </EntityType>
+  <EntityType Name="products_1">
+    <Key>
+      <PropertyRef Name="productid" />
+    </Key>
+    <Property Name="productid" Type="Int32" Nullable="false" />
+    <Property Name="productname" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+    <Property Name="category" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="orders_1" Relationship="Self.FK__orders_1__produc__4BCC3ABA" FromRole="products_1" ToRole="orders_1" />
+  </EntityType>
+  <EntityType Name="Sale">
+    <Key>
+      <PropertyRef Name="SaleId" />
+    </Key>
+    <Property Name="SaleId" Type="Int32" Nullable="false" />
+    <Property Name="EmpId" Type="Int32" />
+    <Property Name="Region" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="SaleAmount" Type="Decimal" Precision="10" Scale="2" />
+    <Property Name="SaleDate" Type="DateTime" Precision="0" />
+  </EntityType>
+  <EntityType Name="Stock">
+    <Key>
+      <PropertyRef Name="StockId" />
+    </Key>
+    <Property Name="StockId" Type="String" MaxLength="20" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="MinStockLvl" Type="Int32" Nullable="false" />
+    <Property Name="MaxStockLvl" Type="Int32" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Student">
+    <Key>
+      <PropertyRef Name="StudentRollNumber" />
+    </Key>
+    <Property Name="StudentRollNumber" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="studentname" Type="String" MaxLength="50" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="DOB" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="class" Type="Int32" Nullable="false" />
+  </EntityType>
+  <EntityType Name="tableA">
+    <Key>
+      <PropertyRef Name="cid" />
+    </Key>
+    <Property Name="cid" Type="Int32" Nullable="false" />
+    <Property Name="cname" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="tableB">
+    <Key>
+      <PropertyRef Name="cid" />
+    </Key>
+    <Property Name="cid" Type="Int32" Nullable="false" />
+    <Property Name="cname" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="Transaction">
+    <Key>
+      <PropertyRef Name="TransId" />
+    </Key>
+    <Property Name="TransId" Type="Int32" Nullable="false" />
+    <Property Name="AccountId" Type="Int32" />
+    <Property Name="Amount" Type="Decimal" Precision="10" Scale="2" />
+    <Property Name="TransDate" Type="DateTime" Precision="0" />
+  </EntityType>
+  <EntityType Name="two">
+    <Key>
+      <PropertyRef Name="cid" />
+    </Key>
+    <Property Name="cid" Type="Int32" Nullable="false" />
+    <Property Name="cname" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="custhistory">
+    <Key>
+      <PropertyRef Name="custid" />
+    </Key>
+    <Property Name="custid" Type="Byte" Nullable="false" />
+    <Property Name="custname" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+    <Property Name="age" Type="Byte" />
+    <Property Name="caddress" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+    <Property Name="cphone" Type="Int64" />
+  </EntityType>
+  <EntityType Name="customernew">
+    <Key>
+      <PropertyRef Name="custid" />
+    </Key>
+    <Property Name="custid" Type="Byte" Nullable="false" />
+    <Property Name="custname" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+    <Property Name="age" Type="Byte" />
+    <Property Name="caddress" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+    <Property Name="cphone" Type="Int64" />
+  </EntityType>
+  <EntityType Name="customers_5">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Custname" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="Age" Type="Int32" />
+    <Property Name="Caddress" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="employees_table">
+    <Key>
+      <PropertyRef Name="EmployeeID" />
+    </Key>
+    <Property Name="EmployeeID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="EmpName" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="Department" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="Salary" Type="Int32" />
+  </EntityType>
+  <EntityType Name="ErrorLog">
+    <Key>
+      <PropertyRef Name="ErrorID" />
+    </Key>
+    <Property Name="ErrorID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ErrorMessage" Type="String" MaxLength="4000" FixedLength="false" Unicode="true" />
+    <Property Name="ErrorSeverity" Type="Int32" />
+    <Property Name="ErrorState" Type="Int32" />
+    <Property Name="ErrorDate" Type="DateTime" Precision="3" />
+  </EntityType>
+  <EntityType Name="MSreplication_options">
+    <Key>
+      <PropertyRef Name="optname" />
+      <PropertyRef Name="value" />
+      <PropertyRef Name="major_version" />
+      <PropertyRef Name="minor_version" />
+      <PropertyRef Name="revision" />
+      <PropertyRef Name="install_failures" />
+    </Key>
+    <Property Name="optname" Type="String" MaxLength="128" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="value" Type="Boolean" Nullable="false" />
+    <Property Name="major_version" Type="Int32" Nullable="false" />
+    <Property Name="minor_version" Type="Int32" Nullable="false" />
+    <Property Name="revision" Type="Int32" Nullable="false" />
+    <Property Name="install_failures" Type="Int32" Nullable="false" />
+  </EntityType>
+  <EntityType Name="orders_5">
+    <Key>
+      <PropertyRef Name="orderid" />
+    </Key>
+    <Property Name="orderid" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="custname" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="productname" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="quantity" Type="Int32" />
+    <Property Name="price" Type="Int32" />
+    <Property Name="orderdate" Type="DateTime" Precision="0" />
+    <Property Name="custid" Type="Int32" />
+  </EntityType>
+  <EntityType Name="orders_8">
+    <Key>
+      <PropertyRef Name="OrderID" />
+    </Key>
+    <Property Name="OrderID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="CustomerID" Type="Int32" />
+    <Property Name="ProductID" Type="Int32" />
+    <Property Name="Quantity" Type="Int32" />
+    <Property Name="OrderDate" Type="DateTime" Precision="3" />
+  </EntityType>
+  <EntityType Name="Purchase">
+    <Key>
+      <PropertyRef Name="ProductId" />
+      <PropertyRef Name="Price" />
+      <PropertyRef Name="Qty" />
+    </Key>
+    <Property Name="ProductId" Type="Int32" Nullable="false" />
+    <Property Name="PurchaseDate" Type="DateTime" Precision="0" />
+    <Property Name="SerialNo" Type="Int32" />
+    <Property Name="Price" Type="Decimal" Precision="10" Scale="2" Nullable="false" />
+    <Property Name="Qty" Type="Int32" Nullable="false" />
+    <Property Name="Total" Type="Decimal" Precision="21" Scale="2" annotation:StoreGeneratedPattern="Computed" />
+  </EntityType>
+  <EntityType Name="spt_fallback_db">
+    <Key>
+      <PropertyRef Name="xserver_name" />
+      <PropertyRef Name="xdttm_ins" />
+      <PropertyRef Name="xdttm_last_ins_upd" />
+      <PropertyRef Name="name" />
+      <PropertyRef Name="dbid" />
+      <PropertyRef Name="status" />
+      <PropertyRef Name="version" />
+    </Key>
+    <Property Name="xserver_name" Type="String" MaxLength="30" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="xdttm_ins" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="xdttm_last_ins_upd" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="xfallback_dbid" Type="Int16" />
+    <Property Name="name" Type="String" MaxLength="30" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="dbid" Type="Int16" Nullable="false" />
+    <Property Name="status" Type="Int16" Nullable="false" />
+    <Property Name="version" Type="Int16" Nullable="false" />
+  </EntityType>
+  <EntityType Name="spt_fallback_dev">
+    <Key>
+      <PropertyRef Name="xserver_name" />
+      <PropertyRef Name="xdttm_ins" />
+      <PropertyRef Name="xdttm_last_ins_upd" />
+      <PropertyRef Name="low" />
+      <PropertyRef Name="high" />
+      <PropertyRef Name="status" />
+      <PropertyRef Name="name" />
+      <PropertyRef Name="phyname" />
+    </Key>
+    <Property Name="xserver_name" Type="String" MaxLength="30" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="xdttm_ins" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="xdttm_last_ins_upd" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="xfallback_low" Type="Int32" />
+    <Property Name="xfallback_drive" Type="String" MaxLength="2" FixedLength="true" Unicode="false" />
+    <Property Name="low" Type="Int32" Nullable="false" />
+    <Property Name="high" Type="Int32" Nullable="false" />
+    <Property Name="status" Type="Int16" Nullable="false" />
+    <Property Name="name" Type="String" MaxLength="30" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="phyname" Type="String" MaxLength="127" FixedLength="false" Unicode="false" Nullable="false" />
+  </EntityType>
+  <EntityType Name="spt_fallback_usg">
+    <Key>
+      <PropertyRef Name="xserver_name" />
+      <PropertyRef Name="xdttm_ins" />
+      <PropertyRef Name="xdttm_last_ins_upd" />
+      <PropertyRef Name="dbid" />
+      <PropertyRef Name="segmap" />
+      <PropertyRef Name="lstart" />
+      <PropertyRef Name="sizepg" />
+      <PropertyRef Name="vstart" />
+    </Key>
+    <Property Name="xserver_name" Type="String" MaxLength="30" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="xdttm_ins" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="xdttm_last_ins_upd" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="xfallback_vstart" Type="Int32" />
+    <Property Name="dbid" Type="Int16" Nullable="false" />
+    <Property Name="segmap" Type="Int32" Nullable="false" />
+    <Property Name="lstart" Type="Int32" Nullable="false" />
+    <Property Name="sizepg" Type="Int32" Nullable="false" />
+    <Property Name="vstart" Type="Int32" Nullable="false" />
+  </EntityType>
+  <EntityType Name="spt_monitor">
+    <Key>
+      <PropertyRef Name="lastrun" />
+      <PropertyRef Name="cpu_busy" />
+      <PropertyRef Name="io_busy" />
+      <PropertyRef Name="idle" />
+      <PropertyRef Name="pack_received" />
+      <PropertyRef Name="pack_sent" />
+      <PropertyRef Name="connections" />
+      <PropertyRef Name="pack_errors" />
+      <PropertyRef Name="total_read" />
+      <PropertyRef Name="total_write" />
+      <PropertyRef Name="total_errors" />
+    </Key>
+    <Property Name="lastrun" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="cpu_busy" Type="Int32" Nullable="false" />
+    <Property Name="io_busy" Type="Int32" Nullable="false" />
+    <Property Name="idle" Type="Int32" Nullable="false" />
+    <Property Name="pack_received" Type="Int32" Nullable="false" />
+    <Property Name="pack_sent" Type="Int32" Nullable="false" />
+    <Property Name="connections" Type="Int32" Nullable="false" />
+    <Property Name="pack_errors" Type="Int32" Nullable="false" />
+    <Property Name="total_read" Type="Int32" Nullable="false" />
+    <Property Name="total_write" Type="Int32" Nullable="false" />
+    <Property Name="total_errors" Type="Int32" Nullable="false" />
+  </EntityType>
+  <EntityType Name="testing">
+    <Key>
+      <PropertyRef Name="custid" />
+    </Key>
+    <Property Name="custid" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="custname" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="age" Type="Int32" />
+  </EntityType>
+  <EntityType Name="spt_values">
+    <Key>
+      <PropertyRef Name="number" />
+      <PropertyRef Name="type" />
+    </Key>
+    <Property Name="name" Type="String" MaxLength="35" FixedLength="false" Unicode="true" />
+    <Property Name="number" Type="Int32" Nullable="false" />
+    <Property Name="type" Type="String" MaxLength="3" FixedLength="true" Unicode="true" Nullable="false" />
+    <Property Name="low" Type="Int32" />
+    <Property Name="high" Type="Int32" />
+    <Property Name="status" Type="Int32" />
+  </EntityType>
+  <EntityType Name="test1">
+    <Key>
+      <PropertyRef Name="custid" />
+    </Key>
+    <Property Name="custid" Type="Int32" Nullable="false" />
+    <Property Name="custname" Type="String" MaxLength="12" FixedLength="false" Unicode="false" />
+    <Property Name="product" Type="String" MaxLength="12" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="v10">
+    <Key>
+      <PropertyRef Name="custid" />
+      <PropertyRef Name="pid" />
+    </Key>
+    <Property Name="custid" Type="Byte" Nullable="false" />
+    <Property Name="orderid" Type="Byte" />
+    <Property Name="orderdate" Type="DateTime" Precision="0" />
+    <Property Name="products" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="price" Type="Int32" />
+    <Property Name="qty" Type="Int32" />
+    <Property Name="pid" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+  </EntityType>
+  <EntityType Name="v2">
+    <Key>
+      <PropertyRef Name="EmpId" />
+      <PropertyRef Name="DeptId" />
+    </Key>
+    <Property Name="EmpId" Type="Int32" Nullable="false" />
+    <Property Name="EmpName" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="JoinDate" Type="DateTime" Precision="0" />
+    <Property Name="Salary" Type="Decimal" Precision="10" Scale="2" />
+    <Property Name="AnnualSalary" Type="Decimal" Precision="13" Scale="2" />
+    <Property Name="DeptId" Type="Int32" Nullable="false" />
+    <Property Name="DeptName" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="v3">
+    <Key>
+      <PropertyRef Name="EmpId" />
+    </Key>
+    <Property Name="EmpId" Type="Int32" Nullable="false" />
+    <Property Name="EmpName" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="TotalSales" Type="Decimal" Precision="38" Scale="2" />
+    <Property Name="rank_1" Type="Int64" />
+  </EntityType>
+  <Association Name="FK__orders__custid__20E1DCB5">
+    <End Role="customers" Type="Self.customer" Multiplicity="1" />
+    <End Role="orders" Type="Self.order" Multiplicity="0..1" />
+    <ReferentialConstraint>
+      <Principal Role="customers">
+        <PropertyRef Name="custid" />
+      </Principal>
+      <Dependent Role="orders">
+        <PropertyRef Name="custid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__orders_1__custid__4AD81681">
+    <End Role="customers_1" Type="Self.customers_1" Multiplicity="0..1" />
+    <End Role="orders_1" Type="Self.orders_1" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="customers_1">
+        <PropertyRef Name="custid" />
+      </Principal>
+      <Dependent Role="orders_1">
+        <PropertyRef Name="custid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Emp_E__DeptID__6BCEF5F8">
+    <End Role="Department" Type="Self.Department" Multiplicity="0..1" />
+    <End Role="Emp_E" Type="Self.Emp_E" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Department">
+        <PropertyRef Name="DeptID" />
+      </Principal>
+      <Dependent Role="Emp_E">
+        <PropertyRef Name="DeptID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Employee__DeptID__3E082B48">
+    <End Role="Department_01" Type="Self.Department_01" Multiplicity="0..1" />
+    <End Role="Employee" Type="Self.Employee" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Department_01">
+        <PropertyRef Name="DeptID" />
+      </Principal>
+      <Dependent Role="Employee">
+        <PropertyRef Name="DeptID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__orders_1__produc__4BCC3ABA">
+    <End Role="products_1" Type="Self.products_1" Multiplicity="0..1" />
+    <End Role="orders_1" Type="Self.orders_1" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="products_1">
+        <PropertyRef Name="productid" />
+      </Principal>
+      <Dependent Role="orders_1">
+        <PropertyRef Name="productid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="masterEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="a" EntityType="Self.a" />
+    <EntitySet Name="BankAccounts" EntityType="Self.BankAccount" />
+    <EntitySet Name="customers" EntityType="Self.customer" />
+    <EntitySet Name="customers_1" EntityType="Self.customers_1" />
+    <EntitySet Name="Departments" EntityType="Self.Department" />
+    <EntitySet Name="Department_01" EntityType="Self.Department_01" />
+    <EntitySet Name="Departments1" EntityType="Self.Department1" />
+    <EntitySet Name="Dept_E" EntityType="Self.Dept_E" />
+    <EntitySet Name="Emps" EntityType="Self.Emp" />
+    <EntitySet Name="Emp_E" EntityType="Self.Emp_E" />
+    <EntitySet Name="Employees" EntityType="Self.Employee" />
+    <EntitySet Name="Employees1" EntityType="Self.Employee1" />
+    <EntitySet Name="EmployeeSales" EntityType="Self.EmployeeSale" />
+    <EntitySet Name="one" EntityType="Self.one" />
+    <EntitySet Name="orders" EntityType="Self.order" />
+    <EntitySet Name="orders_1" EntityType="Self.orders_1" />
+    <EntitySet Name="products" EntityType="Self.product" />
+    <EntitySet Name="products_1" EntityType="Self.products_1" />
+    <EntitySet Name="Sales" EntityType="Self.Sale" />
+    <EntitySet Name="Stocks" EntityType="Self.Stock" />
+    <EntitySet Name="Students" EntityType="Self.Student" />
+    <EntitySet Name="tableAs" EntityType="Self.tableA" />
+    <EntitySet Name="tableBs" EntityType="Self.tableB" />
+    <EntitySet Name="Transactions" EntityType="Self.Transaction" />
+    <EntitySet Name="twoes" EntityType="Self.two" />
+    <EntitySet Name="custhistories" EntityType="Self.custhistory" />
+    <EntitySet Name="customernews" EntityType="Self.customernew" />
+    <EntitySet Name="customers_5" EntityType="Self.customers_5" />
+    <EntitySet Name="employees_table" EntityType="Self.employees_table" />
+    <EntitySet Name="ErrorLogs" EntityType="Self.ErrorLog" />
+    <EntitySet Name="MSreplication_options" EntityType="Self.MSreplication_options" />
+    <EntitySet Name="orders_5" EntityType="Self.orders_5" />
+    <EntitySet Name="orders_8" EntityType="Self.orders_8" />
+    <EntitySet Name="Purchases" EntityType="Self.Purchase" />
+    <EntitySet Name="spt_fallback_db" EntityType="Self.spt_fallback_db" />
+    <EntitySet Name="spt_fallback_dev" EntityType="Self.spt_fallback_dev" />
+    <EntitySet Name="spt_fallback_usg" EntityType="Self.spt_fallback_usg" />
+    <EntitySet Name="spt_monitor" EntityType="Self.spt_monitor" />
+    <EntitySet Name="testings" EntityType="Self.testing" />
+    <EntitySet Name="spt_values" EntityType="Self.spt_values" />
+    <EntitySet Name="test1" EntityType="Self.test1" />
+    <EntitySet Name="v10" EntityType="Self.v10" />
+    <EntitySet Name="v2" EntityType="Self.v2" />
+    <EntitySet Name="v3" EntityType="Self.v3" />
+    <AssociationSet Name="FK__orders__custid__20E1DCB5" Association="Self.FK__orders__custid__20E1DCB5">
+      <End Role="customers" EntitySet="customers" />
+      <End Role="orders" EntitySet="orders" />
+    </AssociationSet>
+    <AssociationSet Name="FK__orders_1__custid__4AD81681" Association="Self.FK__orders_1__custid__4AD81681">
+      <End Role="customers_1" EntitySet="customers_1" />
+      <End Role="orders_1" EntitySet="orders_1" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Emp_E__DeptID__6BCEF5F8" Association="Self.FK__Emp_E__DeptID__6BCEF5F8">
+      <End Role="Department" EntitySet="Departments" />
+      <End Role="Emp_E" EntitySet="Emp_E" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Employee__DeptID__3E082B48" Association="Self.FK__Employee__DeptID__3E082B48">
+      <End Role="Department_01" EntitySet="Department_01" />
+      <End Role="Employee" EntitySet="Employees" />
+    </AssociationSet>
+    <AssociationSet Name="FK__orders_1__produc__4BCC3ABA" Association="Self.FK__orders_1__produc__4BCC3ABA">
+      <End Role="products_1" EntitySet="products_1" />
+      <End Role="orders_1" EntitySet="orders_1" />
+    </AssociationSet>
+    <FunctionImport Name="discount" IsComposable="true" ReturnType="Collection(masterModel.discount_Result)">
+      <Parameter Name="dis_count" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="discount_2" IsComposable="true" ReturnType="Collection(masterModel.discount_2_Result)">
+      <Parameter Name="dis_count" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="fn_customers" IsComposable="true" ReturnType="Collection(masterModel.fn_customers_Result)">
+      <Parameter Name="city" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="fn_Employees" IsComposable="true" ReturnType="Collection(masterModel.fn_Employees_Result)">
+      <Parameter Name="length" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="fn_getstudents" IsComposable="true" ReturnType="Collection(masterModel.fn_getstudents_Result)">
+      <Parameter Name="a" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="last_year" IsComposable="true" ReturnType="Collection(masterModel.last_year_Result)">
+      <Parameter Name="n" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="test" IsComposable="true" ReturnType="Collection(masterModel.test_Result)" />
+    <FunctionImport Name="Addnum">
+      <Parameter Name="a" Mode="In" Type="Int32" />
+      <Parameter Name="b" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="Addnum2">
+      <Parameter Name="a" Mode="In" Type="Int32" />
+      <Parameter Name="b" Mode="In" Type="Int32" />
+      <Parameter Name="c" Mode="InOut" Type="Int32" />
+      <Parameter Name="d" Mode="InOut" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="displaydata">
+      <Parameter Name="tb1" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="dividenums">
+      <Parameter Name="a" Mode="In" Type="Int32" />
+      <Parameter Name="b" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="getdata_5">
+      <Parameter Name="cname" Mode="In" Type="String" />
+      <Parameter Name="age" Mode="In" Type="Int32" />
+      <Parameter Name="caddress" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="getdetail" ReturnType="Collection(masterModel.getdetail_Result)">
+      <Parameter Name="startrow_no" Mode="In" Type="Int32" />
+      <Parameter Name="endrow_no" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="getemployees" ReturnType="Collection(masterModel.getemployees_Result)">
+      <Parameter Name="startdate" Mode="In" Type="DateTime" />
+      <Parameter Name="enddate" Mode="In" Type="DateTime" />
+    </FunctionImport>
+    <FunctionImport Name="getorders" ReturnType="Collection(masterModel.getorders_Result)">
+      <Parameter Name="startdate" Mode="In" Type="DateTime" />
+      <Parameter Name="enddate" Mode="In" Type="DateTime" />
+    </FunctionImport>
+    <FunctionImport Name="getproducts_5" ReturnType="Collection(masterModel.getproducts_5_Result)">
+      <Parameter Name="cid" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="getstock">
+      <Parameter Name="total" Mode="InOut" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="getstudents" ReturnType="Collection(masterModel.getstudents_Result)">
+      <Parameter Name="a" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="Insertingvalue">
+      <Parameter Name="cname" Mode="In" Type="String" />
+      <Parameter Name="ag" Mode="In" Type="Int32" />
+      <Parameter Name="caddress" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="myproc">
+      <Parameter Name="cname" Mode="In" Type="String" />
+      <Parameter Name="ag" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="pr1" ReturnType="Collection(Int32)">
+      <Parameter Name="name" Mode="In" Type="String" />
+      <Parameter Name="sal" Mode="In" Type="Decimal" />
+      <Parameter Name="date" Mode="In" Type="DateTime" />
+      <Parameter Name="dept" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="showdata" ReturnType="Collection(masterModel.showdata_Result)" />
+    <FunctionImport Name="sp_getemp" ReturnType="Collection(masterModel.sp_getemp_Result)">
+      <Parameter Name="d" Mode="In" Type="Int32" />
+      <Parameter Name="sal" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="sp_getrecord" ReturnType="Collection(masterModel.sp_getrecord_Result)">
+      <Parameter Name="DeptId" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="sp_MScleanupmergepublisher" />
+    <FunctionImport Name="sp_MSrepl_startup" />
+    <FunctionImport Name="spAddEmployee">
+      <Parameter Name="name" Mode="In" Type="String" />
+      <Parameter Name="dept" Mode="In" Type="String" />
+      <Parameter Name="salry" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="spGetProductsByCategory" ReturnType="Collection(masterModel.spGetProductsByCategory_Result)">
+      <Parameter Name="category" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="spSafeOrderInsert">
+      <Parameter Name="CustomerID" Mode="In" Type="Int32" />
+      <Parameter Name="ProductID" Mode="In" Type="Int32" />
+      <Parameter Name="Quantity" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="spUpdateSalary">
+      <Parameter Name="EmpID" Mode="In" Type="Int32" />
+      <Parameter Name="Percentage" Mode="In" Type="Decimal" />
+    </FunctionImport>
+    <FunctionImport Name="Subnum">
+      <Parameter Name="a" Mode="In" Type="Int32" />
+      <Parameter Name="b" Mode="In" Type="Int32" />
+    </FunctionImport>
+  </EntityContainer>
+  <ComplexType Name="getdetail_Result">
+    <Property Type="Int32" Name="Id" Nullable="false" />
+    <Property Type="String" Name="custname" Nullable="true" MaxLength="20" />
+    <Property Type="Int32" Name="age" Nullable="true" />
+    <Property Type="String" Name="caddress" Nullable="true" MaxLength="30" />
+  </ComplexType>
+  <ComplexType Name="getemployees_Result">
+    <Property Type="Int32" Name="EmpID" Nullable="false" />
+    <Property Type="String" Name="EmpName" Nullable="true" MaxLength="100" />
+    <Property Type="DateTime" Name="DateOfJoin" Nullable="true" />
+  </ComplexType>
+  <ComplexType Name="getorders_Result">
+    <Property Type="Int32" Name="orderid" Nullable="false" />
+    <Property Type="String" Name="custname" Nullable="true" MaxLength="50" />
+    <Property Type="String" Name="productname" Nullable="true" MaxLength="50" />
+    <Property Type="Int32" Name="quantity" Nullable="true" />
+    <Property Type="Int32" Name="price" Nullable="true" />
+    <Property Type="DateTime" Name="orderdate" Nullable="true" />
+    <Property Type="Int32" Name="custid" Nullable="true" />
+  </ComplexType>
+  <ComplexType Name="getproducts_5_Result">
+    <Property Type="Int32" Name="quantity" Nullable="true" />
+    <Property Type="String" Name="productname" Nullable="true" MaxLength="50" />
+    <Property Type="Int32" Name="orderid" Nullable="false" />
+  </ComplexType>
+  <ComplexType Name="getstudents_Result">
+    <Property Type="Int32" Name="studentid" Nullable="true" />
+    <Property Type="String" Name="studentname" Nullable="true" MaxLength="20" />
+    <Property Type="Byte" Name="age" Nullable="true" />
+    <Property Type="String" Name="st_address" Nullable="true" MaxLength="30" />
+  </ComplexType>
+  <ComplexType Name="showdata_Result">
+    <Property Type="Int32" Name="StudentRollNumber" Nullable="false" />
+    <Property Type="String" Name="studentname" Nullable="false" MaxLength="50" />
+    <Property Type="DateTime" Name="DOB" Nullable="false" />
+    <Property Type="Int32" Name="class" Nullable="false" />
+  </ComplexType>
+  <ComplexType Name="sp_getemp_Result">
+    <Property Type="Int32" Name="EmpID" Nullable="false" />
+    <Property Type="String" Name="EmpName" Nullable="true" MaxLength="100" />
+    <Property Type="Decimal" Name="Salary" Nullable="true" Precision="10" Scale="2" />
+    <Property Type="DateTime" Name="DateOfJoin" Nullable="true" />
+    <Property Type="Int32" Name="DeptID" Nullable="true" />
+  </ComplexType>
+  <ComplexType Name="sp_getrecord_Result">
+    <Property Type="Int32" Name="EmpId" Nullable="false" />
+    <Property Type="String" Name="EmpName" Nullable="true" MaxLength="100" />
+    <Property Type="String" Name="DeptName" Nullable="true" MaxLength="50" />
+  </ComplexType>
+  <ComplexType Name="spGetProductsByCategory_Result">
+    <Property Type="Int32" Name="orderid" Nullable="false" />
+    <Property Type="String" Name="custname" Nullable="true" MaxLength="50" />
+    <Property Type="String" Name="productname" Nullable="true" MaxLength="50" />
+    <Property Type="Int32" Name="quantity" Nullable="true" />
+    <Property Type="Int32" Name="price" Nullable="true" />
+    <Property Type="DateTime" Name="orderdate" Nullable="true" />
+    <Property Type="Int32" Name="custid" Nullable="true" />
+  </ComplexType>
+</Schema>

@@ -1,0 +1,206 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B1664502-F79E-4CFA-BF8D-27FAB4A80ACA}|MVC_Codefirst\\MVC_Codefirst.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\mvc_codefirst\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B1664502-F79E-4CFA-BF8D-27FAB4A80ACA}|MVC_Codefirst\\MVC_Codefirst.csproj|solutionrelative:mvc_codefirst\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1664502-F79E-4CFA-BF8D-27FAB4A80ACA}|MVC_Codefirst\\MVC_Codefirst.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\mvc_codefirst\\mvc_codefirst\\models\\sales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1664502-F79E-4CFA-BF8D-27FAB4A80ACA}|MVC_Codefirst\\MVC_Codefirst.csproj|solutionrelative:mvc_codefirst\\models\\sales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1664502-F79E-4CFA-BF8D-27FAB4A80ACA}|MVC_Codefirst\\MVC_Codefirst.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\mvc_codefirst\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1664502-F79E-4CFA-BF8D-27FAB4A80ACA}|MVC_Codefirst\\MVC_Codefirst.csproj|solutionrelative:mvc_codefirst\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1664502-F79E-4CFA-BF8D-27FAB4A80ACA}|MVC_Codefirst\\MVC_Codefirst.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\mvc_codefirst\\migrations\\202601060710206_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1664502-F79E-4CFA-BF8D-27FAB4A80ACA}|MVC_Codefirst\\MVC_Codefirst.csproj|solutionrelative:mvc_codefirst\\migrations\\202601060710206_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1664502-F79E-4CFA-BF8D-27FAB4A80ACA}|MVC_Codefirst\\MVC_Codefirst.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\mvc_codefirst\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1664502-F79E-4CFA-BF8D-27FAB4A80ACA}|MVC_Codefirst\\MVC_Codefirst.csproj|solutionrelative:mvc_codefirst\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1664502-F79E-4CFA-BF8D-27FAB4A80ACA}|MVC_Codefirst\\MVC_Codefirst.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\mvc_codefirst\\web.release.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B1664502-F79E-4CFA-BF8D-27FAB4A80ACA}|MVC_Codefirst\\MVC_Codefirst.csproj|solutionrelative:mvc_codefirst\\web.release.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1664502-F79E-4CFA-BF8D-27FAB4A80ACA}|MVC_Codefirst\\MVC_Codefirst.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\mvc_codefirst\\web.debug.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B1664502-F79E-4CFA-BF8D-27FAB4A80ACA}|MVC_Codefirst\\MVC_Codefirst.csproj|solutionrelative:mvc_codefirst\\web.debug.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1664502-F79E-4CFA-BF8D-27FAB4A80ACA}|MVC_Codefirst\\MVC_Codefirst.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\mvc_codefirst\\repository\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1664502-F79E-4CFA-BF8D-27FAB4A80ACA}|MVC_Codefirst\\MVC_Codefirst.csproj|solutionrelative:mvc_codefirst\\repository\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1664502-F79E-4CFA-BF8D-27FAB4A80ACA}|MVC_Codefirst\\MVC_Codefirst.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\mvc_codefirst\\repository\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1664502-F79E-4CFA-BF8D-27FAB4A80ACA}|MVC_Codefirst\\MVC_Codefirst.csproj|solutionrelative:mvc_codefirst\\repository\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1664502-F79E-4CFA-BF8D-27FAB4A80ACA}|MVC_Codefirst\\MVC_Codefirst.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\mvc_codefirst\\models\\productcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1664502-F79E-4CFA-BF8D-27FAB4A80ACA}|MVC_Codefirst\\MVC_Codefirst.csproj|solutionrelative:mvc_codefirst\\models\\productcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1664502-F79E-4CFA-BF8D-27FAB4A80ACA}|MVC_Codefirst\\MVC_Codefirst.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\mvc_codefirst\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1664502-F79E-4CFA-BF8D-27FAB4A80ACA}|MVC_Codefirst\\MVC_Codefirst.csproj|solutionrelative:mvc_codefirst\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Sales.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\MVC_Codefirst\\Models\\Sales.cs",
+              "RelativeDocumentMoniker": "MVC_Codefirst\\Models\\Sales.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\MVC_Codefirst\\Models\\Sales.cs",
+              "RelativeToolTip": "MVC_Codefirst\\Models\\Sales.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T06:38:45.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "202601060710206_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\MVC_Codefirst\\Migrations\\202601060710206_InitialCreate.cs",
+              "RelativeDocumentMoniker": "MVC_Codefirst\\Migrations\\202601060710206_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\MVC_Codefirst\\Migrations\\202601060710206_InitialCreate.cs",
+              "RelativeToolTip": "MVC_Codefirst\\Migrations\\202601060710206_InitialCreate.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T07:10:35.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\MVC_Codefirst\\Migrations\\Configuration.cs",
+              "RelativeDocumentMoniker": "MVC_Codefirst\\Migrations\\Configuration.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\MVC_Codefirst\\Migrations\\Configuration.cs",
+              "RelativeToolTip": "MVC_Codefirst\\Migrations\\Configuration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T07:09:40.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Web.Release.config",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\MVC_Codefirst\\Web.Release.config",
+              "RelativeDocumentMoniker": "MVC_Codefirst\\Web.Release.config",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\MVC_Codefirst\\Web.Release.config",
+              "RelativeToolTip": "MVC_Codefirst\\Web.Release.config",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-06T07:02:03.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Web.Debug.config",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\MVC_Codefirst\\Web.Debug.config",
+              "RelativeDocumentMoniker": "MVC_Codefirst\\Web.Debug.config",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\MVC_Codefirst\\Web.Debug.config",
+              "RelativeToolTip": "MVC_Codefirst\\Web.Debug.config",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-06T07:01:57.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\MVC_Codefirst\\Web.config",
+              "RelativeDocumentMoniker": "MVC_Codefirst\\Web.config",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\MVC_Codefirst\\Web.config",
+              "RelativeToolTip": "MVC_Codefirst\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-06T06:55:47.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\MVC_Codefirst\\Repository\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "MVC_Codefirst\\Repository\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\MVC_Codefirst\\Repository\\ProductRepository.cs",
+              "RelativeToolTip": "MVC_Codefirst\\Repository\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T06:45:39.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\MVC_Codefirst\\Repository\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "MVC_Codefirst\\Repository\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\MVC_Codefirst\\Repository\\IProductRepository.cs",
+              "RelativeToolTip": "MVC_Codefirst\\Repository\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T06:44:50.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\MVC_Codefirst\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "MVC_Codefirst\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\MVC_Codefirst\\Models\\Product.cs",
+              "RelativeToolTip": "MVC_Codefirst\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T06:38:22.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductContext.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\MVC_Codefirst\\Models\\ProductContext.cs",
+              "RelativeDocumentMoniker": "MVC_Codefirst\\Models\\ProductContext.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\MVC_Codefirst\\Models\\ProductContext.cs",
+              "RelativeToolTip": "MVC_Codefirst\\Models\\ProductContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T06:37:19.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\MVC_Codefirst\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "MVC_Codefirst\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MVC_Codefirst\\MVC_Codefirst\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "MVC_Codefirst\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T06:31:57.16Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

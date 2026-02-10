@@ -1,0 +1,95 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kanishkac\\Desktop\\NET-Remoting\\Remotingtrn\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5C71A1AE-CD2D-4552-9C8C-6F280BDAA928}|ServerApp\\ServerApp.csproj|C:\\Users\\kanishkac\\Desktop\\NET-Remoting\\Remotingtrn\\serverapp\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C71A1AE-CD2D-4552-9C8C-6F280BDAA928}|ServerApp\\ServerApp.csproj|solutionrelative:serverapp\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{173FF43D-E649-4E76-A50B-0BA1381C9A29}|ClientApp\\ClientApp.csproj|C:\\Users\\kanishkac\\Desktop\\NET-Remoting\\Remotingtrn\\clientapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{173FF43D-E649-4E76-A50B-0BA1381C9A29}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AC67724-8CD2-49B2-BDF0-D56B993A6164}|RemotingLib\\RemotingLib.csproj|c:\\users\\kanishkac\\desktop\\net-remoting\\remotingtrn\\remotinglib\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AC67724-8CD2-49B2-BDF0-D56B993A6164}|RemotingLib\\RemotingLib.csproj|solutionrelative:remotinglib\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEEA3B92-DF70-4F97-A560-924A8CB94729}|Remotingtrn\\Remotingtrn.csproj|C:\\Users\\kanishkac\\Desktop\\NET-Remoting\\Remotingtrn\\remotingtrn\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEEA3B92-DF70-4F97-A560-924A8CB94729}|Remotingtrn\\Remotingtrn.csproj|solutionrelative:remotingtrn\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\NET-Remoting\\Remotingtrn\\RemotingLib\\Class1.cs",
+              "RelativeDocumentMoniker": "RemotingLib\\Class1.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\NET-Remoting\\Remotingtrn\\RemotingLib\\Class1.cs",
+              "RelativeToolTip": "RemotingLib\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T15:56:31.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\NET-Remoting\\Remotingtrn\\ClientApp\\Program.cs",
+              "RelativeDocumentMoniker": "ClientApp\\Program.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\NET-Remoting\\Remotingtrn\\ClientApp\\Program.cs",
+              "RelativeToolTip": "ClientApp\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T15:58:22.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\NET-Remoting\\Remotingtrn\\ServerApp\\Class1.cs",
+              "RelativeDocumentMoniker": "ServerApp\\Class1.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\NET-Remoting\\Remotingtrn\\ServerApp\\Class1.cs",
+              "RelativeToolTip": "ServerApp\\Class1.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T15:57:16.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\NET-Remoting\\Remotingtrn\\Remotingtrn\\Class1.cs",
+              "RelativeDocumentMoniker": "Remotingtrn\\Class1.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\NET-Remoting\\Remotingtrn\\Remotingtrn\\Class1.cs",
+              "RelativeToolTip": "Remotingtrn\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T15:54:50.401Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

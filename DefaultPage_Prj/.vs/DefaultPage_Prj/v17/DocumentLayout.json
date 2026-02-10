@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\DefaultPage_Prj\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3CEBE522-D016-4B97-B483-16102D8B57D4}|DefaultPage_Prj\\DefaultPage_Prj.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\defaultpage_prj\\defaultpage_prj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CEBE522-D016-4B97-B483-16102D8B57D4}|DefaultPage_Prj\\DefaultPage_Prj.csproj|solutionrelative:defaultpage_prj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CEBE522-D016-4B97-B483-16102D8B57D4}|DefaultPage_Prj\\DefaultPage_Prj.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\defaultpage_prj\\defaultpage_prj\\wwwroot\\custom.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3CEBE522-D016-4B97-B483-16102D8B57D4}|DefaultPage_Prj\\DefaultPage_Prj.csproj|solutionrelative:defaultpage_prj\\wwwroot\\custom.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CEBE522-D016-4B97-B483-16102D8B57D4}|DefaultPage_Prj\\DefaultPage_Prj.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\defaultpage_prj\\defaultpage_prj\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3CEBE522-D016-4B97-B483-16102D8B57D4}|DefaultPage_Prj\\DefaultPage_Prj.csproj|solutionrelative:defaultpage_prj\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CEBE522-D016-4B97-B483-16102D8B57D4}|DefaultPage_Prj\\DefaultPage_Prj.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\defaultpage_prj\\defaultpage_prj\\defaultpage_prj.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3CEBE522-D016-4B97-B483-16102D8B57D4}|DefaultPage_Prj\\DefaultPage_Prj.csproj|solutionrelative:defaultpage_prj\\defaultpage_prj.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CEBE522-D016-4B97-B483-16102D8B57D4}|DefaultPage_Prj\\DefaultPage_Prj.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\defaultpage_prj\\defaultpage_prj\\wwwroot\\home.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3CEBE522-D016-4B97-B483-16102D8B57D4}|DefaultPage_Prj\\DefaultPage_Prj.csproj|solutionrelative:defaultpage_prj\\wwwroot\\home.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\DefaultPage_Prj\\DefaultPage_Prj\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "DefaultPage_Prj\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\DefaultPage_Prj\\DefaultPage_Prj\\Properties\\launchSettings.json",
+              "RelativeToolTip": "DefaultPage_Prj\\Properties\\launchSettings.json",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-16T05:48:22.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Custom.html",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\DefaultPage_Prj\\DefaultPage_Prj\\wwwroot\\Custom.html",
+              "RelativeDocumentMoniker": "DefaultPage_Prj\\wwwroot\\Custom.html",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\DefaultPage_Prj\\DefaultPage_Prj\\wwwroot\\Custom.html",
+              "RelativeToolTip": "DefaultPage_Prj\\wwwroot\\Custom.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-16T05:04:52.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\DefaultPage_Prj\\DefaultPage_Prj\\Program.cs",
+              "RelativeDocumentMoniker": "DefaultPage_Prj\\Program.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\DefaultPage_Prj\\DefaultPage_Prj\\Program.cs",
+              "RelativeToolTip": "DefaultPage_Prj\\Program.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T04:49:09.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DefaultPage_Prj",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\DefaultPage_Prj\\DefaultPage_Prj\\DefaultPage_Prj.csproj",
+              "RelativeDocumentMoniker": "DefaultPage_Prj\\DefaultPage_Prj.csproj",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\DefaultPage_Prj\\DefaultPage_Prj\\DefaultPage_Prj.csproj",
+              "RelativeToolTip": "DefaultPage_Prj\\DefaultPage_Prj.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-16T05:49:09.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Home.html",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\DefaultPage_Prj\\DefaultPage_Prj\\wwwroot\\Home.html",
+              "RelativeDocumentMoniker": "DefaultPage_Prj\\wwwroot\\Home.html",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\DefaultPage_Prj\\DefaultPage_Prj\\wwwroot\\Home.html",
+              "RelativeToolTip": "DefaultPage_Prj\\wwwroot\\Home.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-16T04:57:06.279Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

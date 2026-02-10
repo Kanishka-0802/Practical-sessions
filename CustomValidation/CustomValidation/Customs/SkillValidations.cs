@@ -1,0 +1,25 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
+using System.Linq;
+using System.Web;
+using CustomValidation.Models;
+
+namespace CustomValidation.Customs
+{
+    public class SkillValidations : ValidationAttribute
+    {
+        protected override ValidationResult IsValid(object value, ValidationContext validationContext)
+        {
+            List<CheckBox> selected_skills = value as List<CheckBox>;
+            int count = selected_skills == null ? 0 : (from s in selected_skills
+                                                       where s.IsChecked == true
+                                                       select s).Count();
+
+            if (count >= 3)
+                return ValidationResult.Success;
+            else
+                return new ValidationResult(ErrorMessage);
+        }
+    }
+}

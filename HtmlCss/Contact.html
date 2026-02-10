@@ -1,0 +1,102 @@
+<html>
+<head>
+    <title>Contact Page</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<style>
+    h1 {
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .contact-container {
+        display: flex;
+        justify-content: space-between;
+        max-width: 900px;
+        margin: 30px auto;
+        gap: 20px;
+    }
+
+    .contact-info {
+        flex: 1;
+        background: wheat;
+        padding: 30px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-family: Arial, sans-serif;
+        font-size: 16px;
+    }
+
+    .contact-form {
+        flex: 1;
+        background: #f9f9f9;
+        padding: 40px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+    }
+
+    .contact-form label {
+        display: block;
+        margin: 10px 0 5px;
+        font-weight: bold;
+    }
+
+    .contact-form input {
+        width: 100%;
+        padding: 8px;
+        margin-bottom: 15px;
+        border: 1px solid black;
+        border-radius: 4px;
+    }
+
+    button {
+        background-color: green;
+        color: white;
+        width: 100%;
+        padding: 10px;
+        margin-top: 10px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 15px;
+    }
+
+    button:hover {
+        background-color: gray;
+    }
+</style>
+
+<body>
+<header>
+    <h1>Contact us</h1>
+</header>
+<nav>
+   <a href="Home.html">Home</a>
+   <a href="Article.html">Article</a>
+   <a href="Register.html">Register</a>
+   <a href="Gallery.html">Gallery</a>
+   <a href="Contact.html">Contact</a>
+   <a href="videos.html">Videos</a>
+</nav>
+
+<div class="contact-container">
+    <div class="contact-info">
+        <h2>Reach out manually</h2>
+        <p>Email: info@india.com</p>
+        <p>We’d love to hear from you. Drop us a message or contact us directly.</p>
+    </div>
+
+    <div class="contact-form">
+        <label for="email">Enter Email :</label>
+        <input type="email" name="email">
+        <label for="name">Enter Name :</label>
+        <input type="text" name="name">
+        <label for="message">Your Message :</label>
+        <textarea name="message" rows="4"></textarea>
+        <button>Submit</button>
+    </div>
+</div>
+
+<footer></footer>
+</body>
+</html>

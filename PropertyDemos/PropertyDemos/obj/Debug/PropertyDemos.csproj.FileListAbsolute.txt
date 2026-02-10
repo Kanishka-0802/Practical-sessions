@@ -1,0 +1,8 @@
+C:\Users\kanishkac\Desktop\Practice_Session\PropertyDemos\PropertyDemos\bin\Debug\PropertyDemos.exe.config
+C:\Users\kanishkac\Desktop\Practice_Session\PropertyDemos\PropertyDemos\bin\Debug\PropertyDemos.exe
+C:\Users\kanishkac\Desktop\Practice_Session\PropertyDemos\PropertyDemos\bin\Debug\PropertyDemos.pdb
+C:\Users\kanishkac\Desktop\Practice_Session\PropertyDemos\PropertyDemos\obj\Debug\PropertyDemos.csproj.AssemblyReference.cache
+C:\Users\kanishkac\Desktop\Practice_Session\PropertyDemos\PropertyDemos\obj\Debug\PropertyDemos.csproj.CoreCompileInputs.cache
+C:\Users\kanishkac\Desktop\Practice_Session\PropertyDemos\PropertyDemos\obj\Debug\PropertyDemos.exe
+C:\Users\kanishkac\Desktop\Practice_Session\PropertyDemos\PropertyDemos\obj\Debug\PropertyDemos.pdb
+C:\Users\kanishkac\Desktop\Practice_Session\PropertyDemos\PropertyDemos\obj\Debug\PropertyDemos.exe.config

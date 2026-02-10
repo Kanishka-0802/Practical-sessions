@@ -1,0 +1,36 @@
+﻿
+@using Html_Helpers.CustomHelpers
+@{
+    ViewBag.Title = "Index";
+}
+
+<h2>Index</h2>
+<h2>Static Custom Helpers</h2>
+
+<p>
+    @CustomStaticHelpers.LabelwithMark("This is an example for static custom helpers")
+</p>
+<br/>
+<hr />
+<h2>Extension Helpers</h2>
+
+<p>
+    @Html.BlueLabel("This is a Blue Label Extension Custom Helpers")
+
+    @Html.RedLabel("This is a Red Label Extension Custom Helpers")
+</p>
+<br />
+<h2>Inline Helpers</h2>
+
+<!-- Declaration of inlinr helper-->
+
+@helper LabelWithrazor(string content) { 
+    <label><strong><sup>@content</sup></strong></label>
+
+    }
+
+<!-- calling the inline helper-->
+<p>
+
+    @LabelWithrazor("This is an Example for Inline HtmlHelper using ")
+</p>

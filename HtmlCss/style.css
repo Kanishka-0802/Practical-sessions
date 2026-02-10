@@ -1,0 +1,57 @@
+
+body
+{
+background-image:url('https://tse3.mm.bing.net/th/id/OIP.mP0LhrCLsGWbmbiz69CYbwHaEK?w=328&h=184&c=7&r=0&o=7&cb=ucfimg2&dpr=1.5&pid=1.7&rm=3&ucfimg=1');
+background-size: cover; 
+background-attachment:fixed;
+}
+
+nav {
+  height: 130px;
+  margin: 100px auto 0 auto;
+  max-width: 1200px;
+  background-image: url('https://tse4.mm.bing.net/th?q=Plain+Photo+Shoot+Backdrop+Background&w=120&h=120&c=1&rs=1&qlt=70&o=7&cb=1&dpr=1.5&pid=InlineBlock&rm=3&ucfimg=1&mkt=en-IN&cc=IN&setlang=en&adlt=strict&t=1&mw=247');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+
+article
+{
+height:800px;
+background:white;
+margin-left:100px;
+margin-right:100px;
+
+}
+
+footer
+{
+margin-left:100px;
+margin-right:100px;
+height:100px;
+background:#DEB887;
+background-size: cover; 
+}
+
+a {
+  display: inline-block;
+  padding: 8px 26px;
+  margin: 10px;
+  font-size: 18px;
+  text-decoration: none;
+  color: black;
+  background-color: wheat;
+  border-radius: 30px;
+  transition: background-color 0.3s ease;
+}
+
+a:hover {
+  background-color: darkblue;
+  color: white;
+}

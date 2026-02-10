@@ -1,0 +1,32 @@
+﻿@model Custom_Model.Models.CustomModel
+@{
+    ViewBag.Title = "Index";
+}
+
+<h2>Index</h2>
+
+<hr />
+<h2>@ViewBag.fname</h2>
+<br />
+<h2>@ViewBag.mname</h2>
+<br />
+<h2>@ViewBag.lname</h2>
+<br />
+<h2>@ViewBag.ctitle</h2>
+<br />
+<h2>@ViewBag.dt</h2>
+
+<form id="frmdefault" method="post">
+
+
+
+    FirstName   : <input type="text" id="firstname" name="firstname" /><br />
+    MiddleName  : <input type="text" id="middlename" name="middlename" /><br />
+    LastName    : <input type="text" id="lastname" name="lastname" /><br />
+    Title       : <input type="text" id="title" name="title" /><br />
+    Date        : <input type="text" id="day" name="day" /><br />
+    Month       : <input type="text" id="month" name="month" /><br />
+    Year        : <input type="text" id="year" name="year" /><br />
+    <br />
+    <input type="submit" id="submit" name="submit" />
+</form>

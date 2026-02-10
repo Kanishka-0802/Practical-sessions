@@ -1,0 +1,23 @@
+﻿@model IEnumerable<AttributeRouting.Models.Student>
+@{
+    ViewBag.Title = "GetAllStudents";
+}
+
+<h2>GetAllStudents</h2>
+<table class="table table-bordered">
+    <tr>
+        <th>@Html.DisplayNameFor(m => m.Id)</th>
+    
+        <th>@Html.DisplayNameFor(m => m.Name)</th>
+    </tr>
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@Html.DisplayFor(m => item.Id)</td>
+      
+            <td>@Html.DisplayFor(m => item.Name)</td>
+        </tr>
+    }
+</table>
+
+

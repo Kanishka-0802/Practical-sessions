@@ -1,0 +1,209 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kanishkac\\Desktop\\Testing\\TestingAssignment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0662DB95-521F-4E10-A822-3E49B7321B5F}|TestingAssignment\\TestingAssignment.csproj|c:\\users\\kanishkac\\desktop\\testing\\testingassignment\\testingassignment\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0662DB95-521F-4E10-A822-3E49B7321B5F}|TestingAssignment\\TestingAssignment.csproj|solutionrelative:testingassignment\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0662DB95-521F-4E10-A822-3E49B7321B5F}|TestingAssignment\\TestingAssignment.csproj|c:\\users\\kanishkac\\desktop\\testing\\testingassignment\\testingassignment\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0662DB95-521F-4E10-A822-3E49B7321B5F}|TestingAssignment\\TestingAssignment.csproj|solutionrelative:testingassignment\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0662DB95-521F-4E10-A822-3E49B7321B5F}|TestingAssignment\\TestingAssignment.csproj|c:\\users\\kanishkac\\desktop\\testing\\testingassignment\\testingassignment\\studentmark.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0662DB95-521F-4E10-A822-3E49B7321B5F}|TestingAssignment\\TestingAssignment.csproj|solutionrelative:testingassignment\\studentmark.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0662DB95-521F-4E10-A822-3E49B7321B5F}|TestingAssignment\\TestingAssignment.csproj|c:\\users\\kanishkac\\desktop\\testing\\testingassignment\\testingassignment\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0662DB95-521F-4E10-A822-3E49B7321B5F}|TestingAssignment\\TestingAssignment.csproj|solutionrelative:testingassignment\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0662DB95-521F-4E10-A822-3E49B7321B5F}|TestingAssignment\\TestingAssignment.csproj|c:\\users\\kanishkac\\desktop\\testing\\testingassignment\\testingassignment\\asynchronousmethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0662DB95-521F-4E10-A822-3E49B7321B5F}|TestingAssignment\\TestingAssignment.csproj|solutionrelative:testingassignment\\asynchronousmethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0662DB95-521F-4E10-A822-3E49B7321B5F}|TestingAssignment\\TestingAssignment.csproj|c:\\users\\kanishkac\\desktop\\testing\\testingassignment\\testingassignment\\stringconstraints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0662DB95-521F-4E10-A822-3E49B7321B5F}|TestingAssignment\\TestingAssignment.csproj|solutionrelative:testingassignment\\stringconstraints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0662DB95-521F-4E10-A822-3E49B7321B5F}|TestingAssignment\\TestingAssignment.csproj|c:\\users\\kanishkac\\desktop\\testing\\testingassignment\\testingassignment\\stringhelper .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0662DB95-521F-4E10-A822-3E49B7321B5F}|TestingAssignment\\TestingAssignment.csproj|solutionrelative:testingassignment\\stringhelper .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0662DB95-521F-4E10-A822-3E49B7321B5F}|TestingAssignment\\TestingAssignment.csproj|c:\\users\\kanishkac\\desktop\\testing\\testingassignment\\testingassignment\\collections.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0662DB95-521F-4E10-A822-3E49B7321B5F}|TestingAssignment\\TestingAssignment.csproj|solutionrelative:testingassignment\\collections.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0662DB95-521F-4E10-A822-3E49B7321B5F}|TestingAssignment\\TestingAssignment.csproj|c:\\users\\kanishkac\\desktop\\testing\\testingassignment\\testingassignment\\studentservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0662DB95-521F-4E10-A822-3E49B7321B5F}|TestingAssignment\\TestingAssignment.csproj|solutionrelative:testingassignment\\studentservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0662DB95-521F-4E10-A822-3E49B7321B5F}|TestingAssignment\\TestingAssignment.csproj|c:\\users\\kanishkac\\desktop\\testing\\testingassignment\\testingassignment\\multipleparameter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0662DB95-521F-4E10-A822-3E49B7321B5F}|TestingAssignment\\TestingAssignment.csproj|solutionrelative:testingassignment\\multipleparameter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0662DB95-521F-4E10-A822-3E49B7321B5F}|TestingAssignment\\TestingAssignment.csproj|c:\\users\\kanishkac\\desktop\\testing\\testingassignment\\testingassignment\\setupandteardown.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0662DB95-521F-4E10-A822-3E49B7321B5F}|TestingAssignment\\TestingAssignment.csproj|solutionrelative:testingassignment\\setupandteardown.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BankAccount.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Testing\\TestingAssignment\\TestingAssignment\\BankAccount.cs",
+              "RelativeDocumentMoniker": "TestingAssignment\\BankAccount.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Testing\\TestingAssignment\\TestingAssignment\\BankAccount.cs",
+              "RelativeToolTip": "TestingAssignment\\BankAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T16:34:14.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentMark.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Testing\\TestingAssignment\\TestingAssignment\\StudentMark.cs",
+              "RelativeDocumentMoniker": "TestingAssignment\\StudentMark.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Testing\\TestingAssignment\\TestingAssignment\\StudentMark.cs",
+              "RelativeToolTip": "TestingAssignment\\StudentMark.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T11:46:26.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AsynchronousMethod.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Testing\\TestingAssignment\\TestingAssignment\\AsynchronousMethod.cs",
+              "RelativeDocumentMoniker": "TestingAssignment\\AsynchronousMethod.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Testing\\TestingAssignment\\TestingAssignment\\AsynchronousMethod.cs",
+              "RelativeToolTip": "TestingAssignment\\AsynchronousMethod.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T10:56:51.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StringConstraints.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Testing\\TestingAssignment\\TestingAssignment\\StringConstraints.cs",
+              "RelativeDocumentMoniker": "TestingAssignment\\StringConstraints.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Testing\\TestingAssignment\\TestingAssignment\\StringConstraints.cs",
+              "RelativeToolTip": "TestingAssignment\\StringConstraints.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAADwvxAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T10:47:25.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Collections.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Testing\\TestingAssignment\\TestingAssignment\\Collections.cs",
+              "RelativeDocumentMoniker": "TestingAssignment\\Collections.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Testing\\TestingAssignment\\TestingAssignment\\Collections.cs",
+              "RelativeToolTip": "TestingAssignment\\Collections.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T10:22:06.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SetupAndTearDown.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Testing\\TestingAssignment\\TestingAssignment\\SetupAndTearDown.cs",
+              "RelativeDocumentMoniker": "TestingAssignment\\SetupAndTearDown.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Testing\\TestingAssignment\\TestingAssignment\\SetupAndTearDown.cs",
+              "RelativeToolTip": "TestingAssignment\\SetupAndTearDown.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T09:55:34.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StudentService .cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Testing\\TestingAssignment\\TestingAssignment\\StudentService .cs",
+              "RelativeDocumentMoniker": "TestingAssignment\\StudentService .cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Testing\\TestingAssignment\\TestingAssignment\\StudentService .cs",
+              "RelativeToolTip": "TestingAssignment\\StudentService .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T09:45:07.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MultipleParameter.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Testing\\TestingAssignment\\TestingAssignment\\MultipleParameter.cs",
+              "RelativeDocumentMoniker": "TestingAssignment\\MultipleParameter.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Testing\\TestingAssignment\\TestingAssignment\\MultipleParameter.cs",
+              "RelativeToolTip": "TestingAssignment\\MultipleParameter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T09:36:51.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StringHelper .cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Testing\\TestingAssignment\\TestingAssignment\\StringHelper .cs",
+              "RelativeDocumentMoniker": "TestingAssignment\\StringHelper .cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Testing\\TestingAssignment\\TestingAssignment\\StringHelper .cs",
+              "RelativeToolTip": "TestingAssignment\\StringHelper .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T09:24:13.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Calculator.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Testing\\TestingAssignment\\TestingAssignment\\Calculator.cs",
+              "RelativeDocumentMoniker": "TestingAssignment\\Calculator.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Testing\\TestingAssignment\\TestingAssignment\\Calculator.cs",
+              "RelativeToolTip": "TestingAssignment\\Calculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T09:13:22.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Testing\\TestingAssignment\\TestingAssignment\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "TestingAssignment\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Testing\\TestingAssignment\\TestingAssignment\\UnitTest1.cs",
+              "RelativeToolTip": "TestingAssignment\\UnitTest1.cs",
+              "ViewState": "AgIAALIAAAAAAAAAAAAYwJcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T09:12:35.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

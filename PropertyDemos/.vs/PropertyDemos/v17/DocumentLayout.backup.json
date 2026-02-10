@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\PropertyDemos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DE104C64-D380-46E7-A072-57066DA6D6E6}|PropertyDemos\\PropertyDemos.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\propertydemos\\propertydemos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE104C64-D380-46E7-A072-57066DA6D6E6}|PropertyDemos\\PropertyDemos.csproj|solutionrelative:propertydemos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\PropertyDemos\\PropertyDemos\\Program.cs",
+              "RelativeDocumentMoniker": "PropertyDemos\\Program.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\PropertyDemos\\PropertyDemos\\Program.cs*",
+              "RelativeToolTip": "PropertyDemos\\Program.cs*",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T11:52:49.278Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+create new repository - project1
+
+settings 
+
+collaboration
+1.add people 
+2.manage access for accessing the git 
+3.
+
+

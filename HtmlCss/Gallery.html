@@ -1,0 +1,79 @@
+<html>
+<head>
+    <title>Gallery Page</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<style>
+.images {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 50px auto;
+  position: relative;
+}
+ 
+.zoomrotate {
+  width: 250px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  box-shadow: 0 0 5px rgba(0,0,0,0.3);
+  position: relative;
+}
+ 
+ 
+.zoomrotate:nth-child(1) {
+  top: 0px;
+  left: 0px;
+  z-index: 1;
+}
+.zoomrotate:nth-child(2) {
+  top: 50px;
+  left: -105px;
+  z-index: 2;
+}
+.zoomrotate:nth-child(3) {
+  top: 90px;
+  left: -195px;
+  z-index: 3;
+}
+ 
+ 
+.zoomrotate:hover {
+  transform: scale(1.2) rotate(-8deg) translateY(-10px);
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+  z-index: 10;
+}
+h1{
+    text-align: center;
+
+}
+</style>
+
+<body>
+<header>
+       <h1>Gallery Page</h1>
+</header>
+<nav>
+   <a href="Home.html">Home</a>
+    <a href="Article.html">Article</a>
+    <a href="Register.html">Register</a>
+    <a href="Gallery.html">Gallery</a>
+    <a href="Contact.html">Contact</a>
+    <a href="videos.html">Videos</a>
+  
+</nav>
+<h1>Hyderabad Places</h1>
+  <article class="images">
+    
+<img src="https://tse2.mm.bing.net/th?q=Hyderabad%20Historical%20Places&pid=ImgDet&w=150&h=150&c=1&p=1&rs=1&t=1&dpr=1.5&mkt=en-in&adlt=strict&o=7&rm=3" alt="Image 1" class="zoomrotate">
+<img src="https://tse2.mm.bing.net/th?q=Hyderabad%20Special%20Places&pid=ImgDet&w=150&h=150&c=1&p=1&rs=1&t=1&dpr=1.5&mkt=en-in&adlt=strict&o=7&rm=3" alt="Image 2" class="zoomrotate">
+<img src="https://www.bing.com/th/id/OSK.HEROENm1gFWkuFckB_jNBCZ-grJCgRlBl3qmfUMMZ5A4CM8?w=296&h=176&c=1&rs=2&o=6&cb=ucfimg1&dpr=1.5&pid=SANGAM&ucfimg=1" alt="Image 3" class="zoomrotate">
+</article>
+<footer>
+
+</footer>
+
+</body>
+</html>

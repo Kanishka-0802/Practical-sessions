@@ -1,0 +1,79 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\Layout_Prj\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7C59712A-4B37-4B51-B788-7BBDF76B5FC4}|Layout_Prj\\Layout_Prj.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\layout_prj\\layout_prj\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C59712A-4B37-4B51-B788-7BBDF76B5FC4}|Layout_Prj\\Layout_Prj.csproj|solutionrelative:layout_prj\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C59712A-4B37-4B51-B788-7BBDF76B5FC4}|Layout_Prj\\Layout_Prj.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\layout_prj\\layout_prj\\views\\shared\\differentlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C59712A-4B37-4B51-B788-7BBDF76B5FC4}|Layout_Prj\\Layout_Prj.csproj|solutionrelative:layout_prj\\views\\shared\\differentlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C59712A-4B37-4B51-B788-7BBDF76B5FC4}|Layout_Prj\\Layout_Prj.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\layout_prj\\layout_prj\\views\\shared\\_customlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C59712A-4B37-4B51-B788-7BBDF76B5FC4}|Layout_Prj\\Layout_Prj.csproj|solutionrelative:layout_prj\\views\\shared\\_customlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\Layout_Prj\\Layout_Prj\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Layout_Prj\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\Layout_Prj\\Layout_Prj\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Layout_Prj\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T12:27:40.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DifferentLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\Layout_Prj\\Layout_Prj\\Views\\Shared\\DifferentLayout.cshtml",
+              "RelativeDocumentMoniker": "Layout_Prj\\Views\\Shared\\DifferentLayout.cshtml",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\Layout_Prj\\Layout_Prj\\Views\\Shared\\DifferentLayout.cshtml",
+              "RelativeToolTip": "Layout_Prj\\Views\\Shared\\DifferentLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T11:05:58.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_CustomLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\Layout_Prj\\Layout_Prj\\Views\\Shared\\_CustomLayout.cshtml",
+              "RelativeDocumentMoniker": "Layout_Prj\\Views\\Shared\\_CustomLayout.cshtml",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\Layout_Prj\\Layout_Prj\\Views\\Shared\\_CustomLayout.cshtml",
+              "RelativeToolTip": "Layout_Prj\\Views\\Shared\\_CustomLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T10:47:04.043Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

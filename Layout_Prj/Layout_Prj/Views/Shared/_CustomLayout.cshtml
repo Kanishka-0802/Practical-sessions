@@ -1,0 +1,29 @@
+﻿
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>_CustomLayout</title>
+</head>
+<body>
+    <table border="1" style="width:800px;font-family:Arial">
+        <tr>
+            <td colspan="2" style="text-align:center;background-color:darkred;color:white">
+                <h3>Infinite Computers Solutions</h3>
+            </td>
+        </tr>
+        <tr>
+            <td style="width:200px;background-color:orange;color:white">
+                @Html.ActionLink("Employee List", "Index");
+            </td>
+            <td style="width:600px;">@RenderBody()</td>
+
+        </tr>
+        <tr>
+            <td colspan="2" style="text-align:center;font-size:x-small;background-color:orange;color:black">
+                &copy;2026 Infinite Computers Ltd..,
+        </tr>
+    </table>
+</body>
+</html>

@@ -1,0 +1,2 @@
+C:\Users\kanishkac\Desktop\Practice_Session\MVC_DatabaseFirst\MVC_DatabaseFirst\obj\Debug\MVC_DatabaseFirst.csproj.AssemblyReference.cache
+C:\Users\kanishkac\Desktop\Practice_Session\MVC_DatabaseFirst\MVC_DatabaseFirst\obj\Debug\MVC_DatabaseFirst.csproj.CoreCompileInputs.cache

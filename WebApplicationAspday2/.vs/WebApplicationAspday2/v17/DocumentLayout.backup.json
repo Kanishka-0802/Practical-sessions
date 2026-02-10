@@ -1,0 +1,351 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\webapplicationaspday2\\webapplicationaspday2\\applicationstate.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|solutionrelative:webapplicationaspday2\\applicationstate.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\webapplicationaspday2\\webapplicationaspday2\\applicationstate.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|solutionrelative:webapplicationaspday2\\applicationstate.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\webapplicationaspday2\\webapplicationaspday2\\applicationstate.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|solutionrelative:webapplicationaspday2\\applicationstate.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\webapplicationaspday2\\webapplicationaspday2\\querystringsource.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|solutionrelative:webapplicationaspday2\\querystringsource.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\webapplicationaspday2\\webapplicationaspday2\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|solutionrelative:webapplicationaspday2\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\webapplicationaspday2\\webapplicationaspday2\\querystringsource.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|solutionrelative:webapplicationaspday2\\querystringsource.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\webapplicationaspday2\\webapplicationaspday2\\firstsession.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|solutionrelative:webapplicationaspday2\\firstsession.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\webapplicationaspday2\\webapplicationaspday2\\firstsession.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|solutionrelative:webapplicationaspday2\\firstsession.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\webapplicationaspday2\\webapplicationaspday2\\firstsession.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|solutionrelative:webapplicationaspday2\\firstsession.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\webapplicationaspday2\\webapplicationaspday2\\querystringdestination.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|solutionrelative:webapplicationaspday2\\querystringdestination.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\webapplicationaspday2\\webapplicationaspday2\\querystringdestination.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|solutionrelative:webapplicationaspday2\\querystringdestination.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\webapplicationaspday2\\webapplicationaspday2\\querystringdestination.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|solutionrelative:webapplicationaspday2\\querystringdestination.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\webapplicationaspday2\\webapplicationaspday2\\querystringsource.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|solutionrelative:webapplicationaspday2\\querystringsource.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\webapplicationaspday2\\webapplicationaspday2\\thirdsession.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|solutionrelative:webapplicationaspday2\\thirdsession.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\webapplicationaspday2\\webapplicationaspday2\\thirdsession.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|solutionrelative:webapplicationaspday2\\thirdsession.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\webapplicationaspday2\\webapplicationaspday2\\thirdsession.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|solutionrelative:webapplicationaspday2\\thirdsession.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\webapplicationaspday2\\webapplicationaspday2\\secondsession.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|solutionrelative:webapplicationaspday2\\secondsession.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\webapplicationaspday2\\webapplicationaspday2\\secondsession.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|solutionrelative:webapplicationaspday2\\secondsession.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\webapplicationaspday2\\webapplicationaspday2\\secondsession.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{130ECE5D-BF6E-4313-A709-2812A898D8D1}|WebApplicationAspday2\\WebApplicationAspday2.csproj|solutionrelative:webapplicationaspday2\\secondsession.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationState.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\ApplicationState.aspx.designer.cs",
+              "RelativeDocumentMoniker": "WebApplicationAspday2\\ApplicationState.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\ApplicationState.aspx.designer.cs",
+              "RelativeToolTip": "WebApplicationAspday2\\ApplicationState.aspx.designer.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T12:07:01.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationState.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\ApplicationState.aspx.cs",
+              "RelativeDocumentMoniker": "WebApplicationAspday2\\ApplicationState.aspx.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\ApplicationState.aspx.cs*",
+              "RelativeToolTip": "WebApplicationAspday2\\ApplicationState.aspx.cs*",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAmwBoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T12:06:34.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApplicationState.aspx",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\ApplicationState.aspx",
+              "RelativeDocumentMoniker": "WebApplicationAspday2\\ApplicationState.aspx",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\ApplicationState.aspx*",
+              "RelativeToolTip": "WebApplicationAspday2\\ApplicationState.aspx*",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-23T12:05:26.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\Web.config",
+              "RelativeDocumentMoniker": "WebApplicationAspday2\\Web.config",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\Web.config",
+              "RelativeToolTip": "WebApplicationAspday2\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-23T09:30:50.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "QueryStringDestination.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\QueryStringDestination.aspx.designer.cs",
+              "RelativeDocumentMoniker": "WebApplicationAspday2\\QueryStringDestination.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\QueryStringDestination.aspx.designer.cs",
+              "RelativeToolTip": "WebApplicationAspday2\\QueryStringDestination.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:20:13.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "QueryStringDestination.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\QueryStringDestination.aspx.cs",
+              "RelativeDocumentMoniker": "WebApplicationAspday2\\QueryStringDestination.aspx.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\QueryStringDestination.aspx.cs",
+              "RelativeToolTip": "WebApplicationAspday2\\QueryStringDestination.aspx.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAmwBsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:19:36.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "QueryStringDestination.aspx",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\QueryStringDestination.aspx",
+              "RelativeDocumentMoniker": "WebApplicationAspday2\\QueryStringDestination.aspx",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\QueryStringDestination.aspx",
+              "RelativeToolTip": "WebApplicationAspday2\\QueryStringDestination.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-23T09:18:42.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "QueryStringSource.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\QueryStringSource.aspx.designer.cs",
+              "RelativeDocumentMoniker": "WebApplicationAspday2\\QueryStringSource.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\QueryStringSource.aspx.designer.cs",
+              "RelativeToolTip": "WebApplicationAspday2\\QueryStringSource.aspx.designer.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:17:19.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "QueryStringSource.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\QueryStringSource.aspx.cs",
+              "RelativeDocumentMoniker": "WebApplicationAspday2\\QueryStringSource.aspx.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\QueryStringSource.aspx.cs",
+              "RelativeToolTip": "WebApplicationAspday2\\QueryStringSource.aspx.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:16:54.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "QueryStringSource.aspx",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\QueryStringSource.aspx",
+              "RelativeDocumentMoniker": "WebApplicationAspday2\\QueryStringSource.aspx",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\QueryStringSource.aspx",
+              "RelativeToolTip": "WebApplicationAspday2\\QueryStringSource.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-23T09:16:27.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ThirdSession.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\ThirdSession.aspx.designer.cs",
+              "RelativeDocumentMoniker": "WebApplicationAspday2\\ThirdSession.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\ThirdSession.aspx.designer.cs",
+              "RelativeToolTip": "WebApplicationAspday2\\ThirdSession.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:15:27.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ThirdSession.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\ThirdSession.aspx.cs",
+              "RelativeDocumentMoniker": "WebApplicationAspday2\\ThirdSession.aspx.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\ThirdSession.aspx.cs",
+              "RelativeToolTip": "WebApplicationAspday2\\ThirdSession.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:14:56.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ThirdSession.aspx",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\ThirdSession.aspx",
+              "RelativeDocumentMoniker": "WebApplicationAspday2\\ThirdSession.aspx",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\ThirdSession.aspx",
+              "RelativeToolTip": "WebApplicationAspday2\\ThirdSession.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-23T09:14:18.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SecondSession.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\SecondSession.aspx.designer.cs",
+              "RelativeDocumentMoniker": "WebApplicationAspday2\\SecondSession.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\SecondSession.aspx.designer.cs",
+              "RelativeToolTip": "WebApplicationAspday2\\SecondSession.aspx.designer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:12:48.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SecondSession.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\SecondSession.aspx.cs",
+              "RelativeDocumentMoniker": "WebApplicationAspday2\\SecondSession.aspx.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\SecondSession.aspx.cs",
+              "RelativeToolTip": "WebApplicationAspday2\\SecondSession.aspx.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAqwBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:12:34.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SecondSession.aspx",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\SecondSession.aspx",
+              "RelativeDocumentMoniker": "WebApplicationAspday2\\SecondSession.aspx",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\SecondSession.aspx",
+              "RelativeToolTip": "WebApplicationAspday2\\SecondSession.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-23T09:11:53.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FirstSession.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\FirstSession.aspx.designer.cs",
+              "RelativeDocumentMoniker": "WebApplicationAspday2\\FirstSession.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\FirstSession.aspx.designer.cs",
+              "RelativeToolTip": "WebApplicationAspday2\\FirstSession.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:11:02.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FirstSession.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\FirstSession.aspx.cs",
+              "RelativeDocumentMoniker": "WebApplicationAspday2\\FirstSession.aspx.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\FirstSession.aspx.cs",
+              "RelativeToolTip": "WebApplicationAspday2\\FirstSession.aspx.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAiwBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:10:19.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FirstSession.aspx",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\FirstSession.aspx",
+              "RelativeDocumentMoniker": "WebApplicationAspday2\\FirstSession.aspx",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\WebApplicationAspday2\\WebApplicationAspday2\\FirstSession.aspx",
+              "RelativeToolTip": "WebApplicationAspday2\\FirstSession.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-23T09:09:34.718Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

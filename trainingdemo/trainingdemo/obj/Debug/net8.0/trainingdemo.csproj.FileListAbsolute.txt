@@ -1,0 +1,14 @@
+C:\Users\kanishkac\Desktop\Practice_Session\trainingdemo\trainingdemo\bin\Debug\net8.0\trainingdemo.exe
+C:\Users\kanishkac\Desktop\Practice_Session\trainingdemo\trainingdemo\bin\Debug\net8.0\trainingdemo.deps.json
+C:\Users\kanishkac\Desktop\Practice_Session\trainingdemo\trainingdemo\bin\Debug\net8.0\trainingdemo.runtimeconfig.json
+C:\Users\kanishkac\Desktop\Practice_Session\trainingdemo\trainingdemo\bin\Debug\net8.0\trainingdemo.dll
+C:\Users\kanishkac\Desktop\Practice_Session\trainingdemo\trainingdemo\bin\Debug\net8.0\trainingdemo.pdb
+C:\Users\kanishkac\Desktop\Practice_Session\trainingdemo\trainingdemo\obj\Debug\net8.0\trainingdemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kanishkac\Desktop\Practice_Session\trainingdemo\trainingdemo\obj\Debug\net8.0\trainingdemo.AssemblyInfoInputs.cache
+C:\Users\kanishkac\Desktop\Practice_Session\trainingdemo\trainingdemo\obj\Debug\net8.0\trainingdemo.AssemblyInfo.cs
+C:\Users\kanishkac\Desktop\Practice_Session\trainingdemo\trainingdemo\obj\Debug\net8.0\trainingdemo.csproj.CoreCompileInputs.cache
+C:\Users\kanishkac\Desktop\Practice_Session\trainingdemo\trainingdemo\obj\Debug\net8.0\trainingdemo.dll
+C:\Users\kanishkac\Desktop\Practice_Session\trainingdemo\trainingdemo\obj\Debug\net8.0\refint\trainingdemo.dll
+C:\Users\kanishkac\Desktop\Practice_Session\trainingdemo\trainingdemo\obj\Debug\net8.0\trainingdemo.pdb
+C:\Users\kanishkac\Desktop\Practice_Session\trainingdemo\trainingdemo\obj\Debug\net8.0\trainingdemo.genruntimeconfig.cache
+C:\Users\kanishkac\Desktop\Practice_Session\trainingdemo\trainingdemo\obj\Debug\net8.0\ref\trainingdemo.dll

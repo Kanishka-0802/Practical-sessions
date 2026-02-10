@@ -1,0 +1,150 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CollectionsDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C616C7C4-0025-4CB0-BE18-FFC81DA8A1E0}|CollectionsDemo\\CollectionsDemo.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\collectionsdemo\\collectionsdemo\\icomparerinterfacedemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C616C7C4-0025-4CB0-BE18-FFC81DA8A1E0}|CollectionsDemo\\CollectionsDemo.csproj|solutionrelative:collectionsdemo\\icomparerinterfacedemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C616C7C4-0025-4CB0-BE18-FFC81DA8A1E0}|CollectionsDemo\\CollectionsDemo.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CollectionsDemo\\collectionsdemo\\sortedlistdemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C616C7C4-0025-4CB0-BE18-FFC81DA8A1E0}|CollectionsDemo\\CollectionsDemo.csproj|solutionrelative:collectionsdemo\\sortedlistdemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C616C7C4-0025-4CB0-BE18-FFC81DA8A1E0}|CollectionsDemo\\CollectionsDemo.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CollectionsDemo\\collectionsdemo\\icomparabledemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C616C7C4-0025-4CB0-BE18-FFC81DA8A1E0}|CollectionsDemo\\CollectionsDemo.csproj|solutionrelative:collectionsdemo\\icomparabledemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C616C7C4-0025-4CB0-BE18-FFC81DA8A1E0}|CollectionsDemo\\CollectionsDemo.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CollectionsDemo\\collectionsdemo\\arraylistwithcomplextype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C616C7C4-0025-4CB0-BE18-FFC81DA8A1E0}|CollectionsDemo\\CollectionsDemo.csproj|solutionrelative:collectionsdemo\\arraylistwithcomplextype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C616C7C4-0025-4CB0-BE18-FFC81DA8A1E0}|CollectionsDemo\\CollectionsDemo.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CollectionsDemo\\collectionsdemo\\queuedemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C616C7C4-0025-4CB0-BE18-FFC81DA8A1E0}|CollectionsDemo\\CollectionsDemo.csproj|solutionrelative:collectionsdemo\\queuedemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C616C7C4-0025-4CB0-BE18-FFC81DA8A1E0}|CollectionsDemo\\CollectionsDemo.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CollectionsDemo\\collectionsdemo\\stackdemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C616C7C4-0025-4CB0-BE18-FFC81DA8A1E0}|CollectionsDemo\\CollectionsDemo.csproj|solutionrelative:collectionsdemo\\stackdemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C616C7C4-0025-4CB0-BE18-FFC81DA8A1E0}|CollectionsDemo\\CollectionsDemo.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CollectionsDemo\\collectionsdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C616C7C4-0025-4CB0-BE18-FFC81DA8A1E0}|CollectionsDemo\\CollectionsDemo.csproj|solutionrelative:collectionsdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C616C7C4-0025-4CB0-BE18-FFC81DA8A1E0}|CollectionsDemo\\CollectionsDemo.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CollectionsDemo\\collectionsdemo\\hashtabledemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C616C7C4-0025-4CB0-BE18-FFC81DA8A1E0}|CollectionsDemo\\CollectionsDemo.csproj|solutionrelative:collectionsdemo\\hashtabledemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IComparerInterfaceDemo.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CollectionsDemo\\CollectionsDemo\\IComparerInterfaceDemo.cs",
+              "RelativeDocumentMoniker": "CollectionsDemo\\IComparerInterfaceDemo.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CollectionsDemo\\CollectionsDemo\\IComparerInterfaceDemo.cs",
+              "RelativeToolTip": "CollectionsDemo\\IComparerInterfaceDemo.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowCAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T07:27:08.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IcomparableDemo.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CollectionsDemo\\CollectionsDemo\\IcomparableDemo.cs",
+              "RelativeDocumentMoniker": "CollectionsDemo\\IcomparableDemo.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CollectionsDemo\\CollectionsDemo\\IcomparableDemo.cs",
+              "RelativeToolTip": "CollectionsDemo\\IcomparableDemo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T06:48:30.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SortedListDemo.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CollectionsDemo\\CollectionsDemo\\SortedListDemo.cs",
+              "RelativeDocumentMoniker": "CollectionsDemo\\SortedListDemo.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CollectionsDemo\\CollectionsDemo\\SortedListDemo.cs",
+              "RelativeToolTip": "CollectionsDemo\\SortedListDemo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T05:01:36.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "QueueDemo.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CollectionsDemo\\CollectionsDemo\\QueueDemo.cs",
+              "RelativeDocumentMoniker": "CollectionsDemo\\QueueDemo.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CollectionsDemo\\CollectionsDemo\\QueueDemo.cs",
+              "RelativeToolTip": "CollectionsDemo\\QueueDemo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T04:27:03.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StackDemo.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CollectionsDemo\\CollectionsDemo\\StackDemo.cs",
+              "RelativeDocumentMoniker": "CollectionsDemo\\StackDemo.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CollectionsDemo\\CollectionsDemo\\StackDemo.cs",
+              "RelativeToolTip": "CollectionsDemo\\StackDemo.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAiwCYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T04:26:45.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ArrayListwithComplexType.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CollectionsDemo\\CollectionsDemo\\ArrayListwithComplexType.cs",
+              "RelativeDocumentMoniker": "CollectionsDemo\\ArrayListwithComplexType.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CollectionsDemo\\CollectionsDemo\\ArrayListwithComplexType.cs",
+              "RelativeToolTip": "CollectionsDemo\\ArrayListwithComplexType.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAUwIcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T10:20:44.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Hashtabledemo.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CollectionsDemo\\CollectionsDemo\\Hashtabledemo.cs",
+              "RelativeDocumentMoniker": "CollectionsDemo\\Hashtabledemo.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CollectionsDemo\\CollectionsDemo\\Hashtabledemo.cs",
+              "RelativeToolTip": "CollectionsDemo\\Hashtabledemo.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAQwBMAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T07:51:45.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CollectionsDemo\\CollectionsDemo\\Program.cs",
+              "RelativeDocumentMoniker": "CollectionsDemo\\Program.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\CollectionsDemo\\CollectionsDemo\\Program.cs",
+              "RelativeToolTip": "CollectionsDemo\\Program.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwCkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T05:22:17.419Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

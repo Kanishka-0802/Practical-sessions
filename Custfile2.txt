@@ -1,0 +1,4 @@
+Custid,CustName,Shortname
+1,Rajesh,Raj
+4,Sathish,sath
+5,Cemalkarahan,cemel

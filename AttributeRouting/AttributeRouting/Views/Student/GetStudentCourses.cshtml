@@ -1,0 +1,12 @@
+﻿@{
+    ViewBag.Title = "GetStudentCourses";
+}
+
+<h2>GetStudentCourses</h2>
+
+<ul>
+    @foreach (var c in ViewBag.courses)
+    {
+        <li>@c</li>
+    }
+</ul>

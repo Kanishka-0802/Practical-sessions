@@ -1,0 +1,2534 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+      <Schema Namespace="masterModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2008" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <EntityType Name="a">
+          <Key>
+            <PropertyRef Name="custid" />
+          </Key>
+          <Property Name="custid" Type="int" Nullable="false" />
+          <Property Name="custname" Type="varchar" MaxLength="12" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6013: The table/view 'master.dbo.b' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
+        <EntityType Name="b">
+          <Property Name="custid" Type="int" />
+          <Property Name="product" Type="varchar" MaxLength="12" />
+        </EntityType>-->
+        <EntityType Name="BankAccount">
+          <Key>
+            <PropertyRef Name="Account_id" />
+          </Key>
+          <Property Name="Account_id" Type="int" Nullable="false" />
+          <Property Name="Acc_Name" Type="varchar" MaxLength="20" />
+          <Property Name="Balance" Type="int" />
+        </EntityType>
+        <EntityType Name="courses_A">
+          <Key>
+            <PropertyRef Name="courseid" />
+          </Key>
+          <Property Name="courseid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="coursename" Type="varchar" MaxLength="100" Nullable="false" />
+          <Property Name="credits" Type="int" Nullable="false" />
+          <Property Name="semester" Type="varchar" MaxLength="20" Nullable="false" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'master.dbo.custhistory' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="custhistory">
+          <Key>
+            <PropertyRef Name="custid" />
+          </Key>
+          <Property Name="custid" Type="tinyint" Nullable="false" />
+          <Property Name="custname" Type="varchar" MaxLength="30" />
+          <Property Name="age" Type="tinyint" />
+          <Property Name="caddress" Type="varchar" MaxLength="30" />
+          <Property Name="cphone" Type="bigint" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6013: The table/view 'master.dbo.customerhistory' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
+        <EntityType Name="customerhistory">
+          <Property Name="custid" Type="int" />
+          <Property Name="custname" Type="varchar" MaxLength="50" />
+          <Property Name="caddress" Type="varchar" MaxLength="100" />
+          <Property Name="deleted_date" Type="datetime" />
+        </EntityType>-->
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'master.dbo.customernew' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="customernew">
+          <Key>
+            <PropertyRef Name="custid" />
+          </Key>
+          <Property Name="custid" Type="tinyint" Nullable="false" />
+          <Property Name="custname" Type="varchar" MaxLength="30" />
+          <Property Name="age" Type="tinyint" />
+          <Property Name="caddress" Type="varchar" MaxLength="30" />
+          <Property Name="cphone" Type="bigint" />
+        </EntityType>
+        <EntityType Name="customers">
+          <Key>
+            <PropertyRef Name="custid" />
+          </Key>
+          <Property Name="custid" Type="tinyint" Nullable="false" />
+          <Property Name="custname" Type="varchar" MaxLength="30" />
+          <Property Name="age" Type="tinyint" />
+          <Property Name="caddress" Type="varchar" MaxLength="30" />
+          <Property Name="cphone" Type="bigint" />
+        </EntityType>
+        <EntityType Name="customers_1">
+          <Key>
+            <PropertyRef Name="custid" />
+          </Key>
+          <Property Name="custid" Type="int" Nullable="false" />
+          <Property Name="custname" Type="varchar" MaxLength="50" />
+          <Property Name="age" Type="int" />
+          <Property Name="caddress" Type="varchar" MaxLength="50" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'master.dbo.customers_5' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="customers_5">
+          <Key>
+            <PropertyRef Name="Id" />
+          </Key>
+          <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Custname" Type="varchar" MaxLength="20" />
+          <Property Name="Age" Type="int" />
+          <Property Name="Caddress" Type="varchar" MaxLength="30" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6013: The table/view 'master.dbo.custs_1' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
+        <EntityType Name="custs_1">
+          <Property Name="custid" Type="int" />
+          <Property Name="custname" Type="varchar" MaxLength="20" />
+          <Property Name="caddress" Type="varchar" MaxLength="30" />
+        </EntityType>-->
+        <EntityType Name="Department">
+          <Key>
+            <PropertyRef Name="DeptID" />
+          </Key>
+          <Property Name="DeptID" Type="int" Nullable="false" />
+          <Property Name="DeptName" Type="varchar" MaxLength="50" />
+        </EntityType>
+        <EntityType Name="Department_01">
+          <Key>
+            <PropertyRef Name="DeptID" />
+          </Key>
+          <Property Name="DeptID" Type="int" Nullable="false" />
+          <Property Name="DeptName" Type="varchar" MaxLength="50" />
+        </EntityType>
+        <EntityType Name="Departments">
+          <Key>
+            <PropertyRef Name="DeptId" />
+          </Key>
+          <Property Name="DeptId" Type="int" Nullable="false" />
+          <Property Name="DeptName" Type="varchar" MaxLength="100" />
+        </EntityType>
+        <EntityType Name="Dept_E">
+          <Key>
+            <PropertyRef Name="DeptID" />
+          </Key>
+          <Property Name="DeptID" Type="int" Nullable="false" />
+          <Property Name="DeptName" Type="varchar" MaxLength="50" />
+        </EntityType>
+        <EntityType Name="Emp">
+          <Key>
+            <PropertyRef Name="EmployeeID" />
+          </Key>
+          <Property Name="EmployeeID" Type="int" Nullable="false" />
+          <Property Name="EmployeeName" Type="varchar" MaxLength="50" />
+          <Property Name="Department" Type="varchar" MaxLength="50" />
+          <Property Name="Salary" Type="int" />
+          <Property Name="qty" Type="int" />
+        </EntityType>
+        <EntityType Name="Emp_E">
+          <Key>
+            <PropertyRef Name="EmpID" />
+          </Key>
+          <Property Name="EmpID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="EmpName" Type="varchar" MaxLength="100" />
+          <Property Name="Salary" Type="decimal" Precision="10" Scale="2" />
+          <Property Name="DateOfJoin" Type="date" />
+          <Property Name="DeptID" Type="int" />
+        </EntityType>
+        <EntityType Name="Employee">
+          <Key>
+            <PropertyRef Name="EmpID" />
+          </Key>
+          <Property Name="EmpID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="EmpName" Type="varchar" MaxLength="100" />
+          <Property Name="Salary" Type="decimal" Precision="10" Scale="2" />
+          <Property Name="DateOfJoin" Type="date" />
+          <Property Name="DeptID" Type="int" />
+        </EntityType>
+        <EntityType Name="Employees">
+          <Key>
+            <PropertyRef Name="EmpId" />
+          </Key>
+          <Property Name="EmpId" Type="int" Nullable="false" />
+          <Property Name="EmpName" Type="varchar" MaxLength="100" />
+          <Property Name="DeptId" Type="int" />
+          <Property Name="JoinDate" Type="date" />
+          <Property Name="Salary" Type="decimal" Precision="10" Scale="2" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'master.dbo.employees_table' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="employees_table">
+          <Key>
+            <PropertyRef Name="EmployeeID" />
+          </Key>
+          <Property Name="EmployeeID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="EmpName" Type="varchar" MaxLength="50" />
+          <Property Name="Department" Type="varchar" MaxLength="50" />
+          <Property Name="Salary" Type="int" />
+        </EntityType>
+        <EntityType Name="EmployeeSales">
+          <Key>
+            <PropertyRef Name="EmpId" />
+          </Key>
+          <Property Name="EmpId" Type="int" Nullable="false" />
+          <Property Name="EmpName" Type="varchar" MaxLength="50" />
+          <Property Name="Department" Type="varchar" MaxLength="50" />
+          <Property Name="SalesAmount" Type="int" />
+          <Property Name="SalesMonth" Type="varchar" MaxLength="20" />
+        </EntityType>
+        <EntityType Name="enrollments_A">
+          <Key>
+            <PropertyRef Name="enrollmentid" />
+          </Key>
+          <Property Name="enrollmentid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="studentid" Type="int" />
+          <Property Name="courseid" Type="int" />
+          <Property Name="enrolldate" Type="datetime" Nullable="false" />
+          <Property Name="grade" Type="varchar" MaxLength="5" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'master.dbo.ErrorLog' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="ErrorLog">
+          <Key>
+            <PropertyRef Name="ErrorID" />
+          </Key>
+          <Property Name="ErrorID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="ErrorMessage" Type="nvarchar" MaxLength="4000" />
+          <Property Name="ErrorSeverity" Type="int" />
+          <Property Name="ErrorState" Type="int" />
+          <Property Name="ErrorDate" Type="datetime" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6013: The table/view 'master.dbo.india' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
+        <EntityType Name="india">
+          <Property Name="custid" Type="int" />
+          <Property Name="custname" Type="varchar" MaxLength="20" />
+        </EntityType>-->
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'master.dbo.MSreplication_options' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="MSreplication_options">
+          <Key>
+            <PropertyRef Name="optname" />
+            <PropertyRef Name="value" />
+            <PropertyRef Name="major_version" />
+            <PropertyRef Name="minor_version" />
+            <PropertyRef Name="revision" />
+            <PropertyRef Name="install_failures" />
+          </Key>
+          <Property Name="optname" Type="nvarchar" MaxLength="128" Nullable="false" />
+          <Property Name="value" Type="bit" Nullable="false" />
+          <Property Name="major_version" Type="int" Nullable="false" />
+          <Property Name="minor_version" Type="int" Nullable="false" />
+          <Property Name="revision" Type="int" Nullable="false" />
+          <Property Name="install_failures" Type="int" Nullable="false" />
+        </EntityType>
+        <EntityType Name="one">
+          <Key>
+            <PropertyRef Name="cid" />
+          </Key>
+          <Property Name="cid" Type="int" Nullable="false" />
+          <Property Name="cname" Type="varchar" MaxLength="20" />
+        </EntityType>
+        <EntityType Name="orders">
+          <Key>
+            <PropertyRef Name="custid" />
+          </Key>
+          <Property Name="custid" Type="tinyint" Nullable="false" />
+          <Property Name="orderid" Type="tinyint" />
+          <Property Name="orderdate" Type="date" />
+          <Property Name="products" Type="varchar" MaxLength="20" />
+          <Property Name="price" Type="int" />
+          <Property Name="qty" Type="int" />
+          <Property Name="pid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+        </EntityType>
+        <EntityType Name="orders_1">
+          <Key>
+            <PropertyRef Name="orderid" />
+          </Key>
+          <Property Name="orderid" Type="int" Nullable="false" />
+          <Property Name="custid" Type="int" />
+          <Property Name="productid" Type="int" />
+          <Property Name="orderdate" Type="date" />
+          <Property Name="qty" Type="int" />
+          <Property Name="price" Type="int" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6013: The table/view 'master.dbo.orders_2' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
+        <EntityType Name="orders_2">
+          <Property Name="order_id" Type="int" />
+          <Property Name="customer_id" Type="int" />
+          <Property Name="order_date" Type="date" />
+          <Property Name="product_name" Type="varchar" MaxLength="20" />
+          <Property Name="price" Type="int" />
+          <Property Name="quantity" Type="int" />
+        </EntityType>-->
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'master.dbo.orders_5' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="orders_5">
+          <Key>
+            <PropertyRef Name="orderid" />
+          </Key>
+          <Property Name="orderid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="custname" Type="varchar" MaxLength="50" />
+          <Property Name="productname" Type="varchar" MaxLength="50" />
+          <Property Name="quantity" Type="int" />
+          <Property Name="price" Type="int" />
+          <Property Name="orderdate" Type="date" />
+          <Property Name="custid" Type="int" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6013: The table/view 'master.dbo.orders_6' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
+        <EntityType Name="orders_6">
+          <Property Name="orderid" Type="int" />
+          <Property Name="pname" Type="varchar" MaxLength="50" />
+          <Property Name="price" Type="int" />
+        </EntityType>-->
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'master.dbo.orders_8' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="orders_8">
+          <Key>
+            <PropertyRef Name="OrderID" />
+          </Key>
+          <Property Name="OrderID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="CustomerID" Type="int" />
+          <Property Name="ProductID" Type="int" />
+          <Property Name="Quantity" Type="int" />
+          <Property Name="OrderDate" Type="datetime" />
+        </EntityType>
+        <EntityType Name="products">
+          <Key>
+            <PropertyRef Name="pid" />
+          </Key>
+          <Property Name="pid" Type="int" Nullable="false" />
+          <Property Name="pname" Type="varchar" MaxLength="20" />
+          <Property Name="price" Type="int" />
+          <Property Name="totalstock" Type="int" />
+        </EntityType>
+        <EntityType Name="products_1">
+          <Key>
+            <PropertyRef Name="productid" />
+          </Key>
+          <Property Name="productid" Type="int" Nullable="false" />
+          <Property Name="productname" Type="varchar" MaxLength="30" />
+          <Property Name="category" Type="varchar" MaxLength="30" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6013: The table/view 'master.dbo.products_2' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
+        <EntityType Name="products_2">
+          <Property Name="pid" Type="int" />
+          <Property Name="pname" Type="varchar" MaxLength="20" />
+          <Property Name="price" Type="int" />
+        </EntityType>-->
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'master.dbo.Purchase' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="Purchase">
+          <Key>
+            <PropertyRef Name="ProductId" />
+            <PropertyRef Name="Price" />
+            <PropertyRef Name="Qty" />
+          </Key>
+          <Property Name="ProductId" Type="int" Nullable="false" />
+          <Property Name="PurchaseDate" Type="date" />
+          <Property Name="SerialNo" Type="int" />
+          <Property Name="Price" Type="decimal" Precision="10" Scale="2" Nullable="false" />
+          <Property Name="Qty" Type="int" Nullable="false" />
+          <Property Name="Total" Type="decimal" Precision="21" Scale="2" StoreGeneratedPattern="Computed" />
+        </EntityType>
+        <EntityType Name="Sales">
+          <Key>
+            <PropertyRef Name="SaleId" />
+          </Key>
+          <Property Name="SaleId" Type="int" Nullable="false" />
+          <Property Name="EmpId" Type="int" />
+          <Property Name="Region" Type="varchar" MaxLength="50" />
+          <Property Name="SaleAmount" Type="decimal" Precision="10" Scale="2" />
+          <Property Name="SaleDate" Type="date" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6013: The table/view 'master.dbo.Sales_1' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
+        <EntityType Name="Sales_1">
+          <Property Name="Id" Type="int" />
+          <Property Name="Amount" Type="int" />
+        </EntityType>-->
+        <!--Errors Found During Generation:
+warning 6013: The table/view 'master.dbo.sample1' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
+        <EntityType Name="sample1">
+          <Property Name="id" Type="tinyint" />
+          <Property Name="name" Type="varchar" MaxLength="30" />
+          <Property Name="age" Type="tinyint" />
+          <Property Name="place" Type="varchar" MaxLength="30" />
+        </EntityType>-->
+        <!--Errors Found During Generation:
+warning 6013: The table/view 'master.dbo.sample2' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
+        <EntityType Name="sample2">
+          <Property Name="id" Type="tinyint" />
+          <Property Name="productname" Type="varchar" MaxLength="30" />
+          <Property Name="qty" Type="int" />
+        </EntityType>-->
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'master.dbo.spt_fallback_db' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="spt_fallback_db">
+          <Key>
+            <PropertyRef Name="xserver_name" />
+            <PropertyRef Name="xdttm_ins" />
+            <PropertyRef Name="xdttm_last_ins_upd" />
+            <PropertyRef Name="name" />
+            <PropertyRef Name="dbid" />
+            <PropertyRef Name="status" />
+            <PropertyRef Name="version" />
+          </Key>
+          <Property Name="xserver_name" Type="varchar" MaxLength="30" Nullable="false" />
+          <Property Name="xdttm_ins" Type="datetime" Nullable="false" />
+          <Property Name="xdttm_last_ins_upd" Type="datetime" Nullable="false" />
+          <Property Name="xfallback_dbid" Type="smallint" />
+          <Property Name="name" Type="varchar" MaxLength="30" Nullable="false" />
+          <Property Name="dbid" Type="smallint" Nullable="false" />
+          <Property Name="status" Type="smallint" Nullable="false" />
+          <Property Name="version" Type="smallint" Nullable="false" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'master.dbo.spt_fallback_dev' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="spt_fallback_dev">
+          <Key>
+            <PropertyRef Name="xserver_name" />
+            <PropertyRef Name="xdttm_ins" />
+            <PropertyRef Name="xdttm_last_ins_upd" />
+            <PropertyRef Name="low" />
+            <PropertyRef Name="high" />
+            <PropertyRef Name="status" />
+            <PropertyRef Name="name" />
+            <PropertyRef Name="phyname" />
+          </Key>
+          <Property Name="xserver_name" Type="varchar" MaxLength="30" Nullable="false" />
+          <Property Name="xdttm_ins" Type="datetime" Nullable="false" />
+          <Property Name="xdttm_last_ins_upd" Type="datetime" Nullable="false" />
+          <Property Name="xfallback_low" Type="int" />
+          <Property Name="xfallback_drive" Type="char" MaxLength="2" />
+          <Property Name="low" Type="int" Nullable="false" />
+          <Property Name="high" Type="int" Nullable="false" />
+          <Property Name="status" Type="smallint" Nullable="false" />
+          <Property Name="name" Type="varchar" MaxLength="30" Nullable="false" />
+          <Property Name="phyname" Type="varchar" MaxLength="127" Nullable="false" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'master.dbo.spt_fallback_usg' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="spt_fallback_usg">
+          <Key>
+            <PropertyRef Name="xserver_name" />
+            <PropertyRef Name="xdttm_ins" />
+            <PropertyRef Name="xdttm_last_ins_upd" />
+            <PropertyRef Name="dbid" />
+            <PropertyRef Name="segmap" />
+            <PropertyRef Name="lstart" />
+            <PropertyRef Name="sizepg" />
+            <PropertyRef Name="vstart" />
+          </Key>
+          <Property Name="xserver_name" Type="varchar" MaxLength="30" Nullable="false" />
+          <Property Name="xdttm_ins" Type="datetime" Nullable="false" />
+          <Property Name="xdttm_last_ins_upd" Type="datetime" Nullable="false" />
+          <Property Name="xfallback_vstart" Type="int" />
+          <Property Name="dbid" Type="smallint" Nullable="false" />
+          <Property Name="segmap" Type="int" Nullable="false" />
+          <Property Name="lstart" Type="int" Nullable="false" />
+          <Property Name="sizepg" Type="int" Nullable="false" />
+          <Property Name="vstart" Type="int" Nullable="false" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'master.dbo.spt_monitor' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="spt_monitor">
+          <Key>
+            <PropertyRef Name="lastrun" />
+            <PropertyRef Name="cpu_busy" />
+            <PropertyRef Name="io_busy" />
+            <PropertyRef Name="idle" />
+            <PropertyRef Name="pack_received" />
+            <PropertyRef Name="pack_sent" />
+            <PropertyRef Name="connections" />
+            <PropertyRef Name="pack_errors" />
+            <PropertyRef Name="total_read" />
+            <PropertyRef Name="total_write" />
+            <PropertyRef Name="total_errors" />
+          </Key>
+          <Property Name="lastrun" Type="datetime" Nullable="false" />
+          <Property Name="cpu_busy" Type="int" Nullable="false" />
+          <Property Name="io_busy" Type="int" Nullable="false" />
+          <Property Name="idle" Type="int" Nullable="false" />
+          <Property Name="pack_received" Type="int" Nullable="false" />
+          <Property Name="pack_sent" Type="int" Nullable="false" />
+          <Property Name="connections" Type="int" Nullable="false" />
+          <Property Name="pack_errors" Type="int" Nullable="false" />
+          <Property Name="total_read" Type="int" Nullable="false" />
+          <Property Name="total_write" Type="int" Nullable="false" />
+          <Property Name="total_errors" Type="int" Nullable="false" />
+        </EntityType>
+        <EntityType Name="Stock">
+          <Key>
+            <PropertyRef Name="StockId" />
+          </Key>
+          <Property Name="StockId" Type="varchar" MaxLength="20" Nullable="false" />
+          <Property Name="MinStockLvl" Type="int" Nullable="false" />
+          <Property Name="MaxStockLvl" Type="int" Nullable="false" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6013: The table/view 'master.dbo.stock_1' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
+        <EntityType Name="stock_1">
+          <Property Name="stockid" Type="int" />
+          <Property Name="stockname" Type="varchar" MaxLength="30" />
+          <Property Name="quantity" Type="int" />
+          <Property Name="price" Type="int" />
+        </EntityType>-->
+        <!--Errors Found During Generation:
+warning 6013: The table/view 'master.dbo.student' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
+        <EntityType Name="student">
+          <Property Name="studentid" Type="int" />
+          <Property Name="studentname" Type="varchar" MaxLength="20" />
+          <Property Name="age" Type="tinyint" />
+          <Property Name="stud_address" Type="varchar" MaxLength="50" />
+        </EntityType>-->
+        <!--Errors Found During Generation:
+warning 6013: The table/view 'master.dbo.student_table' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
+        <EntityType Name="student_table">
+          <Property Name="studentid" Type="int" />
+          <Property Name="studentname" Type="varchar" MaxLength="20" />
+          <Property Name="age" Type="tinyint" />
+          <Property Name="st_address" Type="varchar" MaxLength="30" />
+        </EntityType>-->
+        <EntityType Name="Students">
+          <Key>
+            <PropertyRef Name="StudentRollNumber" />
+          </Key>
+          <Property Name="StudentRollNumber" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="studentname" Type="varchar" MaxLength="50" Nullable="false" />
+          <Property Name="DOB" Type="date" Nullable="false" />
+          <Property Name="class" Type="int" Nullable="false" />
+        </EntityType>
+        <EntityType Name="students_A">
+          <Key>
+            <PropertyRef Name="studentid" />
+          </Key>
+          <Property Name="studentid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="fullname" Type="varchar" MaxLength="100" Nullable="false" />
+          <Property Name="email" Type="varchar" MaxLength="100" />
+          <Property Name="department" Type="varchar" MaxLength="50" Nullable="false" />
+          <Property Name="yearofstudy" Type="int" Nullable="false" />
+        </EntityType>
+        <EntityType Name="tableA">
+          <Key>
+            <PropertyRef Name="cid" />
+          </Key>
+          <Property Name="cid" Type="int" Nullable="false" />
+          <Property Name="cname" Type="varchar" MaxLength="20" />
+        </EntityType>
+        <EntityType Name="tableB">
+          <Key>
+            <PropertyRef Name="cid" />
+          </Key>
+          <Property Name="cid" Type="int" Nullable="false" />
+          <Property Name="cname" Type="varchar" MaxLength="20" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6013: The table/view 'master.dbo.test2' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
+        <EntityType Name="test2">
+          <Property Name="cid" Type="int" />
+          <Property Name="cname" Type="varchar" MaxLength="20" />
+        </EntityType>-->
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'master.dbo.testing' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="testing">
+          <Key>
+            <PropertyRef Name="custid" />
+          </Key>
+          <Property Name="custid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="custname" Type="varchar" MaxLength="20" />
+          <Property Name="age" Type="int" />
+        </EntityType>
+        <EntityType Name="Transactions">
+          <Key>
+            <PropertyRef Name="TransId" />
+          </Key>
+          <Property Name="TransId" Type="int" Nullable="false" />
+          <Property Name="AccountId" Type="int" />
+          <Property Name="Amount" Type="decimal" Precision="10" Scale="2" />
+          <Property Name="TransDate" Type="date" />
+        </EntityType>
+        <EntityType Name="two">
+          <Key>
+            <PropertyRef Name="cid" />
+          </Key>
+          <Property Name="cid" Type="int" Nullable="false" />
+          <Property Name="cname" Type="varchar" MaxLength="20" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6013: The table/view 'master.dbo.checkview' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
+        <EntityType Name="checkview">
+          <Property Name="studentid" Type="int" />
+          <Property Name="studentname" Type="varchar" MaxLength="20" />
+          <Property Name="age" Type="tinyint" />
+        </EntityType>-->
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'master.dbo.spt_values' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="spt_values">
+          <Key>
+            <PropertyRef Name="number" />
+            <PropertyRef Name="type" />
+          </Key>
+          <Property Name="name" Type="nvarchar" MaxLength="35" />
+          <Property Name="number" Type="int" Nullable="false" />
+          <Property Name="type" Type="nchar" MaxLength="3" Nullable="false" />
+          <Property Name="low" Type="int" />
+          <Property Name="high" Type="int" />
+          <Property Name="status" Type="int" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'master.dbo.test1' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="test1">
+          <Key>
+            <PropertyRef Name="custid" />
+          </Key>
+          <Property Name="custid" Type="int" Nullable="false" />
+          <Property Name="custname" Type="varchar" MaxLength="12" />
+          <Property Name="product" Type="varchar" MaxLength="12" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'master.dbo.v10' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="v10">
+          <Key>
+            <PropertyRef Name="custid" />
+            <PropertyRef Name="pid" />
+          </Key>
+          <Property Name="custid" Type="tinyint" Nullable="false" />
+          <Property Name="orderid" Type="tinyint" />
+          <Property Name="orderdate" Type="date" />
+          <Property Name="products" Type="varchar" MaxLength="20" />
+          <Property Name="price" Type="int" />
+          <Property Name="qty" Type="int" />
+          <Property Name="pid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'master.dbo.v2' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="v2">
+          <Key>
+            <PropertyRef Name="EmpId" />
+            <PropertyRef Name="DeptId" />
+          </Key>
+          <Property Name="EmpId" Type="int" Nullable="false" />
+          <Property Name="EmpName" Type="varchar" MaxLength="100" />
+          <Property Name="JoinDate" Type="date" />
+          <Property Name="Salary" Type="decimal" Precision="10" Scale="2" />
+          <Property Name="AnnualSalary" Type="decimal" Precision="13" Scale="2" />
+          <Property Name="DeptId" Type="int" Nullable="false" />
+          <Property Name="DeptName" Type="varchar" MaxLength="100" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'master.dbo.v3' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="v3">
+          <Key>
+            <PropertyRef Name="EmpId" />
+          </Key>
+          <Property Name="EmpId" Type="int" Nullable="false" />
+          <Property Name="EmpName" Type="varchar" MaxLength="100" />
+          <Property Name="TotalSales" Type="decimal" Precision="38" Scale="2" />
+          <Property Name="rank_1" Type="bigint" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6013: The table/view 'master.dbo.v5' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
+        <EntityType Name="v5">
+          <Property Name="studentid" Type="int" />
+          <Property Name="studentname" Type="varchar" MaxLength="20" />
+          <Property Name="age" Type="tinyint" />
+        </EntityType>-->
+        <!--Errors Found During Generation:
+warning 6013: The table/view 'master.dbo.v6' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
+        <EntityType Name="v6">
+          <Property Name="studentid" Type="int" />
+          <Property Name="studentname" Type="varchar" MaxLength="20" />
+          <Property Name="age" Type="tinyint" />
+        </EntityType>-->
+        <Association Name="FK__Emp_E__DeptID__6BCEF5F8">
+          <End Role="Department" Type="Self.Department" Multiplicity="0..1" />
+          <End Role="Emp_E" Type="Self.Emp_E" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Department">
+              <PropertyRef Name="DeptID" />
+            </Principal>
+            <Dependent Role="Emp_E">
+              <PropertyRef Name="DeptID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Employee__DeptID__3E082B48">
+          <End Role="Department_01" Type="Self.Department_01" Multiplicity="0..1" />
+          <End Role="Employee" Type="Self.Employee" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Department_01">
+              <PropertyRef Name="DeptID" />
+            </Principal>
+            <Dependent Role="Employee">
+              <PropertyRef Name="DeptID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__enrollmen__cours__03A67F89">
+          <End Role="courses_A" Type="Self.courses_A" Multiplicity="0..1" />
+          <End Role="enrollments_A" Type="Self.enrollments_A" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="courses_A">
+              <PropertyRef Name="courseid" />
+            </Principal>
+            <Dependent Role="enrollments_A">
+              <PropertyRef Name="courseid" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__enrollmen__stude__02B25B50">
+          <End Role="students_A" Type="Self.students_A" Multiplicity="0..1" />
+          <End Role="enrollments_A" Type="Self.enrollments_A" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="students_A">
+              <PropertyRef Name="studentid" />
+            </Principal>
+            <Dependent Role="enrollments_A">
+              <PropertyRef Name="studentid" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__orders__custid__20E1DCB5">
+          <End Role="customers" Type="Self.customers" Multiplicity="1" />
+          <End Role="orders" Type="Self.orders" Multiplicity="0..1" />
+          <ReferentialConstraint>
+            <Principal Role="customers">
+              <PropertyRef Name="custid" />
+            </Principal>
+            <Dependent Role="orders">
+              <PropertyRef Name="custid" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__orders_1__custid__4AD81681">
+          <End Role="customers_1" Type="Self.customers_1" Multiplicity="0..1" />
+          <End Role="orders_1" Type="Self.orders_1" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="customers_1">
+              <PropertyRef Name="custid" />
+            </Principal>
+            <Dependent Role="orders_1">
+              <PropertyRef Name="custid" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__orders_1__produc__4BCC3ABA">
+          <End Role="products_1" Type="Self.products_1" Multiplicity="0..1" />
+          <End Role="orders_1" Type="Self.orders_1" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="products_1">
+              <PropertyRef Name="productid" />
+            </Principal>
+            <Dependent Role="orders_1">
+              <PropertyRef Name="productid" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Function Name="Addnum" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="a" Type="int" Mode="In" />
+          <Parameter Name="b" Type="int" Mode="In" />
+        </Function>
+        <Function Name="Addnum2" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="a" Type="int" Mode="In" />
+          <Parameter Name="b" Type="int" Mode="In" />
+          <Parameter Name="c" Type="int" Mode="InOut" />
+          <Parameter Name="d" Type="int" Mode="InOut" />
+        </Function>
+        <Function Name="discount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="true" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="dis_count" Type="int" Mode="In" />
+          <ReturnType>
+            <CollectionType>
+              <RowType>
+                <Property Name="pid" Type="int" Nullable="false" />
+                <Property Name="pname" Type="varchar" MaxLength="20" />
+                <Property Name="price" Type="int" />
+                <Property Name="Discountprice" Type="int" />
+              </RowType>
+            </CollectionType>
+          </ReturnType>
+        </Function>
+        <Function Name="discount_2" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="true" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="dis_count" Type="int" Mode="In" />
+          <ReturnType>
+            <CollectionType>
+              <RowType>
+                <Property Name="pid" Type="int" />
+                <Property Name="pname" Type="varchar" MaxLength="30" />
+                <Property Name="price" Type="int" />
+                <Property Name="discount_price" Type="int" />
+              </RowType>
+            </CollectionType>
+          </ReturnType>
+        </Function>
+        <Function Name="discount_3" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="true" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" ReturnType="int">
+          <Parameter Name="p_name" Type="varchar" Mode="In" />
+          <Parameter Name="price" Type="int" Mode="In" />
+        </Function>
+        <Function Name="displaydata" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="tb1" Type="varchar" Mode="In" />
+        </Function>
+        <Function Name="dividenums" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="a" Type="int" Mode="In" />
+          <Parameter Name="b" Type="int" Mode="In" />
+        </Function>
+        <Function Name="fn_add" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="true" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" ReturnType="int">
+          <Parameter Name="a" Type="int" Mode="In" />
+          <Parameter Name="b" Type="int" Mode="In" />
+        </Function>
+        <Function Name="fn_customers" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="true" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="city" Type="varchar" Mode="In" />
+          <ReturnType>
+            <CollectionType>
+              <RowType>
+                <Property Name="custid" Type="int" />
+                <Property Name="custname" Type="varchar" MaxLength="50" />
+              </RowType>
+            </CollectionType>
+          </ReturnType>
+        </Function>
+        <Function Name="fn_Employees" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="true" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="length" Type="nvarchar" Mode="In" />
+          <ReturnType>
+            <CollectionType>
+              <RowType>
+                <Property Name="EmpId" Type="int" Nullable="false" />
+                <Property Name="EmpName" Type="nvarchar" MaxLength="61" Nullable="false" />
+              </RowType>
+            </CollectionType>
+          </ReturnType>
+        </Function>
+        <Function Name="fn_getstudents" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="true" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="a" Type="varchar" Mode="In" />
+          <ReturnType>
+            <CollectionType>
+              <RowType>
+                <Property Name="studentid" Type="int" />
+                <Property Name="studentname" Type="varchar" MaxLength="20" />
+                <Property Name="age" Type="tinyint" />
+                <Property Name="st_address" Type="varchar" MaxLength="30" />
+              </RowType>
+            </CollectionType>
+          </ReturnType>
+        </Function>
+        <Function Name="fn_greatestnum" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="true" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" ReturnType="int">
+          <Parameter Name="num1" Type="int" Mode="In" />
+          <Parameter Name="num2" Type="int" Mode="In" />
+          <Parameter Name="num3" Type="int" Mode="In" />
+        </Function>
+        <Function Name="getdata_5" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="cname" Type="varchar" Mode="In" />
+          <Parameter Name="age" Type="int" Mode="In" />
+          <Parameter Name="caddress" Type="varchar" Mode="In" />
+        </Function>
+        <Function Name="getdetail" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="startrow_no" Type="int" Mode="In" />
+          <Parameter Name="endrow_no" Type="int" Mode="In" />
+        </Function>
+        <Function Name="getemployees" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="startdate" Type="datetime" Mode="In" />
+          <Parameter Name="enddate" Type="datetime" Mode="In" />
+        </Function>
+        <Function Name="getorders" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="startdate" Type="date" Mode="In" />
+          <Parameter Name="enddate" Type="date" Mode="In" />
+        </Function>
+        <Function Name="getproducts_5" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="cid" Type="int" Mode="In" />
+        </Function>
+        <Function Name="getstock" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="total" Type="int" Mode="InOut" />
+        </Function>
+        <Function Name="getstudents" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="a" Type="varchar" Mode="In" />
+        </Function>
+        <Function Name="Insertingvalue" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="cname" Type="varchar" Mode="In" />
+          <Parameter Name="ag" Type="int" Mode="In" />
+          <Parameter Name="caddress" Type="varchar" Mode="In" />
+        </Function>
+        <Function Name="last_year" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="true" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="n" Type="int" Mode="In" />
+          <ReturnType>
+            <CollectionType>
+              <RowType>
+                <Property Name="custid" Type="tinyint" Nullable="false" />
+                <Property Name="orderid" Type="tinyint" />
+                <Property Name="orderdate" Type="date" />
+                <Property Name="products" Type="varchar" MaxLength="20" />
+                <Property Name="price" Type="int" />
+                <Property Name="qty" Type="int" />
+                <Property Name="pid" Type="int" Nullable="false" />
+              </RowType>
+            </CollectionType>
+          </ReturnType>
+        </Function>
+        <Function Name="myproc" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="cname" Type="varchar" Mode="In" />
+          <Parameter Name="ag" Type="int" Mode="In" />
+        </Function>
+        <Function Name="pr1" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="name" Type="varchar" Mode="In" />
+          <Parameter Name="sal" Type="decimal" Mode="In" />
+          <Parameter Name="date" Type="date" Mode="In" />
+          <Parameter Name="dept" Type="varchar" Mode="In" />
+        </Function>
+        <Function Name="showdata" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+        <Function Name="sp_getemp" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="d" Type="int" Mode="In" />
+          <Parameter Name="sal" Type="int" Mode="In" />
+        </Function>
+        <Function Name="sp_getrecord" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="DeptId" Type="int" Mode="In" />
+        </Function>
+        <Function Name="sp_MScleanupmergepublisher" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+        <Function Name="sp_MSrepl_startup" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+        <Function Name="spAddEmployee" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="name" Type="varchar" Mode="In" />
+          <Parameter Name="dept" Type="varchar" Mode="In" />
+          <Parameter Name="salry" Type="int" Mode="In" />
+        </Function>
+        <Function Name="spGetProductsByCategory" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="category" Type="varchar" Mode="In" />
+        </Function>
+        <Function Name="spSafeOrderInsert" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="CustomerID" Type="int" Mode="In" />
+          <Parameter Name="ProductID" Type="int" Mode="In" />
+          <Parameter Name="Quantity" Type="int" Mode="In" />
+        </Function>
+        <Function Name="spUpdateSalary" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="EmpID" Type="int" Mode="In" />
+          <Parameter Name="Percentage" Type="decimal" Mode="In" />
+        </Function>
+        <Function Name="Subnum" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="a" Type="int" Mode="In" />
+          <Parameter Name="b" Type="int" Mode="In" />
+        </Function>
+        <Function Name="test" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="true" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <ReturnType>
+            <CollectionType>
+              <RowType>
+                <Property Name="custid" Type="tinyint" Nullable="false" />
+                <Property Name="custname" Type="varchar" MaxLength="30" />
+                <Property Name="caddress" Type="varchar" MaxLength="30" />
+                <Property Name="pid" Type="int" Nullable="false" />
+                <Property Name="orderid" Type="tinyint" />
+                <Property Name="orderdate" Type="date" />
+                <Property Name="qty" Type="int" />
+              </RowType>
+            </CollectionType>
+          </ReturnType>
+        </Function>
+        <Function Name="usp_1" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="sem" Type="varchar" Mode="In" />
+        </Function>
+        <EntityContainer Name="masterModelStoreContainer">
+          <EntitySet Name="a" EntityType="Self.a" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="BankAccount" EntityType="Self.BankAccount" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="courses_A" EntityType="Self.courses_A" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="customers" EntityType="Self.customers" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="customers_1" EntityType="Self.customers_1" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Department" EntityType="Self.Department" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Department_01" EntityType="Self.Department_01" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Departments" EntityType="Self.Departments" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Dept_E" EntityType="Self.Dept_E" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Emp" EntityType="Self.Emp" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Emp_E" EntityType="Self.Emp_E" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Employee" EntityType="Self.Employee" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Employees" EntityType="Self.Employees" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="EmployeeSales" EntityType="Self.EmployeeSales" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="enrollments_A" EntityType="Self.enrollments_A" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="one" EntityType="Self.one" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="orders" EntityType="Self.orders" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="orders_1" EntityType="Self.orders_1" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="products" EntityType="Self.products" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="products_1" EntityType="Self.products_1" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Sales" EntityType="Self.Sales" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Stock" EntityType="Self.Stock" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Students" EntityType="Self.Students" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="students_A" EntityType="Self.students_A" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="tableA" EntityType="Self.tableA" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="tableB" EntityType="Self.tableB" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Transactions" EntityType="Self.Transactions" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="two" EntityType="Self.two" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="custhistory" EntityType="Self.custhistory" store:Type="Tables" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+[custhistory].[custid] AS [custid], 
+[custhistory].[custname] AS [custname], 
+[custhistory].[age] AS [age], 
+[custhistory].[caddress] AS [caddress], 
+[custhistory].[cphone] AS [cphone]
+FROM [dbo].[custhistory] AS [custhistory]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="customernew" EntityType="Self.customernew" store:Type="Tables" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+[customernew].[custid] AS [custid], 
+[customernew].[custname] AS [custname], 
+[customernew].[age] AS [age], 
+[customernew].[caddress] AS [caddress], 
+[customernew].[cphone] AS [cphone]
+FROM [dbo].[customernew] AS [customernew]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="customers_5" EntityType="Self.customers_5" store:Type="Tables" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+[customers_5].[Id] AS [Id], 
+[customers_5].[Custname] AS [Custname], 
+[customers_5].[Age] AS [Age], 
+[customers_5].[Caddress] AS [Caddress]
+FROM [dbo].[customers_5] AS [customers_5]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="employees_table" EntityType="Self.employees_table" store:Type="Tables" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+[employees_table].[EmployeeID] AS [EmployeeID], 
+[employees_table].[EmpName] AS [EmpName], 
+[employees_table].[Department] AS [Department], 
+[employees_table].[Salary] AS [Salary]
+FROM [dbo].[employees_table] AS [employees_table]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="ErrorLog" EntityType="Self.ErrorLog" store:Type="Tables" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+[ErrorLog].[ErrorID] AS [ErrorID], 
+[ErrorLog].[ErrorMessage] AS [ErrorMessage], 
+[ErrorLog].[ErrorSeverity] AS [ErrorSeverity], 
+[ErrorLog].[ErrorState] AS [ErrorState], 
+[ErrorLog].[ErrorDate] AS [ErrorDate]
+FROM [dbo].[ErrorLog] AS [ErrorLog]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="MSreplication_options" EntityType="Self.MSreplication_options" store:Type="Tables" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+[MSreplication_options].[optname] AS [optname], 
+[MSreplication_options].[value] AS [value], 
+[MSreplication_options].[major_version] AS [major_version], 
+[MSreplication_options].[minor_version] AS [minor_version], 
+[MSreplication_options].[revision] AS [revision], 
+[MSreplication_options].[install_failures] AS [install_failures]
+FROM [dbo].[MSreplication_options] AS [MSreplication_options]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="orders_5" EntityType="Self.orders_5" store:Type="Tables" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+[orders_5].[orderid] AS [orderid], 
+[orders_5].[custname] AS [custname], 
+[orders_5].[productname] AS [productname], 
+[orders_5].[quantity] AS [quantity], 
+[orders_5].[price] AS [price], 
+[orders_5].[orderdate] AS [orderdate], 
+[orders_5].[custid] AS [custid]
+FROM [dbo].[orders_5] AS [orders_5]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="orders_8" EntityType="Self.orders_8" store:Type="Tables" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+[orders_8].[OrderID] AS [OrderID], 
+[orders_8].[CustomerID] AS [CustomerID], 
+[orders_8].[ProductID] AS [ProductID], 
+[orders_8].[Quantity] AS [Quantity], 
+[orders_8].[OrderDate] AS [OrderDate]
+FROM [dbo].[orders_8] AS [orders_8]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="Purchase" EntityType="Self.Purchase" store:Type="Tables" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+[Purchase].[ProductId] AS [ProductId], 
+[Purchase].[PurchaseDate] AS [PurchaseDate], 
+[Purchase].[SerialNo] AS [SerialNo], 
+[Purchase].[Price] AS [Price], 
+[Purchase].[Qty] AS [Qty], 
+[Purchase].[Total] AS [Total]
+FROM [dbo].[Purchase] AS [Purchase]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="spt_fallback_db" EntityType="Self.spt_fallback_db" store:Type="Tables" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+[spt_fallback_db].[xserver_name] AS [xserver_name], 
+[spt_fallback_db].[xdttm_ins] AS [xdttm_ins], 
+[spt_fallback_db].[xdttm_last_ins_upd] AS [xdttm_last_ins_upd], 
+[spt_fallback_db].[xfallback_dbid] AS [xfallback_dbid], 
+[spt_fallback_db].[name] AS [name], 
+[spt_fallback_db].[dbid] AS [dbid], 
+[spt_fallback_db].[status] AS [status], 
+[spt_fallback_db].[version] AS [version]
+FROM [dbo].[spt_fallback_db] AS [spt_fallback_db]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="spt_fallback_dev" EntityType="Self.spt_fallback_dev" store:Type="Tables" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+[spt_fallback_dev].[xserver_name] AS [xserver_name], 
+[spt_fallback_dev].[xdttm_ins] AS [xdttm_ins], 
+[spt_fallback_dev].[xdttm_last_ins_upd] AS [xdttm_last_ins_upd], 
+[spt_fallback_dev].[xfallback_low] AS [xfallback_low], 
+[spt_fallback_dev].[xfallback_drive] AS [xfallback_drive], 
+[spt_fallback_dev].[low] AS [low], 
+[spt_fallback_dev].[high] AS [high], 
+[spt_fallback_dev].[status] AS [status], 
+[spt_fallback_dev].[name] AS [name], 
+[spt_fallback_dev].[phyname] AS [phyname]
+FROM [dbo].[spt_fallback_dev] AS [spt_fallback_dev]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="spt_fallback_usg" EntityType="Self.spt_fallback_usg" store:Type="Tables" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+[spt_fallback_usg].[xserver_name] AS [xserver_name], 
+[spt_fallback_usg].[xdttm_ins] AS [xdttm_ins], 
+[spt_fallback_usg].[xdttm_last_ins_upd] AS [xdttm_last_ins_upd], 
+[spt_fallback_usg].[xfallback_vstart] AS [xfallback_vstart], 
+[spt_fallback_usg].[dbid] AS [dbid], 
+[spt_fallback_usg].[segmap] AS [segmap], 
+[spt_fallback_usg].[lstart] AS [lstart], 
+[spt_fallback_usg].[sizepg] AS [sizepg], 
+[spt_fallback_usg].[vstart] AS [vstart]
+FROM [dbo].[spt_fallback_usg] AS [spt_fallback_usg]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="spt_monitor" EntityType="Self.spt_monitor" store:Type="Tables" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+[spt_monitor].[lastrun] AS [lastrun], 
+[spt_monitor].[cpu_busy] AS [cpu_busy], 
+[spt_monitor].[io_busy] AS [io_busy], 
+[spt_monitor].[idle] AS [idle], 
+[spt_monitor].[pack_received] AS [pack_received], 
+[spt_monitor].[pack_sent] AS [pack_sent], 
+[spt_monitor].[connections] AS [connections], 
+[spt_monitor].[pack_errors] AS [pack_errors], 
+[spt_monitor].[total_read] AS [total_read], 
+[spt_monitor].[total_write] AS [total_write], 
+[spt_monitor].[total_errors] AS [total_errors]
+FROM [dbo].[spt_monitor] AS [spt_monitor]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="testing" EntityType="Self.testing" store:Type="Tables" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+[testing].[custid] AS [custid], 
+[testing].[custname] AS [custname], 
+[testing].[age] AS [age]
+FROM [dbo].[testing] AS [testing]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="spt_values" EntityType="Self.spt_values" store:Type="Views" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+[spt_values].[name] AS [name], 
+[spt_values].[number] AS [number], 
+[spt_values].[type] AS [type], 
+[spt_values].[low] AS [low], 
+[spt_values].[high] AS [high], 
+[spt_values].[status] AS [status]
+FROM [dbo].[spt_values] AS [spt_values]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="test1" EntityType="Self.test1" store:Type="Views" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+[test1].[custid] AS [custid], 
+[test1].[custname] AS [custname], 
+[test1].[product] AS [product]
+FROM [dbo].[test1] AS [test1]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="v10" EntityType="Self.v10" store:Type="Views" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+[v10].[custid] AS [custid], 
+[v10].[orderid] AS [orderid], 
+[v10].[orderdate] AS [orderdate], 
+[v10].[products] AS [products], 
+[v10].[price] AS [price], 
+[v10].[qty] AS [qty], 
+[v10].[pid] AS [pid]
+FROM [dbo].[v10] AS [v10]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="v2" EntityType="Self.v2" store:Type="Views" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+[v2].[EmpId] AS [EmpId], 
+[v2].[EmpName] AS [EmpName], 
+[v2].[JoinDate] AS [JoinDate], 
+[v2].[Salary] AS [Salary], 
+[v2].[AnnualSalary] AS [AnnualSalary], 
+[v2].[DeptId] AS [DeptId], 
+[v2].[DeptName] AS [DeptName]
+FROM [dbo].[v2] AS [v2]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="v3" EntityType="Self.v3" store:Type="Views" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+[v3].[EmpId] AS [EmpId], 
+[v3].[EmpName] AS [EmpName], 
+[v3].[TotalSales] AS [TotalSales], 
+[v3].[rank_1] AS [rank_1]
+FROM [dbo].[v3] AS [v3]</DefiningQuery>
+          </EntitySet>
+          <AssociationSet Name="FK__Emp_E__DeptID__6BCEF5F8" Association="Self.FK__Emp_E__DeptID__6BCEF5F8">
+            <End Role="Department" EntitySet="Department" />
+            <End Role="Emp_E" EntitySet="Emp_E" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Employee__DeptID__3E082B48" Association="Self.FK__Employee__DeptID__3E082B48">
+            <End Role="Department_01" EntitySet="Department_01" />
+            <End Role="Employee" EntitySet="Employee" />
+          </AssociationSet>
+          <AssociationSet Name="FK__enrollmen__cours__03A67F89" Association="Self.FK__enrollmen__cours__03A67F89">
+            <End Role="courses_A" EntitySet="courses_A" />
+            <End Role="enrollments_A" EntitySet="enrollments_A" />
+          </AssociationSet>
+          <AssociationSet Name="FK__enrollmen__stude__02B25B50" Association="Self.FK__enrollmen__stude__02B25B50">
+            <End Role="students_A" EntitySet="students_A" />
+            <End Role="enrollments_A" EntitySet="enrollments_A" />
+          </AssociationSet>
+          <AssociationSet Name="FK__orders__custid__20E1DCB5" Association="Self.FK__orders__custid__20E1DCB5">
+            <End Role="customers" EntitySet="customers" />
+            <End Role="orders" EntitySet="orders" />
+          </AssociationSet>
+          <AssociationSet Name="FK__orders_1__custid__4AD81681" Association="Self.FK__orders_1__custid__4AD81681">
+            <End Role="customers_1" EntitySet="customers_1" />
+            <End Role="orders_1" EntitySet="orders_1" />
+          </AssociationSet>
+          <AssociationSet Name="FK__orders_1__produc__4BCC3ABA" Association="Self.FK__orders_1__produc__4BCC3ABA">
+            <End Role="products_1" EntitySet="products_1" />
+            <End Role="orders_1" EntitySet="orders_1" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema>
+    </edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="masterModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <ComplexType Name="discount_Result">
+          <Property Name="pid" Type="Int32" Nullable="false" />
+          <Property Name="pname" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Name="price" Type="Int32" />
+          <Property Name="Discountprice" Type="Int32" />
+        </ComplexType>
+        <ComplexType Name="discount_2_Result">
+          <Property Name="pid" Type="Int32" />
+          <Property Name="pname" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+          <Property Name="price" Type="Int32" />
+          <Property Name="discount_price" Type="Int32" />
+        </ComplexType>
+        <ComplexType Name="fn_customers_Result">
+          <Property Name="custid" Type="Int32" />
+          <Property Name="custname" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+        </ComplexType>
+        <ComplexType Name="fn_Employees_Result">
+          <Property Name="EmpId" Type="Int32" Nullable="false" />
+          <Property Name="EmpName" Type="String" MaxLength="61" FixedLength="false" Unicode="true" Nullable="false" />
+        </ComplexType>
+        <ComplexType Name="fn_getstudents_Result">
+          <Property Name="studentid" Type="Int32" />
+          <Property Name="studentname" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Name="age" Type="Byte" />
+          <Property Name="st_address" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+        </ComplexType>
+        <ComplexType Name="last_year_Result">
+          <Property Name="custid" Type="Byte" Nullable="false" />
+          <Property Name="orderid" Type="Byte" />
+          <Property Name="orderdate" Type="DateTime" />
+          <Property Name="products" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Name="price" Type="Int32" />
+          <Property Name="qty" Type="Int32" />
+          <Property Name="pid" Type="Int32" Nullable="false" />
+        </ComplexType>
+        <ComplexType Name="test_Result">
+          <Property Name="custid" Type="Byte" Nullable="false" />
+          <Property Name="custname" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+          <Property Name="caddress" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+          <Property Name="pid" Type="Int32" Nullable="false" />
+          <Property Name="orderid" Type="Byte" />
+          <Property Name="orderdate" Type="DateTime" />
+          <Property Name="qty" Type="Int32" />
+        </ComplexType>
+        <EntityType Name="a">
+          <Key>
+            <PropertyRef Name="custid" />
+          </Key>
+          <Property Name="custid" Type="Int32" Nullable="false" />
+          <Property Name="custname" Type="String" MaxLength="12" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="BankAccount">
+          <Key>
+            <PropertyRef Name="Account_id" />
+          </Key>
+          <Property Name="Account_id" Type="Int32" Nullable="false" />
+          <Property Name="Acc_Name" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Name="Balance" Type="Int32" />
+        </EntityType>
+        <EntityType Name="courses_A">
+          <Key>
+            <PropertyRef Name="courseid" />
+          </Key>
+          <Property Name="courseid" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="coursename" Type="String" MaxLength="100" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="credits" Type="Int32" Nullable="false" />
+          <Property Name="semester" Type="String" MaxLength="20" FixedLength="false" Unicode="false" Nullable="false" />
+          <NavigationProperty Name="enrollments_A" Relationship="Self.FK__enrollmen__cours__03A67F89" FromRole="courses_A" ToRole="enrollments_A" />
+        </EntityType>
+        <EntityType Name="customer">
+          <Key>
+            <PropertyRef Name="custid" />
+          </Key>
+          <Property Name="custid" Type="Byte" Nullable="false" />
+          <Property Name="custname" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+          <Property Name="age" Type="Byte" />
+          <Property Name="caddress" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+          <Property Name="cphone" Type="Int64" />
+          <NavigationProperty Name="order" Relationship="Self.FK__orders__custid__20E1DCB5" FromRole="customers" ToRole="orders" />
+        </EntityType>
+        <EntityType Name="customers_1">
+          <Key>
+            <PropertyRef Name="custid" />
+          </Key>
+          <Property Name="custid" Type="Int32" Nullable="false" />
+          <Property Name="custname" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="age" Type="Int32" />
+          <Property Name="caddress" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <NavigationProperty Name="orders_1" Relationship="Self.FK__orders_1__custid__4AD81681" FromRole="customers_1" ToRole="orders_1" />
+        </EntityType>
+        <EntityType Name="Department">
+          <Key>
+            <PropertyRef Name="DeptID" />
+          </Key>
+          <Property Name="DeptID" Type="Int32" Nullable="false" />
+          <Property Name="DeptName" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <NavigationProperty Name="Emp_E" Relationship="Self.FK__Emp_E__DeptID__6BCEF5F8" FromRole="Department" ToRole="Emp_E" />
+        </EntityType>
+        <EntityType Name="Department_01">
+          <Key>
+            <PropertyRef Name="DeptID" />
+          </Key>
+          <Property Name="DeptID" Type="Int32" Nullable="false" />
+          <Property Name="DeptName" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <NavigationProperty Name="Employees" Relationship="Self.FK__Employee__DeptID__3E082B48" FromRole="Department_01" ToRole="Employee" />
+        </EntityType>
+        <EntityType Name="Department1">
+          <Key>
+            <PropertyRef Name="DeptId" />
+          </Key>
+          <Property Name="DeptId" Type="Int32" Nullable="false" />
+          <Property Name="DeptName" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="Dept_E">
+          <Key>
+            <PropertyRef Name="DeptID" />
+          </Key>
+          <Property Name="DeptID" Type="Int32" Nullable="false" />
+          <Property Name="DeptName" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="Emp">
+          <Key>
+            <PropertyRef Name="EmployeeID" />
+          </Key>
+          <Property Name="EmployeeID" Type="Int32" Nullable="false" />
+          <Property Name="EmployeeName" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Department" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Salary" Type="Int32" />
+          <Property Name="qty" Type="Int32" />
+        </EntityType>
+        <EntityType Name="Emp_E">
+          <Key>
+            <PropertyRef Name="EmpID" />
+          </Key>
+          <Property Name="EmpID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="EmpName" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="Salary" Type="Decimal" Precision="10" Scale="2" />
+          <Property Name="DateOfJoin" Type="DateTime" />
+          <Property Name="DeptID" Type="Int32" />
+          <NavigationProperty Name="Department" Relationship="Self.FK__Emp_E__DeptID__6BCEF5F8" FromRole="Emp_E" ToRole="Department" />
+        </EntityType>
+        <EntityType Name="Employee">
+          <Key>
+            <PropertyRef Name="EmpID" />
+          </Key>
+          <Property Name="EmpID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="EmpName" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="Salary" Type="Decimal" Precision="10" Scale="2" />
+          <Property Name="DateOfJoin" Type="DateTime" />
+          <Property Name="DeptID" Type="Int32" />
+          <NavigationProperty Name="Department_01" Relationship="Self.FK__Employee__DeptID__3E082B48" FromRole="Employee" ToRole="Department_01" />
+        </EntityType>
+        <EntityType Name="Employee1">
+          <Key>
+            <PropertyRef Name="EmpId" />
+          </Key>
+          <Property Name="EmpId" Type="Int32" Nullable="false" />
+          <Property Name="EmpName" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="DeptId" Type="Int32" />
+          <Property Name="JoinDate" Type="DateTime" />
+          <Property Name="Salary" Type="Decimal" Precision="10" Scale="2" />
+        </EntityType>
+        <EntityType Name="EmployeeSale">
+          <Key>
+            <PropertyRef Name="EmpId" />
+          </Key>
+          <Property Name="EmpId" Type="Int32" Nullable="false" />
+          <Property Name="EmpName" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Department" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="SalesAmount" Type="Int32" />
+          <Property Name="SalesMonth" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="enrollments_A">
+          <Key>
+            <PropertyRef Name="enrollmentid" />
+          </Key>
+          <Property Name="enrollmentid" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="studentid" Type="Int32" />
+          <Property Name="courseid" Type="Int32" />
+          <Property Name="enrolldate" Type="DateTime" Nullable="false" />
+          <Property Name="grade" Type="String" MaxLength="5" FixedLength="false" Unicode="false" />
+          <NavigationProperty Name="courses_A" Relationship="Self.FK__enrollmen__cours__03A67F89" FromRole="enrollments_A" ToRole="courses_A" />
+          <NavigationProperty Name="students_A" Relationship="Self.FK__enrollmen__stude__02B25B50" FromRole="enrollments_A" ToRole="students_A" />
+        </EntityType>
+        <EntityType Name="one">
+          <Key>
+            <PropertyRef Name="cid" />
+          </Key>
+          <Property Name="cid" Type="Int32" Nullable="false" />
+          <Property Name="cname" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="order">
+          <Key>
+            <PropertyRef Name="custid" />
+          </Key>
+          <Property Name="custid" Type="Byte" Nullable="false" />
+          <Property Name="orderid" Type="Byte" />
+          <Property Name="orderdate" Type="DateTime" />
+          <Property Name="products" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Name="price" Type="Int32" />
+          <Property Name="qty" Type="Int32" />
+          <Property Name="pid" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <NavigationProperty Name="customer" Relationship="Self.FK__orders__custid__20E1DCB5" FromRole="orders" ToRole="customers" />
+        </EntityType>
+        <EntityType Name="orders_1">
+          <Key>
+            <PropertyRef Name="orderid" />
+          </Key>
+          <Property Name="orderid" Type="Int32" Nullable="false" />
+          <Property Name="custid" Type="Int32" />
+          <Property Name="productid" Type="Int32" />
+          <Property Name="orderdate" Type="DateTime" />
+          <Property Name="qty" Type="Int32" />
+          <Property Name="price" Type="Int32" />
+          <NavigationProperty Name="customers_1" Relationship="Self.FK__orders_1__custid__4AD81681" FromRole="orders_1" ToRole="customers_1" />
+          <NavigationProperty Name="products_1" Relationship="Self.FK__orders_1__produc__4BCC3ABA" FromRole="orders_1" ToRole="products_1" />
+        </EntityType>
+        <EntityType Name="product">
+          <Key>
+            <PropertyRef Name="pid" />
+          </Key>
+          <Property Name="pid" Type="Int32" Nullable="false" />
+          <Property Name="pname" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Name="price" Type="Int32" />
+          <Property Name="totalstock" Type="Int32" />
+        </EntityType>
+        <EntityType Name="products_1">
+          <Key>
+            <PropertyRef Name="productid" />
+          </Key>
+          <Property Name="productid" Type="Int32" Nullable="false" />
+          <Property Name="productname" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+          <Property Name="category" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+          <NavigationProperty Name="orders_1" Relationship="Self.FK__orders_1__produc__4BCC3ABA" FromRole="products_1" ToRole="orders_1" />
+        </EntityType>
+        <EntityType Name="Sale">
+          <Key>
+            <PropertyRef Name="SaleId" />
+          </Key>
+          <Property Name="SaleId" Type="Int32" Nullable="false" />
+          <Property Name="EmpId" Type="Int32" />
+          <Property Name="Region" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="SaleAmount" Type="Decimal" Precision="10" Scale="2" />
+          <Property Name="SaleDate" Type="DateTime" />
+        </EntityType>
+        <EntityType Name="Stock">
+          <Key>
+            <PropertyRef Name="StockId" />
+          </Key>
+          <Property Name="StockId" Type="String" MaxLength="20" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="MinStockLvl" Type="Int32" Nullable="false" />
+          <Property Name="MaxStockLvl" Type="Int32" Nullable="false" />
+        </EntityType>
+        <EntityType Name="Student">
+          <Key>
+            <PropertyRef Name="StudentRollNumber" />
+          </Key>
+          <Property Name="StudentRollNumber" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="studentname" Type="String" MaxLength="50" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="DOB" Type="DateTime" Nullable="false" />
+          <Property Name="class" Type="Int32" Nullable="false" />
+        </EntityType>
+        <EntityType Name="students_A">
+          <Key>
+            <PropertyRef Name="studentid" />
+          </Key>
+          <Property Name="studentid" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="fullname" Type="String" MaxLength="100" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="email" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="department" Type="String" MaxLength="50" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="yearofstudy" Type="Int32" Nullable="false" />
+          <NavigationProperty Name="enrollments_A" Relationship="Self.FK__enrollmen__stude__02B25B50" FromRole="students_A" ToRole="enrollments_A" />
+        </EntityType>
+        <EntityType Name="tableA">
+          <Key>
+            <PropertyRef Name="cid" />
+          </Key>
+          <Property Name="cid" Type="Int32" Nullable="false" />
+          <Property Name="cname" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="tableB">
+          <Key>
+            <PropertyRef Name="cid" />
+          </Key>
+          <Property Name="cid" Type="Int32" Nullable="false" />
+          <Property Name="cname" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="Transaction">
+          <Key>
+            <PropertyRef Name="TransId" />
+          </Key>
+          <Property Name="TransId" Type="Int32" Nullable="false" />
+          <Property Name="AccountId" Type="Int32" />
+          <Property Name="Amount" Type="Decimal" Precision="10" Scale="2" />
+          <Property Name="TransDate" Type="DateTime" />
+        </EntityType>
+        <EntityType Name="two">
+          <Key>
+            <PropertyRef Name="cid" />
+          </Key>
+          <Property Name="cid" Type="Int32" Nullable="false" />
+          <Property Name="cname" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="custhistory">
+          <Key>
+            <PropertyRef Name="custid" />
+          </Key>
+          <Property Name="custid" Type="Byte" Nullable="false" />
+          <Property Name="custname" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+          <Property Name="age" Type="Byte" />
+          <Property Name="caddress" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+          <Property Name="cphone" Type="Int64" />
+        </EntityType>
+        <EntityType Name="customernew">
+          <Key>
+            <PropertyRef Name="custid" />
+          </Key>
+          <Property Name="custid" Type="Byte" Nullable="false" />
+          <Property Name="custname" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+          <Property Name="age" Type="Byte" />
+          <Property Name="caddress" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+          <Property Name="cphone" Type="Int64" />
+        </EntityType>
+        <EntityType Name="customers_5">
+          <Key>
+            <PropertyRef Name="Id" />
+          </Key>
+          <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Custname" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Name="Age" Type="Int32" />
+          <Property Name="Caddress" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="employees_table">
+          <Key>
+            <PropertyRef Name="EmployeeID" />
+          </Key>
+          <Property Name="EmployeeID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="EmpName" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Department" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Salary" Type="Int32" />
+        </EntityType>
+        <EntityType Name="ErrorLog">
+          <Key>
+            <PropertyRef Name="ErrorID" />
+          </Key>
+          <Property Name="ErrorID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="ErrorMessage" Type="String" MaxLength="4000" FixedLength="false" Unicode="true" />
+          <Property Name="ErrorSeverity" Type="Int32" />
+          <Property Name="ErrorState" Type="Int32" />
+          <Property Name="ErrorDate" Type="DateTime" />
+        </EntityType>
+        <EntityType Name="MSreplication_options">
+          <Key>
+            <PropertyRef Name="optname" />
+            <PropertyRef Name="value" />
+            <PropertyRef Name="major_version" />
+            <PropertyRef Name="minor_version" />
+            <PropertyRef Name="revision" />
+            <PropertyRef Name="install_failures" />
+          </Key>
+          <Property Name="optname" Type="String" MaxLength="128" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="value" Type="Boolean" Nullable="false" />
+          <Property Name="major_version" Type="Int32" Nullable="false" />
+          <Property Name="minor_version" Type="Int32" Nullable="false" />
+          <Property Name="revision" Type="Int32" Nullable="false" />
+          <Property Name="install_failures" Type="Int32" Nullable="false" />
+        </EntityType>
+        <EntityType Name="orders_5">
+          <Key>
+            <PropertyRef Name="orderid" />
+          </Key>
+          <Property Name="orderid" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="custname" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="productname" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="quantity" Type="Int32" />
+          <Property Name="price" Type="Int32" />
+          <Property Name="orderdate" Type="DateTime" />
+          <Property Name="custid" Type="Int32" />
+        </EntityType>
+        <EntityType Name="orders_8">
+          <Key>
+            <PropertyRef Name="OrderID" />
+          </Key>
+          <Property Name="OrderID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="CustomerID" Type="Int32" />
+          <Property Name="ProductID" Type="Int32" />
+          <Property Name="Quantity" Type="Int32" />
+          <Property Name="OrderDate" Type="DateTime" />
+        </EntityType>
+        <EntityType Name="Purchase">
+          <Key>
+            <PropertyRef Name="ProductId" />
+            <PropertyRef Name="Price" />
+            <PropertyRef Name="Qty" />
+          </Key>
+          <Property Name="ProductId" Type="Int32" Nullable="false" />
+          <Property Name="PurchaseDate" Type="DateTime" />
+          <Property Name="SerialNo" Type="Int32" />
+          <Property Name="Price" Type="Decimal" Precision="10" Scale="2" Nullable="false" />
+          <Property Name="Qty" Type="Int32" Nullable="false" />
+          <Property Name="Total" Type="Decimal" Precision="21" Scale="2" annotation:StoreGeneratedPattern="Computed" />
+        </EntityType>
+        <EntityType Name="spt_fallback_db">
+          <Key>
+            <PropertyRef Name="xserver_name" />
+            <PropertyRef Name="xdttm_ins" />
+            <PropertyRef Name="xdttm_last_ins_upd" />
+            <PropertyRef Name="name" />
+            <PropertyRef Name="dbid" />
+            <PropertyRef Name="status" />
+            <PropertyRef Name="version" />
+          </Key>
+          <Property Name="xserver_name" Type="String" MaxLength="30" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="xdttm_ins" Type="DateTime" Nullable="false" />
+          <Property Name="xdttm_last_ins_upd" Type="DateTime" Nullable="false" />
+          <Property Name="xfallback_dbid" Type="Int16" />
+          <Property Name="name" Type="String" MaxLength="30" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="dbid" Type="Int16" Nullable="false" />
+          <Property Name="status" Type="Int16" Nullable="false" />
+          <Property Name="version" Type="Int16" Nullable="false" />
+        </EntityType>
+        <EntityType Name="spt_fallback_dev">
+          <Key>
+            <PropertyRef Name="xserver_name" />
+            <PropertyRef Name="xdttm_ins" />
+            <PropertyRef Name="xdttm_last_ins_upd" />
+            <PropertyRef Name="low" />
+            <PropertyRef Name="high" />
+            <PropertyRef Name="status" />
+            <PropertyRef Name="name" />
+            <PropertyRef Name="phyname" />
+          </Key>
+          <Property Name="xserver_name" Type="String" MaxLength="30" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="xdttm_ins" Type="DateTime" Nullable="false" />
+          <Property Name="xdttm_last_ins_upd" Type="DateTime" Nullable="false" />
+          <Property Name="xfallback_low" Type="Int32" />
+          <Property Name="xfallback_drive" Type="String" MaxLength="2" FixedLength="true" Unicode="false" />
+          <Property Name="low" Type="Int32" Nullable="false" />
+          <Property Name="high" Type="Int32" Nullable="false" />
+          <Property Name="status" Type="Int16" Nullable="false" />
+          <Property Name="name" Type="String" MaxLength="30" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="phyname" Type="String" MaxLength="127" FixedLength="false" Unicode="false" Nullable="false" />
+        </EntityType>
+        <EntityType Name="spt_fallback_usg">
+          <Key>
+            <PropertyRef Name="xserver_name" />
+            <PropertyRef Name="xdttm_ins" />
+            <PropertyRef Name="xdttm_last_ins_upd" />
+            <PropertyRef Name="dbid" />
+            <PropertyRef Name="segmap" />
+            <PropertyRef Name="lstart" />
+            <PropertyRef Name="sizepg" />
+            <PropertyRef Name="vstart" />
+          </Key>
+          <Property Name="xserver_name" Type="String" MaxLength="30" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="xdttm_ins" Type="DateTime" Nullable="false" />
+          <Property Name="xdttm_last_ins_upd" Type="DateTime" Nullable="false" />
+          <Property Name="xfallback_vstart" Type="Int32" />
+          <Property Name="dbid" Type="Int16" Nullable="false" />
+          <Property Name="segmap" Type="Int32" Nullable="false" />
+          <Property Name="lstart" Type="Int32" Nullable="false" />
+          <Property Name="sizepg" Type="Int32" Nullable="false" />
+          <Property Name="vstart" Type="Int32" Nullable="false" />
+        </EntityType>
+        <EntityType Name="spt_monitor">
+          <Key>
+            <PropertyRef Name="lastrun" />
+            <PropertyRef Name="cpu_busy" />
+            <PropertyRef Name="io_busy" />
+            <PropertyRef Name="idle" />
+            <PropertyRef Name="pack_received" />
+            <PropertyRef Name="pack_sent" />
+            <PropertyRef Name="connections" />
+            <PropertyRef Name="pack_errors" />
+            <PropertyRef Name="total_read" />
+            <PropertyRef Name="total_write" />
+            <PropertyRef Name="total_errors" />
+          </Key>
+          <Property Name="lastrun" Type="DateTime" Nullable="false" />
+          <Property Name="cpu_busy" Type="Int32" Nullable="false" />
+          <Property Name="io_busy" Type="Int32" Nullable="false" />
+          <Property Name="idle" Type="Int32" Nullable="false" />
+          <Property Name="pack_received" Type="Int32" Nullable="false" />
+          <Property Name="pack_sent" Type="Int32" Nullable="false" />
+          <Property Name="connections" Type="Int32" Nullable="false" />
+          <Property Name="pack_errors" Type="Int32" Nullable="false" />
+          <Property Name="total_read" Type="Int32" Nullable="false" />
+          <Property Name="total_write" Type="Int32" Nullable="false" />
+          <Property Name="total_errors" Type="Int32" Nullable="false" />
+        </EntityType>
+        <EntityType Name="testing">
+          <Key>
+            <PropertyRef Name="custid" />
+          </Key>
+          <Property Name="custid" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="custname" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Name="age" Type="Int32" />
+        </EntityType>
+        <EntityType Name="spt_values">
+          <Key>
+            <PropertyRef Name="number" />
+            <PropertyRef Name="type" />
+          </Key>
+          <Property Name="name" Type="String" MaxLength="35" FixedLength="false" Unicode="true" />
+          <Property Name="number" Type="Int32" Nullable="false" />
+          <Property Name="type" Type="String" MaxLength="3" FixedLength="true" Unicode="true" Nullable="false" />
+          <Property Name="low" Type="Int32" />
+          <Property Name="high" Type="Int32" />
+          <Property Name="status" Type="Int32" />
+        </EntityType>
+        <EntityType Name="test1">
+          <Key>
+            <PropertyRef Name="custid" />
+          </Key>
+          <Property Name="custid" Type="Int32" Nullable="false" />
+          <Property Name="custname" Type="String" MaxLength="12" FixedLength="false" Unicode="false" />
+          <Property Name="product" Type="String" MaxLength="12" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="v10">
+          <Key>
+            <PropertyRef Name="custid" />
+            <PropertyRef Name="pid" />
+          </Key>
+          <Property Name="custid" Type="Byte" Nullable="false" />
+          <Property Name="orderid" Type="Byte" />
+          <Property Name="orderdate" Type="DateTime" />
+          <Property Name="products" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Name="price" Type="Int32" />
+          <Property Name="qty" Type="Int32" />
+          <Property Name="pid" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+        </EntityType>
+        <EntityType Name="v2">
+          <Key>
+            <PropertyRef Name="EmpId" />
+            <PropertyRef Name="DeptId" />
+          </Key>
+          <Property Name="EmpId" Type="Int32" Nullable="false" />
+          <Property Name="EmpName" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="JoinDate" Type="DateTime" />
+          <Property Name="Salary" Type="Decimal" Precision="10" Scale="2" />
+          <Property Name="AnnualSalary" Type="Decimal" Precision="13" Scale="2" />
+          <Property Name="DeptId" Type="Int32" Nullable="false" />
+          <Property Name="DeptName" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="v3">
+          <Key>
+            <PropertyRef Name="EmpId" />
+          </Key>
+          <Property Name="EmpId" Type="Int32" Nullable="false" />
+          <Property Name="EmpName" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="TotalSales" Type="Decimal" Precision="38" Scale="2" />
+          <Property Name="rank_1" Type="Int64" />
+        </EntityType>
+        <Association Name="FK__enrollmen__cours__03A67F89">
+          <End Role="courses_A" Type="Self.courses_A" Multiplicity="0..1" />
+          <End Role="enrollments_A" Type="Self.enrollments_A" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="courses_A">
+              <PropertyRef Name="courseid" />
+            </Principal>
+            <Dependent Role="enrollments_A">
+              <PropertyRef Name="courseid" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__orders__custid__20E1DCB5">
+          <End Role="customers" Type="Self.customer" Multiplicity="1" />
+          <End Role="orders" Type="Self.order" Multiplicity="0..1" />
+          <ReferentialConstraint>
+            <Principal Role="customers">
+              <PropertyRef Name="custid" />
+            </Principal>
+            <Dependent Role="orders">
+              <PropertyRef Name="custid" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__orders_1__custid__4AD81681">
+          <End Role="customers_1" Type="Self.customers_1" Multiplicity="0..1" />
+          <End Role="orders_1" Type="Self.orders_1" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="customers_1">
+              <PropertyRef Name="custid" />
+            </Principal>
+            <Dependent Role="orders_1">
+              <PropertyRef Name="custid" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Emp_E__DeptID__6BCEF5F8">
+          <End Role="Department" Type="Self.Department" Multiplicity="0..1" />
+          <End Role="Emp_E" Type="Self.Emp_E" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Department">
+              <PropertyRef Name="DeptID" />
+            </Principal>
+            <Dependent Role="Emp_E">
+              <PropertyRef Name="DeptID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Employee__DeptID__3E082B48">
+          <End Role="Department_01" Type="Self.Department_01" Multiplicity="0..1" />
+          <End Role="Employee" Type="Self.Employee" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Department_01">
+              <PropertyRef Name="DeptID" />
+            </Principal>
+            <Dependent Role="Employee">
+              <PropertyRef Name="DeptID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__enrollmen__stude__02B25B50">
+          <End Role="students_A" Type="Self.students_A" Multiplicity="0..1" />
+          <End Role="enrollments_A" Type="Self.enrollments_A" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="students_A">
+              <PropertyRef Name="studentid" />
+            </Principal>
+            <Dependent Role="enrollments_A">
+              <PropertyRef Name="studentid" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__orders_1__produc__4BCC3ABA">
+          <End Role="products_1" Type="Self.products_1" Multiplicity="0..1" />
+          <End Role="orders_1" Type="Self.orders_1" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="products_1">
+              <PropertyRef Name="productid" />
+            </Principal>
+            <Dependent Role="orders_1">
+              <PropertyRef Name="productid" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="masterEntities" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="a" EntityType="Self.a" />
+          <EntitySet Name="BankAccounts" EntityType="Self.BankAccount" />
+          <EntitySet Name="courses_A" EntityType="Self.courses_A" />
+          <EntitySet Name="customers" EntityType="Self.customer" />
+          <EntitySet Name="customers_1" EntityType="Self.customers_1" />
+          <EntitySet Name="Departments" EntityType="Self.Department" />
+          <EntitySet Name="Department_01" EntityType="Self.Department_01" />
+          <EntitySet Name="Departments1" EntityType="Self.Department1" />
+          <EntitySet Name="Dept_E" EntityType="Self.Dept_E" />
+          <EntitySet Name="Emps" EntityType="Self.Emp" />
+          <EntitySet Name="Emp_E" EntityType="Self.Emp_E" />
+          <EntitySet Name="Employees" EntityType="Self.Employee" />
+          <EntitySet Name="Employees1" EntityType="Self.Employee1" />
+          <EntitySet Name="EmployeeSales" EntityType="Self.EmployeeSale" />
+          <EntitySet Name="enrollments_A" EntityType="Self.enrollments_A" />
+          <EntitySet Name="one" EntityType="Self.one" />
+          <EntitySet Name="orders" EntityType="Self.order" />
+          <EntitySet Name="orders_1" EntityType="Self.orders_1" />
+          <EntitySet Name="products" EntityType="Self.product" />
+          <EntitySet Name="products_1" EntityType="Self.products_1" />
+          <EntitySet Name="Sales" EntityType="Self.Sale" />
+          <EntitySet Name="Stocks" EntityType="Self.Stock" />
+          <EntitySet Name="Students" EntityType="Self.Student" />
+          <EntitySet Name="students_A" EntityType="Self.students_A" />
+          <EntitySet Name="tableAs" EntityType="Self.tableA" />
+          <EntitySet Name="tableBs" EntityType="Self.tableB" />
+          <EntitySet Name="Transactions" EntityType="Self.Transaction" />
+          <EntitySet Name="twoes" EntityType="Self.two" />
+          <EntitySet Name="custhistories" EntityType="Self.custhistory" />
+          <EntitySet Name="customernews" EntityType="Self.customernew" />
+          <EntitySet Name="customers_5" EntityType="Self.customers_5" />
+          <EntitySet Name="employees_table" EntityType="Self.employees_table" />
+          <EntitySet Name="ErrorLogs" EntityType="Self.ErrorLog" />
+          <EntitySet Name="MSreplication_options" EntityType="Self.MSreplication_options" />
+          <EntitySet Name="orders_5" EntityType="Self.orders_5" />
+          <EntitySet Name="orders_8" EntityType="Self.orders_8" />
+          <EntitySet Name="Purchases" EntityType="Self.Purchase" />
+          <EntitySet Name="spt_fallback_db" EntityType="Self.spt_fallback_db" />
+          <EntitySet Name="spt_fallback_dev" EntityType="Self.spt_fallback_dev" />
+          <EntitySet Name="spt_fallback_usg" EntityType="Self.spt_fallback_usg" />
+          <EntitySet Name="spt_monitor" EntityType="Self.spt_monitor" />
+          <EntitySet Name="testings" EntityType="Self.testing" />
+          <EntitySet Name="spt_values" EntityType="Self.spt_values" />
+          <EntitySet Name="test1" EntityType="Self.test1" />
+          <EntitySet Name="v10" EntityType="Self.v10" />
+          <EntitySet Name="v2" EntityType="Self.v2" />
+          <EntitySet Name="v3" EntityType="Self.v3" />
+          <AssociationSet Name="FK__enrollmen__cours__03A67F89" Association="Self.FK__enrollmen__cours__03A67F89">
+            <End Role="courses_A" EntitySet="courses_A" />
+            <End Role="enrollments_A" EntitySet="enrollments_A" />
+          </AssociationSet>
+          <AssociationSet Name="FK__orders__custid__20E1DCB5" Association="Self.FK__orders__custid__20E1DCB5">
+            <End Role="customers" EntitySet="customers" />
+            <End Role="orders" EntitySet="orders" />
+          </AssociationSet>
+          <AssociationSet Name="FK__orders_1__custid__4AD81681" Association="Self.FK__orders_1__custid__4AD81681">
+            <End Role="customers_1" EntitySet="customers_1" />
+            <End Role="orders_1" EntitySet="orders_1" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Emp_E__DeptID__6BCEF5F8" Association="Self.FK__Emp_E__DeptID__6BCEF5F8">
+            <End Role="Department" EntitySet="Departments" />
+            <End Role="Emp_E" EntitySet="Emp_E" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Employee__DeptID__3E082B48" Association="Self.FK__Employee__DeptID__3E082B48">
+            <End Role="Department_01" EntitySet="Department_01" />
+            <End Role="Employee" EntitySet="Employees" />
+          </AssociationSet>
+          <AssociationSet Name="FK__enrollmen__stude__02B25B50" Association="Self.FK__enrollmen__stude__02B25B50">
+            <End Role="students_A" EntitySet="students_A" />
+            <End Role="enrollments_A" EntitySet="enrollments_A" />
+          </AssociationSet>
+          <AssociationSet Name="FK__orders_1__produc__4BCC3ABA" Association="Self.FK__orders_1__produc__4BCC3ABA">
+            <End Role="products_1" EntitySet="products_1" />
+            <End Role="orders_1" EntitySet="orders_1" />
+          </AssociationSet>
+          <FunctionImport Name="discount" IsComposable="true" ReturnType="Collection(masterModel.discount_Result)">
+            <Parameter Name="dis_count" Mode="In" Type="Int32" />
+          </FunctionImport>
+          <FunctionImport Name="discount_2" IsComposable="true" ReturnType="Collection(masterModel.discount_2_Result)">
+            <Parameter Name="dis_count" Mode="In" Type="Int32" />
+          </FunctionImport>
+          <FunctionImport Name="fn_customers" IsComposable="true" ReturnType="Collection(masterModel.fn_customers_Result)">
+            <Parameter Name="city" Mode="In" Type="String" />
+          </FunctionImport>
+          <FunctionImport Name="fn_Employees" IsComposable="true" ReturnType="Collection(masterModel.fn_Employees_Result)">
+            <Parameter Name="length" Mode="In" Type="String" />
+          </FunctionImport>
+          <FunctionImport Name="fn_getstudents" IsComposable="true" ReturnType="Collection(masterModel.fn_getstudents_Result)">
+            <Parameter Name="a" Mode="In" Type="String" />
+          </FunctionImport>
+          <FunctionImport Name="last_year" IsComposable="true" ReturnType="Collection(masterModel.last_year_Result)">
+            <Parameter Name="n" Mode="In" Type="Int32" />
+          </FunctionImport>
+          <FunctionImport Name="test" IsComposable="true" ReturnType="Collection(masterModel.test_Result)" />
+        </EntityContainer>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="masterModelStoreContainer" CdmEntityContainer="masterEntities">
+          <EntitySetMapping Name="a">
+            <EntityTypeMapping TypeName="masterModel.a">
+              <MappingFragment StoreEntitySet="a">
+                <ScalarProperty Name="custid" ColumnName="custid" />
+                <ScalarProperty Name="custname" ColumnName="custname" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="BankAccounts">
+            <EntityTypeMapping TypeName="masterModel.BankAccount">
+              <MappingFragment StoreEntitySet="BankAccount">
+                <ScalarProperty Name="Account_id" ColumnName="Account_id" />
+                <ScalarProperty Name="Acc_Name" ColumnName="Acc_Name" />
+                <ScalarProperty Name="Balance" ColumnName="Balance" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="courses_A">
+            <EntityTypeMapping TypeName="masterModel.courses_A">
+              <MappingFragment StoreEntitySet="courses_A">
+                <ScalarProperty Name="courseid" ColumnName="courseid" />
+                <ScalarProperty Name="coursename" ColumnName="coursename" />
+                <ScalarProperty Name="credits" ColumnName="credits" />
+                <ScalarProperty Name="semester" ColumnName="semester" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="customers">
+            <EntityTypeMapping TypeName="masterModel.customer">
+              <MappingFragment StoreEntitySet="customers">
+                <ScalarProperty Name="custid" ColumnName="custid" />
+                <ScalarProperty Name="custname" ColumnName="custname" />
+                <ScalarProperty Name="age" ColumnName="age" />
+                <ScalarProperty Name="caddress" ColumnName="caddress" />
+                <ScalarProperty Name="cphone" ColumnName="cphone" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="customers_1">
+            <EntityTypeMapping TypeName="masterModel.customers_1">
+              <MappingFragment StoreEntitySet="customers_1">
+                <ScalarProperty Name="custid" ColumnName="custid" />
+                <ScalarProperty Name="custname" ColumnName="custname" />
+                <ScalarProperty Name="age" ColumnName="age" />
+                <ScalarProperty Name="caddress" ColumnName="caddress" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Departments">
+            <EntityTypeMapping TypeName="masterModel.Department">
+              <MappingFragment StoreEntitySet="Department">
+                <ScalarProperty Name="DeptID" ColumnName="DeptID" />
+                <ScalarProperty Name="DeptName" ColumnName="DeptName" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Department_01">
+            <EntityTypeMapping TypeName="masterModel.Department_01">
+              <MappingFragment StoreEntitySet="Department_01">
+                <ScalarProperty Name="DeptID" ColumnName="DeptID" />
+                <ScalarProperty Name="DeptName" ColumnName="DeptName" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Departments1">
+            <EntityTypeMapping TypeName="masterModel.Department1">
+              <MappingFragment StoreEntitySet="Departments">
+                <ScalarProperty Name="DeptId" ColumnName="DeptId" />
+                <ScalarProperty Name="DeptName" ColumnName="DeptName" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Dept_E">
+            <EntityTypeMapping TypeName="masterModel.Dept_E">
+              <MappingFragment StoreEntitySet="Dept_E">
+                <ScalarProperty Name="DeptID" ColumnName="DeptID" />
+                <ScalarProperty Name="DeptName" ColumnName="DeptName" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Emps">
+            <EntityTypeMapping TypeName="masterModel.Emp">
+              <MappingFragment StoreEntitySet="Emp">
+                <ScalarProperty Name="EmployeeID" ColumnName="EmployeeID" />
+                <ScalarProperty Name="EmployeeName" ColumnName="EmployeeName" />
+                <ScalarProperty Name="Department" ColumnName="Department" />
+                <ScalarProperty Name="Salary" ColumnName="Salary" />
+                <ScalarProperty Name="qty" ColumnName="qty" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Emp_E">
+            <EntityTypeMapping TypeName="masterModel.Emp_E">
+              <MappingFragment StoreEntitySet="Emp_E">
+                <ScalarProperty Name="EmpID" ColumnName="EmpID" />
+                <ScalarProperty Name="EmpName" ColumnName="EmpName" />
+                <ScalarProperty Name="Salary" ColumnName="Salary" />
+                <ScalarProperty Name="DateOfJoin" ColumnName="DateOfJoin" />
+                <ScalarProperty Name="DeptID" ColumnName="DeptID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Employees">
+            <EntityTypeMapping TypeName="masterModel.Employee">
+              <MappingFragment StoreEntitySet="Employee">
+                <ScalarProperty Name="EmpID" ColumnName="EmpID" />
+                <ScalarProperty Name="EmpName" ColumnName="EmpName" />
+                <ScalarProperty Name="Salary" ColumnName="Salary" />
+                <ScalarProperty Name="DateOfJoin" ColumnName="DateOfJoin" />
+                <ScalarProperty Name="DeptID" ColumnName="DeptID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Employees1">
+            <EntityTypeMapping TypeName="masterModel.Employee1">
+              <MappingFragment StoreEntitySet="Employees">
+                <ScalarProperty Name="EmpId" ColumnName="EmpId" />
+                <ScalarProperty Name="EmpName" ColumnName="EmpName" />
+                <ScalarProperty Name="DeptId" ColumnName="DeptId" />
+                <ScalarProperty Name="JoinDate" ColumnName="JoinDate" />
+                <ScalarProperty Name="Salary" ColumnName="Salary" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="EmployeeSales">
+            <EntityTypeMapping TypeName="masterModel.EmployeeSale">
+              <MappingFragment StoreEntitySet="EmployeeSales">
+                <ScalarProperty Name="EmpId" ColumnName="EmpId" />
+                <ScalarProperty Name="EmpName" ColumnName="EmpName" />
+                <ScalarProperty Name="Department" ColumnName="Department" />
+                <ScalarProperty Name="SalesAmount" ColumnName="SalesAmount" />
+                <ScalarProperty Name="SalesMonth" ColumnName="SalesMonth" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="enrollments_A">
+            <EntityTypeMapping TypeName="masterModel.enrollments_A">
+              <MappingFragment StoreEntitySet="enrollments_A">
+                <ScalarProperty Name="enrollmentid" ColumnName="enrollmentid" />
+                <ScalarProperty Name="studentid" ColumnName="studentid" />
+                <ScalarProperty Name="courseid" ColumnName="courseid" />
+                <ScalarProperty Name="enrolldate" ColumnName="enrolldate" />
+                <ScalarProperty Name="grade" ColumnName="grade" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="one">
+            <EntityTypeMapping TypeName="masterModel.one">
+              <MappingFragment StoreEntitySet="one">
+                <ScalarProperty Name="cid" ColumnName="cid" />
+                <ScalarProperty Name="cname" ColumnName="cname" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="orders">
+            <EntityTypeMapping TypeName="masterModel.order">
+              <MappingFragment StoreEntitySet="orders">
+                <ScalarProperty Name="custid" ColumnName="custid" />
+                <ScalarProperty Name="orderid" ColumnName="orderid" />
+                <ScalarProperty Name="orderdate" ColumnName="orderdate" />
+                <ScalarProperty Name="products" ColumnName="products" />
+                <ScalarProperty Name="price" ColumnName="price" />
+                <ScalarProperty Name="qty" ColumnName="qty" />
+                <ScalarProperty Name="pid" ColumnName="pid" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="orders_1">
+            <EntityTypeMapping TypeName="masterModel.orders_1">
+              <MappingFragment StoreEntitySet="orders_1">
+                <ScalarProperty Name="orderid" ColumnName="orderid" />
+                <ScalarProperty Name="custid" ColumnName="custid" />
+                <ScalarProperty Name="productid" ColumnName="productid" />
+                <ScalarProperty Name="orderdate" ColumnName="orderdate" />
+                <ScalarProperty Name="qty" ColumnName="qty" />
+                <ScalarProperty Name="price" ColumnName="price" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="products">
+            <EntityTypeMapping TypeName="masterModel.product">
+              <MappingFragment StoreEntitySet="products">
+                <ScalarProperty Name="pid" ColumnName="pid" />
+                <ScalarProperty Name="pname" ColumnName="pname" />
+                <ScalarProperty Name="price" ColumnName="price" />
+                <ScalarProperty Name="totalstock" ColumnName="totalstock" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="products_1">
+            <EntityTypeMapping TypeName="masterModel.products_1">
+              <MappingFragment StoreEntitySet="products_1">
+                <ScalarProperty Name="productid" ColumnName="productid" />
+                <ScalarProperty Name="productname" ColumnName="productname" />
+                <ScalarProperty Name="category" ColumnName="category" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Sales">
+            <EntityTypeMapping TypeName="masterModel.Sale">
+              <MappingFragment StoreEntitySet="Sales">
+                <ScalarProperty Name="SaleId" ColumnName="SaleId" />
+                <ScalarProperty Name="EmpId" ColumnName="EmpId" />
+                <ScalarProperty Name="Region" ColumnName="Region" />
+                <ScalarProperty Name="SaleAmount" ColumnName="SaleAmount" />
+                <ScalarProperty Name="SaleDate" ColumnName="SaleDate" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Stocks">
+            <EntityTypeMapping TypeName="masterModel.Stock">
+              <MappingFragment StoreEntitySet="Stock">
+                <ScalarProperty Name="StockId" ColumnName="StockId" />
+                <ScalarProperty Name="MinStockLvl" ColumnName="MinStockLvl" />
+                <ScalarProperty Name="MaxStockLvl" ColumnName="MaxStockLvl" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Students">
+            <EntityTypeMapping TypeName="masterModel.Student">
+              <MappingFragment StoreEntitySet="Students">
+                <ScalarProperty Name="StudentRollNumber" ColumnName="StudentRollNumber" />
+                <ScalarProperty Name="studentname" ColumnName="studentname" />
+                <ScalarProperty Name="DOB" ColumnName="DOB" />
+                <ScalarProperty Name="class" ColumnName="class" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="students_A">
+            <EntityTypeMapping TypeName="masterModel.students_A">
+              <MappingFragment StoreEntitySet="students_A">
+                <ScalarProperty Name="studentid" ColumnName="studentid" />
+                <ScalarProperty Name="fullname" ColumnName="fullname" />
+                <ScalarProperty Name="email" ColumnName="email" />
+                <ScalarProperty Name="department" ColumnName="department" />
+                <ScalarProperty Name="yearofstudy" ColumnName="yearofstudy" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="tableAs">
+            <EntityTypeMapping TypeName="masterModel.tableA">
+              <MappingFragment StoreEntitySet="tableA">
+                <ScalarProperty Name="cid" ColumnName="cid" />
+                <ScalarProperty Name="cname" ColumnName="cname" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="tableBs">
+            <EntityTypeMapping TypeName="masterModel.tableB">
+              <MappingFragment StoreEntitySet="tableB">
+                <ScalarProperty Name="cid" ColumnName="cid" />
+                <ScalarProperty Name="cname" ColumnName="cname" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Transactions">
+            <EntityTypeMapping TypeName="masterModel.Transaction">
+              <MappingFragment StoreEntitySet="Transactions">
+                <ScalarProperty Name="TransId" ColumnName="TransId" />
+                <ScalarProperty Name="AccountId" ColumnName="AccountId" />
+                <ScalarProperty Name="Amount" ColumnName="Amount" />
+                <ScalarProperty Name="TransDate" ColumnName="TransDate" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="twoes">
+            <EntityTypeMapping TypeName="masterModel.two">
+              <MappingFragment StoreEntitySet="two">
+                <ScalarProperty Name="cid" ColumnName="cid" />
+                <ScalarProperty Name="cname" ColumnName="cname" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="custhistories">
+            <EntityTypeMapping TypeName="masterModel.custhistory">
+              <MappingFragment StoreEntitySet="custhistory">
+                <ScalarProperty Name="custid" ColumnName="custid" />
+                <ScalarProperty Name="custname" ColumnName="custname" />
+                <ScalarProperty Name="age" ColumnName="age" />
+                <ScalarProperty Name="caddress" ColumnName="caddress" />
+                <ScalarProperty Name="cphone" ColumnName="cphone" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="customernews">
+            <EntityTypeMapping TypeName="masterModel.customernew">
+              <MappingFragment StoreEntitySet="customernew">
+                <ScalarProperty Name="custid" ColumnName="custid" />
+                <ScalarProperty Name="custname" ColumnName="custname" />
+                <ScalarProperty Name="age" ColumnName="age" />
+                <ScalarProperty Name="caddress" ColumnName="caddress" />
+                <ScalarProperty Name="cphone" ColumnName="cphone" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="customers_5">
+            <EntityTypeMapping TypeName="masterModel.customers_5">
+              <MappingFragment StoreEntitySet="customers_5">
+                <ScalarProperty Name="Id" ColumnName="Id" />
+                <ScalarProperty Name="Custname" ColumnName="Custname" />
+                <ScalarProperty Name="Age" ColumnName="Age" />
+                <ScalarProperty Name="Caddress" ColumnName="Caddress" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="employees_table">
+            <EntityTypeMapping TypeName="masterModel.employees_table">
+              <MappingFragment StoreEntitySet="employees_table">
+                <ScalarProperty Name="EmployeeID" ColumnName="EmployeeID" />
+                <ScalarProperty Name="EmpName" ColumnName="EmpName" />
+                <ScalarProperty Name="Department" ColumnName="Department" />
+                <ScalarProperty Name="Salary" ColumnName="Salary" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="ErrorLogs">
+            <EntityTypeMapping TypeName="masterModel.ErrorLog">
+              <MappingFragment StoreEntitySet="ErrorLog">
+                <ScalarProperty Name="ErrorID" ColumnName="ErrorID" />
+                <ScalarProperty Name="ErrorMessage" ColumnName="ErrorMessage" />
+                <ScalarProperty Name="ErrorSeverity" ColumnName="ErrorSeverity" />
+                <ScalarProperty Name="ErrorState" ColumnName="ErrorState" />
+                <ScalarProperty Name="ErrorDate" ColumnName="ErrorDate" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="MSreplication_options">
+            <EntityTypeMapping TypeName="masterModel.MSreplication_options">
+              <MappingFragment StoreEntitySet="MSreplication_options">
+                <ScalarProperty Name="optname" ColumnName="optname" />
+                <ScalarProperty Name="value" ColumnName="value" />
+                <ScalarProperty Name="major_version" ColumnName="major_version" />
+                <ScalarProperty Name="minor_version" ColumnName="minor_version" />
+                <ScalarProperty Name="revision" ColumnName="revision" />
+                <ScalarProperty Name="install_failures" ColumnName="install_failures" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="orders_5">
+            <EntityTypeMapping TypeName="masterModel.orders_5">
+              <MappingFragment StoreEntitySet="orders_5">
+                <ScalarProperty Name="orderid" ColumnName="orderid" />
+                <ScalarProperty Name="custname" ColumnName="custname" />
+                <ScalarProperty Name="productname" ColumnName="productname" />
+                <ScalarProperty Name="quantity" ColumnName="quantity" />
+                <ScalarProperty Name="price" ColumnName="price" />
+                <ScalarProperty Name="orderdate" ColumnName="orderdate" />
+                <ScalarProperty Name="custid" ColumnName="custid" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="orders_8">
+            <EntityTypeMapping TypeName="masterModel.orders_8">
+              <MappingFragment StoreEntitySet="orders_8">
+                <ScalarProperty Name="OrderID" ColumnName="OrderID" />
+                <ScalarProperty Name="CustomerID" ColumnName="CustomerID" />
+                <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+                <ScalarProperty Name="Quantity" ColumnName="Quantity" />
+                <ScalarProperty Name="OrderDate" ColumnName="OrderDate" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Purchases">
+            <EntityTypeMapping TypeName="masterModel.Purchase">
+              <MappingFragment StoreEntitySet="Purchase">
+                <ScalarProperty Name="ProductId" ColumnName="ProductId" />
+                <ScalarProperty Name="PurchaseDate" ColumnName="PurchaseDate" />
+                <ScalarProperty Name="SerialNo" ColumnName="SerialNo" />
+                <ScalarProperty Name="Price" ColumnName="Price" />
+                <ScalarProperty Name="Qty" ColumnName="Qty" />
+                <ScalarProperty Name="Total" ColumnName="Total" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="spt_fallback_db">
+            <EntityTypeMapping TypeName="masterModel.spt_fallback_db">
+              <MappingFragment StoreEntitySet="spt_fallback_db">
+                <ScalarProperty Name="xserver_name" ColumnName="xserver_name" />
+                <ScalarProperty Name="xdttm_ins" ColumnName="xdttm_ins" />
+                <ScalarProperty Name="xdttm_last_ins_upd" ColumnName="xdttm_last_ins_upd" />
+                <ScalarProperty Name="xfallback_dbid" ColumnName="xfallback_dbid" />
+                <ScalarProperty Name="name" ColumnName="name" />
+                <ScalarProperty Name="dbid" ColumnName="dbid" />
+                <ScalarProperty Name="status" ColumnName="status" />
+                <ScalarProperty Name="version" ColumnName="version" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="spt_fallback_dev">
+            <EntityTypeMapping TypeName="masterModel.spt_fallback_dev">
+              <MappingFragment StoreEntitySet="spt_fallback_dev">
+                <ScalarProperty Name="xserver_name" ColumnName="xserver_name" />
+                <ScalarProperty Name="xdttm_ins" ColumnName="xdttm_ins" />
+                <ScalarProperty Name="xdttm_last_ins_upd" ColumnName="xdttm_last_ins_upd" />
+                <ScalarProperty Name="xfallback_low" ColumnName="xfallback_low" />
+                <ScalarProperty Name="xfallback_drive" ColumnName="xfallback_drive" />
+                <ScalarProperty Name="low" ColumnName="low" />
+                <ScalarProperty Name="high" ColumnName="high" />
+                <ScalarProperty Name="status" ColumnName="status" />
+                <ScalarProperty Name="name" ColumnName="name" />
+                <ScalarProperty Name="phyname" ColumnName="phyname" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="spt_fallback_usg">
+            <EntityTypeMapping TypeName="masterModel.spt_fallback_usg">
+              <MappingFragment StoreEntitySet="spt_fallback_usg">
+                <ScalarProperty Name="xserver_name" ColumnName="xserver_name" />
+                <ScalarProperty Name="xdttm_ins" ColumnName="xdttm_ins" />
+                <ScalarProperty Name="xdttm_last_ins_upd" ColumnName="xdttm_last_ins_upd" />
+                <ScalarProperty Name="xfallback_vstart" ColumnName="xfallback_vstart" />
+                <ScalarProperty Name="dbid" ColumnName="dbid" />
+                <ScalarProperty Name="segmap" ColumnName="segmap" />
+                <ScalarProperty Name="lstart" ColumnName="lstart" />
+                <ScalarProperty Name="sizepg" ColumnName="sizepg" />
+                <ScalarProperty Name="vstart" ColumnName="vstart" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="spt_monitor">
+            <EntityTypeMapping TypeName="masterModel.spt_monitor">
+              <MappingFragment StoreEntitySet="spt_monitor">
+                <ScalarProperty Name="lastrun" ColumnName="lastrun" />
+                <ScalarProperty Name="cpu_busy" ColumnName="cpu_busy" />
+                <ScalarProperty Name="io_busy" ColumnName="io_busy" />
+                <ScalarProperty Name="idle" ColumnName="idle" />
+                <ScalarProperty Name="pack_received" ColumnName="pack_received" />
+                <ScalarProperty Name="pack_sent" ColumnName="pack_sent" />
+                <ScalarProperty Name="connections" ColumnName="connections" />
+                <ScalarProperty Name="pack_errors" ColumnName="pack_errors" />
+                <ScalarProperty Name="total_read" ColumnName="total_read" />
+                <ScalarProperty Name="total_write" ColumnName="total_write" />
+                <ScalarProperty Name="total_errors" ColumnName="total_errors" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="testings">
+            <EntityTypeMapping TypeName="masterModel.testing">
+              <MappingFragment StoreEntitySet="testing">
+                <ScalarProperty Name="custid" ColumnName="custid" />
+                <ScalarProperty Name="custname" ColumnName="custname" />
+                <ScalarProperty Name="age" ColumnName="age" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="spt_values">
+            <EntityTypeMapping TypeName="masterModel.spt_values">
+              <MappingFragment StoreEntitySet="spt_values">
+                <ScalarProperty Name="name" ColumnName="name" />
+                <ScalarProperty Name="number" ColumnName="number" />
+                <ScalarProperty Name="type" ColumnName="type" />
+                <ScalarProperty Name="low" ColumnName="low" />
+                <ScalarProperty Name="high" ColumnName="high" />
+                <ScalarProperty Name="status" ColumnName="status" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="test1">
+            <EntityTypeMapping TypeName="masterModel.test1">
+              <MappingFragment StoreEntitySet="test1">
+                <ScalarProperty Name="custid" ColumnName="custid" />
+                <ScalarProperty Name="custname" ColumnName="custname" />
+                <ScalarProperty Name="product" ColumnName="product" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="v10">
+            <EntityTypeMapping TypeName="masterModel.v10">
+              <MappingFragment StoreEntitySet="v10">
+                <ScalarProperty Name="custid" ColumnName="custid" />
+                <ScalarProperty Name="orderid" ColumnName="orderid" />
+                <ScalarProperty Name="orderdate" ColumnName="orderdate" />
+                <ScalarProperty Name="products" ColumnName="products" />
+                <ScalarProperty Name="price" ColumnName="price" />
+                <ScalarProperty Name="qty" ColumnName="qty" />
+                <ScalarProperty Name="pid" ColumnName="pid" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="v2">
+            <EntityTypeMapping TypeName="masterModel.v2">
+              <MappingFragment StoreEntitySet="v2">
+                <ScalarProperty Name="EmpId" ColumnName="EmpId" />
+                <ScalarProperty Name="EmpName" ColumnName="EmpName" />
+                <ScalarProperty Name="JoinDate" ColumnName="JoinDate" />
+                <ScalarProperty Name="Salary" ColumnName="Salary" />
+                <ScalarProperty Name="AnnualSalary" ColumnName="AnnualSalary" />
+                <ScalarProperty Name="DeptId" ColumnName="DeptId" />
+                <ScalarProperty Name="DeptName" ColumnName="DeptName" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="v3">
+            <EntityTypeMapping TypeName="masterModel.v3">
+              <MappingFragment StoreEntitySet="v3">
+                <ScalarProperty Name="EmpId" ColumnName="EmpId" />
+                <ScalarProperty Name="EmpName" ColumnName="EmpName" />
+                <ScalarProperty Name="TotalSales" ColumnName="TotalSales" />
+                <ScalarProperty Name="rank_1" ColumnName="rank_1" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <FunctionImportMapping FunctionName="masterModel.Store.discount" FunctionImportName="discount">
+            <ResultMapping>
+              <ComplexTypeMapping TypeName="masterModel.discount_Result">
+                <ScalarProperty Name="pid" ColumnName="pid" />
+                <ScalarProperty Name="pname" ColumnName="pname" />
+                <ScalarProperty Name="price" ColumnName="price" />
+                <ScalarProperty Name="Discountprice" ColumnName="Discountprice" />
+              </ComplexTypeMapping>
+            </ResultMapping>
+          </FunctionImportMapping>
+          <FunctionImportMapping FunctionName="masterModel.Store.discount_2" FunctionImportName="discount_2">
+            <ResultMapping>
+              <ComplexTypeMapping TypeName="masterModel.discount_2_Result">
+                <ScalarProperty Name="pid" ColumnName="pid" />
+                <ScalarProperty Name="pname" ColumnName="pname" />
+                <ScalarProperty Name="price" ColumnName="price" />
+                <ScalarProperty Name="discount_price" ColumnName="discount_price" />
+              </ComplexTypeMapping>
+            </ResultMapping>
+          </FunctionImportMapping>
+          <FunctionImportMapping FunctionName="masterModel.Store.fn_customers" FunctionImportName="fn_customers">
+            <ResultMapping>
+              <ComplexTypeMapping TypeName="masterModel.fn_customers_Result">
+                <ScalarProperty Name="custid" ColumnName="custid" />
+                <ScalarProperty Name="custname" ColumnName="custname" />
+              </ComplexTypeMapping>
+            </ResultMapping>
+          </FunctionImportMapping>
+          <FunctionImportMapping FunctionName="masterModel.Store.fn_Employees" FunctionImportName="fn_Employees">
+            <ResultMapping>
+              <ComplexTypeMapping TypeName="masterModel.fn_Employees_Result">
+                <ScalarProperty Name="EmpId" ColumnName="EmpId" />
+                <ScalarProperty Name="EmpName" ColumnName="EmpName" />
+              </ComplexTypeMapping>
+            </ResultMapping>
+          </FunctionImportMapping>
+          <FunctionImportMapping FunctionName="masterModel.Store.fn_getstudents" FunctionImportName="fn_getstudents">
+            <ResultMapping>
+              <ComplexTypeMapping TypeName="masterModel.fn_getstudents_Result">
+                <ScalarProperty Name="studentid" ColumnName="studentid" />
+                <ScalarProperty Name="studentname" ColumnName="studentname" />
+                <ScalarProperty Name="age" ColumnName="age" />
+                <ScalarProperty Name="st_address" ColumnName="st_address" />
+              </ComplexTypeMapping>
+            </ResultMapping>
+          </FunctionImportMapping>
+          <FunctionImportMapping FunctionName="masterModel.Store.last_year" FunctionImportName="last_year">
+            <ResultMapping>
+              <ComplexTypeMapping TypeName="masterModel.last_year_Result">
+                <ScalarProperty Name="custid" ColumnName="custid" />
+                <ScalarProperty Name="orderid" ColumnName="orderid" />
+                <ScalarProperty Name="orderdate" ColumnName="orderdate" />
+                <ScalarProperty Name="products" ColumnName="products" />
+                <ScalarProperty Name="price" ColumnName="price" />
+                <ScalarProperty Name="qty" ColumnName="qty" />
+                <ScalarProperty Name="pid" ColumnName="pid" />
+              </ComplexTypeMapping>
+            </ResultMapping>
+          </FunctionImportMapping>
+          <FunctionImportMapping FunctionName="masterModel.Store.test" FunctionImportName="test">
+            <ResultMapping>
+              <ComplexTypeMapping TypeName="masterModel.test_Result">
+                <ScalarProperty Name="custid" ColumnName="custid" />
+                <ScalarProperty Name="custname" ColumnName="custname" />
+                <ScalarProperty Name="caddress" ColumnName="caddress" />
+                <ScalarProperty Name="pid" ColumnName="pid" />
+                <ScalarProperty Name="orderid" ColumnName="orderid" />
+                <ScalarProperty Name="orderdate" ColumnName="orderdate" />
+                <ScalarProperty Name="qty" ColumnName="qty" />
+              </ComplexTypeMapping>
+            </ResultMapping>
+          </FunctionImportMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="true" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="true" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>

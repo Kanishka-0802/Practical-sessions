@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MethodOverriding\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{650E34D2-CFD4-45AC-BA41-A38398899334}|MethodOverriding\\MethodOverriding.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\methodoverriding\\methodoverriding\\creditcardpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650E34D2-CFD4-45AC-BA41-A38398899334}|MethodOverriding\\MethodOverriding.csproj|solutionrelative:methodoverriding\\creditcardpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650E34D2-CFD4-45AC-BA41-A38398899334}|MethodOverriding\\MethodOverriding.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\methodoverriding\\methodoverriding\\paymentmethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650E34D2-CFD4-45AC-BA41-A38398899334}|MethodOverriding\\MethodOverriding.csproj|solutionrelative:methodoverriding\\paymentmethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650E34D2-CFD4-45AC-BA41-A38398899334}|MethodOverriding\\MethodOverriding.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\methodoverriding\\methodoverriding\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650E34D2-CFD4-45AC-BA41-A38398899334}|MethodOverriding\\MethodOverriding.csproj|solutionrelative:methodoverriding\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650E34D2-CFD4-45AC-BA41-A38398899334}|MethodOverriding\\MethodOverriding.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\methodoverriding\\methodoverriding\\cashondelivery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650E34D2-CFD4-45AC-BA41-A38398899334}|MethodOverriding\\MethodOverriding.csproj|solutionrelative:methodoverriding\\cashondelivery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PaymentMethod.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MethodOverriding\\MethodOverriding\\PaymentMethod.cs",
+              "RelativeDocumentMoniker": "MethodOverriding\\PaymentMethod.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MethodOverriding\\MethodOverriding\\PaymentMethod.cs",
+              "RelativeToolTip": "MethodOverriding\\PaymentMethod.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T05:30:55.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MethodOverriding\\MethodOverriding\\Program.cs",
+              "RelativeDocumentMoniker": "MethodOverriding\\Program.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MethodOverriding\\MethodOverriding\\Program.cs",
+              "RelativeToolTip": "MethodOverriding\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwA0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T05:30:14.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CreditCardPayment.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MethodOverriding\\MethodOverriding\\CreditCardPayment.cs",
+              "RelativeDocumentMoniker": "MethodOverriding\\CreditCardPayment.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MethodOverriding\\MethodOverriding\\CreditCardPayment.cs",
+              "RelativeToolTip": "MethodOverriding\\CreditCardPayment.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAsAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T05:38:43.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CashOnDelivery.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MethodOverriding\\MethodOverriding\\CashOnDelivery.cs",
+              "RelativeDocumentMoniker": "MethodOverriding\\CashOnDelivery.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\MethodOverriding\\MethodOverriding\\CashOnDelivery.cs",
+              "RelativeToolTip": "MethodOverriding\\CashOnDelivery.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T05:42:32.456Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

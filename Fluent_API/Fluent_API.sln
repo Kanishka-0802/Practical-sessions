@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fluent_API", "Fluent_API\Fluent_API.csproj", "{88416F45-C27C-4A79-ADE4-881985DCBFB0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{88416F45-C27C-4A79-ADE4-881985DCBFB0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{88416F45-C27C-4A79-ADE4-881985DCBFB0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{88416F45-C27C-4A79-ADE4-881985DCBFB0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{88416F45-C27C-4A79-ADE4-881985DCBFB0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2A067BB2-10E7-4B34-AC66-DD406A870CFC}
+	EndGlobalSection
+EndGlobal

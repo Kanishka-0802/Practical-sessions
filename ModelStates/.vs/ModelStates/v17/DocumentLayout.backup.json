@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ModelStates\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CAF425F9-C08C-4989-AD68-8C45D4FB34E0}|ModelStates\\ModelStates.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\modelstates\\modelstates\\views\\user\\adduser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAF425F9-C08C-4989-AD68-8C45D4FB34E0}|ModelStates\\ModelStates.csproj|solutionrelative:modelstates\\views\\user\\adduser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAF425F9-C08C-4989-AD68-8C45D4FB34E0}|ModelStates\\ModelStates.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ModelStates\\modelstates\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAF425F9-C08C-4989-AD68-8C45D4FB34E0}|ModelStates\\ModelStates.csproj|solutionrelative:modelstates\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAF425F9-C08C-4989-AD68-8C45D4FB34E0}|ModelStates\\ModelStates.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ModelStates\\modelstates\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAF425F9-C08C-4989-AD68-8C45D4FB34E0}|ModelStates\\ModelStates.csproj|solutionrelative:modelstates\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAF425F9-C08C-4989-AD68-8C45D4FB34E0}|ModelStates\\ModelStates.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\modelstates\\modelstates\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAF425F9-C08C-4989-AD68-8C45D4FB34E0}|ModelStates\\ModelStates.csproj|solutionrelative:modelstates\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAF425F9-C08C-4989-AD68-8C45D4FB34E0}|ModelStates\\ModelStates.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\modelstates\\modelstates\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAF425F9-C08C-4989-AD68-8C45D4FB34E0}|ModelStates\\ModelStates.csproj|solutionrelative:modelstates\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddUser.cshtml",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ModelStates\\ModelStates\\Views\\User\\AddUser.cshtml",
+              "RelativeDocumentMoniker": "ModelStates\\Views\\User\\AddUser.cshtml",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ModelStates\\ModelStates\\Views\\User\\AddUser.cshtml*",
+              "RelativeToolTip": "ModelStates\\Views\\User\\AddUser.cshtml*",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T04:27:35.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ModelStates\\ModelStates\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ModelStates\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ModelStates\\ModelStates\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ModelStates\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T04:17:03.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ModelStates\\ModelStates\\Views\\User\\Index.cshtml",
+              "RelativeDocumentMoniker": "ModelStates\\Views\\User\\Index.cshtml",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ModelStates\\ModelStates\\Views\\User\\Index.cshtml",
+              "RelativeToolTip": "ModelStates\\Views\\User\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T11:26:25.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ModelStates\\ModelStates\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "ModelStates\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ModelStates\\ModelStates\\Controllers\\UserController.cs",
+              "RelativeToolTip": "ModelStates\\Controllers\\UserController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA+wBsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T11:26:15.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ModelStates\\ModelStates\\Models\\User.cs",
+              "RelativeDocumentMoniker": "ModelStates\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ModelStates\\ModelStates\\Models\\User.cs",
+              "RelativeToolTip": "ModelStates\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T11:18:17.537Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

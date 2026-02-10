@@ -1,0 +1,8 @@
+C:\Users\kanishkac\Desktop\Practice_Session\ConsoleAppDayConstructor\ConsoleAppDayConstructor\bin\Debug\ConsoleAppDayConstructor.exe.config
+C:\Users\kanishkac\Desktop\Practice_Session\ConsoleAppDayConstructor\ConsoleAppDayConstructor\bin\Debug\ConsoleAppDayConstructor.exe
+C:\Users\kanishkac\Desktop\Practice_Session\ConsoleAppDayConstructor\ConsoleAppDayConstructor\bin\Debug\ConsoleAppDayConstructor.pdb
+C:\Users\kanishkac\Desktop\Practice_Session\ConsoleAppDayConstructor\ConsoleAppDayConstructor\obj\Debug\ConsoleAppDayConstructor.csproj.AssemblyReference.cache
+C:\Users\kanishkac\Desktop\Practice_Session\ConsoleAppDayConstructor\ConsoleAppDayConstructor\obj\Debug\ConsoleAppDayConstructor.csproj.CoreCompileInputs.cache
+C:\Users\kanishkac\Desktop\Practice_Session\ConsoleAppDayConstructor\ConsoleAppDayConstructor\obj\Debug\ConsoleAppDayConstructor.exe
+C:\Users\kanishkac\Desktop\Practice_Session\ConsoleAppDayConstructor\ConsoleAppDayConstructor\obj\Debug\ConsoleAppDayConstructor.pdb
+C:\Users\kanishkac\Desktop\Practice_Session\ConsoleAppDayConstructor\ConsoleAppDayConstructor\obj\Debug\ConsoleAppDayConstructor.exe.config

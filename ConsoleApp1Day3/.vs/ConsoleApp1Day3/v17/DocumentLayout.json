@@ -1,0 +1,171 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ConsoleApp1Day3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6E60BA7F-FE3F-4BE1-822D-F42E91AD1C5F}|ConsoleApp1Day3\\ConsoleApp1Day3.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ConsoleApp1Day3\\consoleapp1day3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E60BA7F-FE3F-4BE1-822D-F42E91AD1C5F}|ConsoleApp1Day3\\ConsoleApp1Day3.csproj|solutionrelative:consoleapp1day3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E60BA7F-FE3F-4BE1-822D-F42E91AD1C5F}|ConsoleApp1Day3\\ConsoleApp1Day3.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ConsoleApp1Day3\\consoleapp1day3\\paramsdemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E60BA7F-FE3F-4BE1-822D-F42E91AD1C5F}|ConsoleApp1Day3\\ConsoleApp1Day3.csproj|solutionrelative:consoleapp1day3\\paramsdemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E60BA7F-FE3F-4BE1-822D-F42E91AD1C5F}|ConsoleApp1Day3\\ConsoleApp1Day3.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\consoleapp1day3\\consoleapp1day3\\callbyvaluerefdemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E60BA7F-FE3F-4BE1-822D-F42E91AD1C5F}|ConsoleApp1Day3\\ConsoleApp1Day3.csproj|solutionrelative:consoleapp1day3\\callbyvaluerefdemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E60BA7F-FE3F-4BE1-822D-F42E91AD1C5F}|ConsoleApp1Day3\\ConsoleApp1Day3.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ConsoleApp1Day3\\consoleapp1day3\\outwithdiscard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E60BA7F-FE3F-4BE1-822D-F42E91AD1C5F}|ConsoleApp1Day3\\ConsoleApp1Day3.csproj|solutionrelative:consoleapp1day3\\outwithdiscard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E60BA7F-FE3F-4BE1-822D-F42E91AD1C5F}|ConsoleApp1Day3\\ConsoleApp1Day3.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ConsoleApp1Day3\\consoleapp1day3\\static_nonstatic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E60BA7F-FE3F-4BE1-822D-F42E91AD1C5F}|ConsoleApp1Day3\\ConsoleApp1Day3.csproj|solutionrelative:consoleapp1day3\\static_nonstatic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E60BA7F-FE3F-4BE1-822D-F42E91AD1C5F}|ConsoleApp1Day3\\ConsoleApp1Day3.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ConsoleApp1Day3\\consoleapp1day3\\functionwithreturnwithargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E60BA7F-FE3F-4BE1-822D-F42E91AD1C5F}|ConsoleApp1Day3\\ConsoleApp1Day3.csproj|solutionrelative:consoleapp1day3\\functionwithreturnwithargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E60BA7F-FE3F-4BE1-822D-F42E91AD1C5F}|ConsoleApp1Day3\\ConsoleApp1Day3.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ConsoleApp1Day3\\consoleapp1day3\\functionwithreturnwithoutargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E60BA7F-FE3F-4BE1-822D-F42E91AD1C5F}|ConsoleApp1Day3\\ConsoleApp1Day3.csproj|solutionrelative:consoleapp1day3\\functionwithreturnwithoutargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E60BA7F-FE3F-4BE1-822D-F42E91AD1C5F}|ConsoleApp1Day3\\ConsoleApp1Day3.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ConsoleApp1Day3\\consoleapp1day3\\functionwithoutreturnwithargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E60BA7F-FE3F-4BE1-822D-F42E91AD1C5F}|ConsoleApp1Day3\\ConsoleApp1Day3.csproj|solutionrelative:consoleapp1day3\\functionwithoutreturnwithargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Static_NonStatic.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ConsoleApp1Day3\\ConsoleApp1Day3\\Static_NonStatic.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1Day3\\Static_NonStatic.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ConsoleApp1Day3\\ConsoleApp1Day3\\Static_NonStatic.cs",
+              "RelativeToolTip": "ConsoleApp1Day3\\Static_NonStatic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T07:39:23.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ParamsDemo.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ConsoleApp1Day3\\ConsoleApp1Day3\\ParamsDemo.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1Day3\\ParamsDemo.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ConsoleApp1Day3\\ConsoleApp1Day3\\ParamsDemo.cs",
+              "RelativeToolTip": "ConsoleApp1Day3\\ParamsDemo.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAA4AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T07:14:47.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OutWithDiscard.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ConsoleApp1Day3\\ConsoleApp1Day3\\OutWithDiscard.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1Day3\\OutWithDiscard.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ConsoleApp1Day3\\ConsoleApp1Day3\\OutWithDiscard.cs",
+              "RelativeToolTip": "ConsoleApp1Day3\\OutWithDiscard.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAAA8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T07:01:39.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CallByValueRefdemo.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ConsoleApp1Day3\\ConsoleApp1Day3\\CallByValueRefdemo.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1Day3\\CallByValueRefdemo.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ConsoleApp1Day3\\ConsoleApp1Day3\\CallByValueRefdemo.cs",
+              "RelativeToolTip": "ConsoleApp1Day3\\CallByValueRefdemo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T06:37:51.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FunctionWithReturnWithArgs.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ConsoleApp1Day3\\ConsoleApp1Day3\\FunctionWithReturnWithArgs.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1Day3\\FunctionWithReturnWithArgs.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ConsoleApp1Day3\\ConsoleApp1Day3\\FunctionWithReturnWithArgs.cs",
+              "RelativeToolTip": "ConsoleApp1Day3\\FunctionWithReturnWithArgs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T05:47:14.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FunctionWithoutReturnWithArgs.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ConsoleApp1Day3\\ConsoleApp1Day3\\FunctionWithoutReturnWithArgs.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1Day3\\FunctionWithoutReturnWithArgs.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ConsoleApp1Day3\\ConsoleApp1Day3\\FunctionWithoutReturnWithArgs.cs",
+              "RelativeToolTip": "ConsoleApp1Day3\\FunctionWithoutReturnWithArgs.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwBEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T05:17:45.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FunctionWithReturnWithoutArgs.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ConsoleApp1Day3\\ConsoleApp1Day3\\FunctionWithReturnWithoutArgs.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1Day3\\FunctionWithReturnWithoutArgs.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ConsoleApp1Day3\\ConsoleApp1Day3\\FunctionWithReturnWithoutArgs.cs",
+              "RelativeToolTip": "ConsoleApp1Day3\\FunctionWithReturnWithoutArgs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T04:55:41.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ConsoleApp1Day3\\ConsoleApp1Day3\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1Day3\\Program.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\ConsoleApp1Day3\\ConsoleApp1Day3\\Program.cs",
+              "RelativeToolTip": "ConsoleApp1Day3\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T04:47:06.608Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

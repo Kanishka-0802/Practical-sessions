@@ -1,0 +1,8 @@
+C:\Users\kanishkac\Desktop\Practice_Session\AdoConnections\AdoConnections\obj\Debug\AdoConnections.csproj.AssemblyReference.cache
+C:\Users\kanishkac\Desktop\Practice_Session\AdoConnections\AdoConnections\obj\Debug\AdoConnections.csproj.CoreCompileInputs.cache
+C:\Users\kanishkac\Desktop\Practice_Session\AdoConnections\AdoConnections\bin\Debug\AdoConnections.exe.config
+C:\Users\kanishkac\Desktop\Practice_Session\AdoConnections\AdoConnections\bin\Debug\AdoConnections.exe
+C:\Users\kanishkac\Desktop\Practice_Session\AdoConnections\AdoConnections\bin\Debug\AdoConnections.pdb
+C:\Users\kanishkac\Desktop\Practice_Session\AdoConnections\AdoConnections\obj\Debug\AdoConnections.exe
+C:\Users\kanishkac\Desktop\Practice_Session\AdoConnections\AdoConnections\obj\Debug\AdoConnections.pdb
+C:\Users\kanishkac\Desktop\Practice_Session\AdoConnections\AdoConnections\obj\Debug\AdoConnections.exe.config

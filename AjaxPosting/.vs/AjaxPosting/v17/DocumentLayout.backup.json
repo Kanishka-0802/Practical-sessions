@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\AjaxPosting\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4F530C7F-4528-4CB2-8BD2-58CF7067F9E2}|AjaxPosting\\AjaxPosting.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\AjaxPosting\\ajaxposting\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F530C7F-4528-4CB2-8BD2-58CF7067F9E2}|AjaxPosting\\AjaxPosting.csproj|solutionrelative:ajaxposting\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F530C7F-4528-4CB2-8BD2-58CF7067F9E2}|AjaxPosting\\AjaxPosting.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\AjaxPosting\\ajaxposting\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F530C7F-4528-4CB2-8BD2-58CF7067F9E2}|AjaxPosting\\AjaxPosting.csproj|solutionrelative:ajaxposting\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F530C7F-4528-4CB2-8BD2-58CF7067F9E2}|AjaxPosting\\AjaxPosting.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\AjaxPosting\\ajaxposting\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{4F530C7F-4528-4CB2-8BD2-58CF7067F9E2}|AjaxPosting\\AjaxPosting.csproj|solutionrelative:ajaxposting\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F530C7F-4528-4CB2-8BD2-58CF7067F9E2}|AjaxPosting\\AjaxPosting.csproj|C:\\Users\\kanishkac\\Desktop\\Practice_Session\\AjaxPosting\\ajaxposting\\models\\studentcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F530C7F-4528-4CB2-8BD2-58CF7067F9E2}|AjaxPosting\\AjaxPosting.csproj|solutionrelative:ajaxposting\\models\\studentcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F530C7F-4528-4CB2-8BD2-58CF7067F9E2}|AjaxPosting\\AjaxPosting.csproj|c:\\users\\kanishkac\\desktop\\practice_session\\ajaxposting\\ajaxposting\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4F530C7F-4528-4CB2-8BD2-58CF7067F9E2}|AjaxPosting\\AjaxPosting.csproj|solutionrelative:ajaxposting\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\AjaxPosting\\AjaxPosting\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "AjaxPosting\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\AjaxPosting\\AjaxPosting\\Models\\Student.cs*",
+              "RelativeToolTip": "AjaxPosting\\Models\\Student.cs*",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T12:18:49.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\AjaxPosting\\AjaxPosting\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "AjaxPosting\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\AjaxPosting\\AjaxPosting\\Controllers\\StudentController.cs*",
+              "RelativeToolTip": "AjaxPosting\\Controllers\\StudentController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T12:24:14.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\AjaxPosting\\AjaxPosting\\Web.config",
+              "RelativeDocumentMoniker": "AjaxPosting\\Web.config",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\AjaxPosting\\AjaxPosting\\Web.config",
+              "RelativeToolTip": "AjaxPosting\\Web.config",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-09T12:22:01.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentContext.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\AjaxPosting\\AjaxPosting\\Models\\StudentContext.cs",
+              "RelativeDocumentMoniker": "AjaxPosting\\Models\\StudentContext.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\AjaxPosting\\AjaxPosting\\Models\\StudentContext.cs*",
+              "RelativeToolTip": "AjaxPosting\\Models\\StudentContext.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T12:21:54.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\AjaxPosting\\AjaxPosting\\Views\\Student\\Index.cshtml",
+              "RelativeDocumentMoniker": "AjaxPosting\\Views\\Student\\Index.cshtml",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Practice_Session\\AjaxPosting\\AjaxPosting\\Views\\Student\\Index.cshtml",
+              "RelativeToolTip": "AjaxPosting\\Views\\Student\\Index.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAB0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T12:33:44.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
